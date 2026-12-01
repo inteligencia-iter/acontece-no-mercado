@@ -1,0 +1,46 @@
+[
+  {
+    "source_id": "valor_economico",
+    "guid": "CBMia0FVX3lxTFBXTnYtd0NjbWEwUHFtMmlaYmg1bkxvYkh6TEhZbmhKdC01ZXd2eDJ0YV9zaTYwZFdEbDkzSG84elN1SXpwTzFNQU1lV05ONEluQlNHZ1p5R2dBY1U2NGlEV1YwdzV3NHUtbFVr0gF6QVVfeXFMUHRVb2xRMjJ5WjljYTh6X0p3ZTVuVkxMYm1CdVZUWHdmcDZfc2g2ZEJtUkkxWUVhOWxRdXhQam5WakxGWlRlMmNKS05fUm8tWWY1NEkxdVRFOC1BczFlMUpXV0N4QnBTU2tUcmNFN2gyMjFlalpNVVZzUnc",
+    "title": "Câmbio e juros",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXTnYtd0NjbWEwUHFtMmlaYmg1bkxvYkh6TEhZbmhKdC01ZXd2eDJ0YV9zaTYwZFdEbDkzSG84elN1SXpwTzFNQU1lV05ONEluQlNHZ1p5R2dBY1U2NGlEV1YwdzV3NHUtbFVr0gF6QVVfeXFMUHRVb2xRMjJ5WjljYTh6X0p3ZTVuVkxMYm1CdVZUWHdmcDZfc2g2ZEJtUkkxWUVhOWxRdXhQam5WakxGWlRlMmNKS05fUm8tWWY1NEkxdVRFOC1BczFlMUpXV0N4QnBTU2tUcmNFN2gyMjFlalpNVVZzUnc?oc=5",
+    "description": "Câmbio e juros Valor Econômico",
+    "image_url": null,
+    "author": "",
+    "pub_date": "2026-12-01T08:09:43+00:00",
+    "source_category_raw": null,
+    "all_categories": [],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.4265,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.626,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/11/latam-comemora-conquistas-e-reconhece-parceiros-no-momento-latam-trade-2026-veja-fotos_234077.html",
+    "title": "Latam comemora conquistas e reconhece parceiros no Momento Latam Trade 2026; veja fotos",
+    "link": "https://www.panrotas.com.br/aviacao/empresas/2026/11/latam-comemora-conquistas-e-reconhece-parceiros-no-momento-latam-trade-2026-veja-fotos_234077.html",
+    "description": "Companhia aérea abriu a semana reunindo cerca de 150 parceiros no Jockey Club de São Paulo (SP)",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/11/30/911b6d111902bb8f681a2bb4455a0119-rem2022.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-01T01:07:00+00:00",
+    "source_category_raw": "Aviação - Empresas",
+    "all_categories": [
+      "Aviação - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.863,
+    "layout_tier": "manchete"
+  }
+]
