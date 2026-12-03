@@ -1,6 +1,719 @@
 [
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/eventos/2026/12/travel-south-usa-encerra-evento-em-nashville-e-ira-para-virginia-em-2027-veja-fotos_234189.html",
+    "title": "Travel South USA encerra evento em Nashville e irá para Virginia em 2027; veja fotos",
+    "link": "https://www.panrotas.com.br/destinos/eventos/2026/12/travel-south-usa-encerra-evento-em-nashville-e-ira-para-virginia-em-2027-veja-fotos_234189.html",
+    "description": "Norfolk receberá os compradores internacionais no próximo ano",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/7aff03fad9e56f9c9fa6258f0666ce83-whatsappimage20261203at00.13.07.jpeg",
+    "author": "Artur Luiz Andrade",
+    "pub_date": "2026-12-03T04:35:00+00:00",
+    "source_category_raw": "Destinos - Eventos",
+    "all_categories": [
+      "Destinos - Eventos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.673,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/luxo/2026/12/japao-surland-abre-a-programacao-2027-28-com-saidas-garantidas-e-guia-em-portugues_234184.html",
+    "title": "Japão: Surland abre a programação 2027/28 com saídas garantidas e guia em português",
+    "link": "https://www.panrotas.com.br/destinos/luxo/2026/12/japao-surland-abre-a-programacao-2027-28-com-saidas-garantidas-e-guia-em-portugues_234184.html",
+    "description": "Roteiros de 7 a 13 dias incluem lançamentos, bloqueios garantidos e saídas a partir de dois passageiros",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/4fd42ea76591856569b6b58c6e8d505a-kyoto2.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-03T03:00:00+00:00",
+    "source_category_raw": "Destinos - Luxo",
+    "all_categories": [
+      "Destinos - Luxo"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Luxo",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.668,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/r11-travel-oferece-ate-80-de-desconto-em-cruzeiros-durante-cyber-week_234187.html",
+    "title": "R11 Travel oferece até 80% de desconto em cruzeiros durante Cyber Week",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/r11-travel-oferece-ate-80-de-desconto-em-cruzeiros-durante-cyber-week_234187.html",
+    "description": "Campanha até 7 de dezembro reúne ofertas de marcas como Royal Caribbean, Celebrity Cruises, Azamara e mais",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/cb17a972d85b193f0dc0a88670d91fdc-02.12cwmosaico21.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-02T20:41:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.648,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/em-frankfurt-check-in-e-no-totem-lufthansa-da-dicas-para-agentes-com-grupos-na-islandia_234153.html",
+    "title": "Em Frankfurt, check-in é no totem: Lufthansa dá dicas para agentes com grupos na Islândia",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/em-frankfurt-check-in-e-no-totem-lufthansa-da-dicas-para-agentes-com-grupos-na-islandia_234153.html",
+    "description": "Ricardo Amaral, executivo de grupos da Lufthansa e da Swiss, acompanha o famtour da Flot na Islândia",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/01/578ed201b8fee16b40166ce049acb5af-dsc09263.jpg",
+    "author": "Luiza Lorenzetti",
+    "pub_date": "2026-12-02T20:32:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.648,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/comer-e-beber/2026/12/pullman-xchange-em-lima-promove-imersao-no-melhor-restaurante-da-america-latina-fotos_234185.html",
+    "title": "Pullman xChange em Lima promove imersão no melhor restaurante da América Latina; fotos",
+    "link": "https://www.panrotas.com.br/destinos/comer-e-beber/2026/12/pullman-xchange-em-lima-promove-imersao-no-melhor-restaurante-da-america-latina-fotos_234185.html",
+    "description": "Evento da Accor leva jornalistas internacionais para uma manhã no Kjolle, da chef Pia Léon",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/c7e1dffca1e3ca21c098b87625c78877-foto1.jpeg",
+    "author": "Carla Lencastre",
+    "pub_date": "2026-12-02T20:27:00+00:00",
+    "source_category_raw": "Destinos - Comer e beber",
+    "all_categories": [
+      "Destinos - Comer e beber"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Comer e beber",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.647,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/pesquisas-e-estatisticas/2026/12/viagens-corporativas-ficam-mais-caras-em-2027-veja-projecoes-da-bcd-para-aereo-e-hotelaria_234170.html",
+    "title": "Viagens corporativas ficam mais caras em 2027; veja projeções da BCD para aéreo e hotelaria",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/pesquisas-e-estatisticas/2026/12/viagens-corporativas-ficam-mais-caras-em-2027-veja-projecoes-da-bcd-para-aereo-e-hotelaria_234170.html",
+    "description": "Elevados custos do combustível de aviação e inflação global pressionam os orçamentos de viagens para 2027",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2024/10/30/ac46cb0d547535ee982683f30baba38e-travel52194961280.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-02T20:18:00+00:00",
+    "source_category_raw": "Corporativo - Pesquisas e Estatísticas",
+    "all_categories": [
+      "Corporativo - Pesquisas e Estatísticas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Pesquisas e Estatísticas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.647,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/12/dna-de-agente-travel-joy-aposta-em-viagens-personalizadas-como-receita-de-sucesso_234115.html",
+    "title": "DNA de Agente: Travel Joy aposta em viagens personalizadas como receita de sucesso",
+    "link": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/12/dna-de-agente-travel-joy-aposta-em-viagens-personalizadas-como-receita-de-sucesso_234115.html",
+    "description": "Agência de Manaus busca ampliar ainda mais a atuação em destinos de luxo, com destaque para Ásia",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/01/2eeb12f564e99547df075f3cfc35b77f-0e2a87421.jpg",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-12-02T20:15:00+00:00",
+    "source_category_raw": "Agências de Viagens - Mercado",
+    "all_categories": [
+      "Agências de Viagens - Mercado"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Mercado",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.647,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/12/inovents-visa-integrar-planejamento-de-voos-a-programacao-de-eventos-corporativos_234180.html",
+    "title": "Inovents visa integrar planejamento de voos à programação de eventos corporativos",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/12/inovents-visa-integrar-planejamento-de-voos-a-programacao-de-eventos-corporativos_234180.html",
+    "description": "Projeto com a Kontik Business Travel prevê monitoramento de voos em tempo real",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/cc658b876f526341a1881972d93f716e-kv445.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-02T19:52:00+00:00",
+    "source_category_raw": "Corporativo - Eventos",
+    "all_categories": [
+      "Corporativo - Eventos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.646,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/temporada-de-cruzeiros-ganha-reforco-com-estreia-do-msc-virtuosa-em-santos-sp_234177.html",
+    "title": "Temporada de cruzeiros ganha reforço com estreia do MSC Virtuosa em Santos (SP)",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/temporada-de-cruzeiros-ganha-reforco-com-estreia-do-msc-virtuosa-em-santos-sp_234177.html",
+    "description": "Em cerimônia de troca de placas a bordo, Adrian Ursilli e Marco Ferraz destacaram potencial do navio",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/7d88d11ba35d5699a8f2a5fb19b2e936-img8188.jpg",
+    "author": "Beatriz Contelli",
+    "pub_date": "2026-12-02T19:49:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.646,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/novas-rotas/2026/12/air-europa-inaugura-rota-madri-dusseldorf-com-duas-frequencias-diarias_234179.html",
+    "title": "Air Europa inaugura rota Madri-Düsseldorf com duas frequências diárias",
+    "link": "https://www.panrotas.com.br/aviacao/novas-rotas/2026/12/air-europa-inaugura-rota-madri-dusseldorf-com-duas-frequencias-diarias_234179.html",
+    "description": "Com a nova ligação, operada com Boeing 737, a companhia passa a voar para três cidades na Alemanha",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/c1dbd2a43699b9f68e697db7a37bf8a3-unnamed13.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-02T19:30:00+00:00",
+    "source_category_raw": "Aviação - Novas rotas",
+    "all_categories": [
+      "Aviação - Novas rotas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Novas rotas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.845,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/12/azul-abre-mais-de-70-vagas-de-trabalho-em-diferentes-regioes-do-brasil_234178.html",
+    "title": "Azul abre mais de 70 vagas de trabalho em diferentes regiões do Brasil",
+    "link": "https://www.panrotas.com.br/aviacao/empresas/2026/12/azul-abre-mais-de-70-vagas-de-trabalho-em-diferentes-regioes-do-brasil_234178.html",
+    "description": "Companhia oferece 64 posições efetivas e 12 oportunidades em seu Banco de Talentos",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/04/29/7ee20d4a617bc5acdf9fa99810e1a6d5-2creditoguilhermeramos.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-02T19:06:00+00:00",
+    "source_category_raw": "Aviação - Empresas",
+    "all_categories": [
+      "Aviação - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.844,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/aeroportos-da-aena-terao-222-milhoes-de-assentos-na-alta-temporada-alta-de-42_234171.html",
+    "title": "Aeroportos da Aena terão 22,2 milhões de assentos na alta temporada, alta de 4,2%",
+    "link": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/aeroportos-da-aena-terao-222-milhoes-de-assentos-na-alta-temporada-alta-de-42_234171.html",
+    "description": "Rede terá 36 rotas novas e sazonais; Galeão ganha voos para Lima, Salta, Assunção, Toronto e Montreal",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/dd4505182599caf37b8677e632b3aac6-unnamed11.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-02T18:55:00+00:00",
+    "source_category_raw": "Aviação - Aeroportos",
+    "all_categories": [
+      "Aviação - Aeroportos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Aeroportos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.843,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/distribuicao/2026/12/apg-integra-plataformas-e-da-acesso-a-178-companhias-aereas-para-agencias_234176.html",
+    "title": "APG integra plataformas e dá acesso a 178 companhias aéreas para agências",
+    "link": "https://www.panrotas.com.br/aviacao/distribuicao/2026/12/apg-integra-plataformas-e-da-acesso-a-178-companhias-aereas-para-agencias_234176.html",
+    "description": "APG Direct Connect passa a incluir as aéreas da APG Airlines e atende agências IATA e não IATA",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/10fb10a193c871511f0e104c3d6924fa-unnamed12.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-02T18:42:00+00:00",
+    "source_category_raw": "Aviação - Distribuição",
+    "all_categories": [
+      "Aviação - Distribuição"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Distribuição",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.843,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/consolidadoras/2026/12/braztoa-anuncia-chegada-de-duas-novas-consolidadoras-aereas-como-associadas_234173.html",
+    "title": "Braztoa anuncia chegada de duas novas consolidadoras aéreas como associadas",
+    "link": "https://www.panrotas.com.br/mercado/consolidadoras/2026/12/braztoa-anuncia-chegada-de-duas-novas-consolidadoras-aereas-como-associadas_234173.html",
+    "description": "Associação encerra 2026 com 101 associados, sendo 62 operadoras e 39 parceiros comerciais e institucionais",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/3c2ed0e702d74e2f461d7a34162f913b-collage.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-02T17:55:00+00:00",
+    "source_category_raw": "Mercado - Consolidadoras",
+    "all_categories": [
+      "Mercado - Consolidadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Consolidadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.64,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/opiniao/2026/12/ia-deve-transformar-operacoes-de-aereas-e-aeroportos-ate-2031-leia-o-artigo_234117.html",
+    "title": "IA deve transformar operações de aéreas e aeroportos até 2031; leia o artigo",
+    "link": "https://www.panrotas.com.br/mercado/opiniao/2026/12/ia-deve-transformar-operacoes-de-aereas-e-aeroportos-ate-2031-leia-o-artigo_234117.html",
+    "description": "Dany Oliveira analisa iniciativas adotadas por aéreas, aeroportos e empresas de serviços de solo",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/444e19a1983960272877e7aa8fb46475-pexelsmiguelcuenca6788247318719092.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-02T17:01:00+00:00",
+    "source_category_raw": "Mercado - Opinião",
+    "all_categories": [
+      "Mercado - Opinião"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.6222,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.744,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/consolidadoras/2026/12/vip-gsa-cria-departamento-de-servicos-e-amplia-atendimento-a-clientes_234167.html",
+    "title": "VIP GSA cria departamento de serviços e amplia atendimento a clientes",
+    "link": "https://www.panrotas.com.br/mercado/consolidadoras/2026/12/vip-gsa-cria-departamento-de-servicos-e-amplia-atendimento-a-clientes_234167.html",
+    "description": "Nova unidade oferece suporte a demandas especiais e atendimento 24 horas",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/ddf526dfbb7b2daa880c900702d4a7f8-leonardovinicius.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-02T16:20:00+00:00",
+    "source_category_raw": "Mercado - Consolidadoras",
+    "all_categories": [
+      "Mercado - Consolidadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Consolidadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.636,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/hoteis-dos-estados-unidos-devem-registrar-demanda-recorde-em-2026_234037.html",
+    "title": "Hotéis dos Estados Unidos devem registrar demanda recorde em 2026",
+    "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/hoteis-dos-estados-unidos-devem-registrar-demanda-recorde-em-2026_234037.html",
+    "description": "Estima-se que setor hoteleiro dos EUA deve ter alta de 5,9% no RevPAR",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2024/10/05/7cc19285f033e8ccfe3df35acb8bb94a-quarto1.jpg",
+    "author": "Beatriz Contelli",
+    "pub_date": "2026-12-02T15:44:00+00:00",
+    "source_category_raw": "Hotelaria - Mercado",
+    "all_categories": [
+      "Hotelaria - Mercado"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": "Mercado",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.635,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/receptivos/2026/12/inverno-ou-verao-receptivo-da-flot-na-islandia-explica-como-montar-cada-roteiro_234154.html",
+    "title": "Inverno ou verão? Receptivo da Flot na Islândia explica como montar cada roteiro",
+    "link": "https://www.panrotas.com.br/mercado/receptivos/2026/12/inverno-ou-verao-receptivo-da-flot-na-islandia-explica-como-montar-cada-roteiro_234154.html",
+    "description": "Vanessa Pereira, da Kuoni Tumlare, destaca aurora boreal, sol da meia-noite, preços e caverna de gelo",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/01/2f923535b4ce56060156c5397ac5414a-img9721.jpg",
+    "author": "Luiza Lorenzetti",
+    "pub_date": "2026-12-02T15:41:00+00:00",
+    "source_category_raw": "Mercado - Receptivos",
+    "all_categories": [
+      "Mercado - Receptivos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Receptivos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.635,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/eventos/2026/12/carrani-tours-reune-grandes-operadores-brasileiros-em-famtour-pela-italia_234165.html",
+    "title": "Carrani Tours e Tap reúnem grandes operadores brasileiros em famtour pela Itália",
+    "link": "https://www.panrotas.com.br/destinos/eventos/2026/12/carrani-tours-reune-grandes-operadores-brasileiros-em-famtour-pela-italia_234165.html",
+    "description": "Famtour tem objetivo de apresentar aos brasileiros diferentes possibilidades para vender viagens à Itália",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/28c6e37a20996d76012a00bd6156def8-whatsappimage20261202at11.36.47.jpeg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-02T15:34:00+00:00",
+    "source_category_raw": "Destinos - Eventos",
+    "all_categories": [
+      "Destinos - Eventos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.635,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/nyc-hotel-week-2027-oferece-25-de-desconto-em-diarias-de-hoteis-em-nova-york_234163.html",
+    "title": "NYC Hotel Week 2027 oferece 25% de desconto em diárias de hotéis em Nova York",
+    "link": "https://www.panrotas.com.br/mercado/destinos/2026/12/nyc-hotel-week-2027-oferece-25-de-desconto-em-diarias-de-hoteis-em-nova-york_234163.html",
+    "description": "Campanha reúne mais de 145 hotéis e integra programação de inverno na Big Apple",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/6e26074cc0510680588db005c4a56624-unnamed20261202t114652.450.png",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-02T15:24:00+00:00",
+    "source_category_raw": "Mercado - Destinos",
+    "all_categories": [
+      "Mercado - Destinos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Destinos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.634,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/comer-e-beber/2026/12/porto-maravilha-no-rio-de-janeiro-ganhara-mercado-gourmet-em-2027_234166.html",
+    "title": "Porto Maravilha, no Rio de Janeiro, ganhará mercado gourmet em 2027",
+    "link": "https://www.panrotas.com.br/destinos/comer-e-beber/2026/12/porto-maravilha-no-rio-de-janeiro-ganhara-mercado-gourmet-em-2027_234166.html",
+    "description": "Grupo Maneiro abrirá loja com mercado, restaurante e cafeteria em antigo prédio portuário no Santo Cristo",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/35aa3474d3e025e7353efe3bf1b7b541-capturadetela20261202121019.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-02T15:20:00+00:00",
+    "source_category_raw": "Destinos - Comer e beber",
+    "all_categories": [
+      "Destinos - Comer e beber"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Comer e beber",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.634,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/acai-travel-integra-sherpa-para-levar-informacoes-sobre-vistos-a-agentes-de-ia_234159.html",
+    "title": "Acai Travel integra Sherpa para levar informações sobre vistos a agentes de IA",
+    "link": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/acai-travel-integra-sherpa-para-levar-informacoes-sobre-vistos-a-agentes-de-ia_234159.html",
+    "description": "Integração com a Sherpa já está disponível aos clientes da Acai que utilizam o Agente de Viagens com IA",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/43375f3678c71b85c2f19dbeef7dc386-acaixsherpastill2x.png",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-02T15:08:00+00:00",
+    "source_category_raw": "Mercado - Tecnologia",
+    "all_categories": [
+      "Mercado - Tecnologia"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Tecnologia",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.633,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/cyber-week-costa-chega-aos-ultimos-dias-com-ate-60-de-desconto-em-cruzeiros_234162.html",
+    "title": "Cyber Week Costa chega aos últimos dias com até 60% de desconto em cruzeiros",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/cyber-week-costa-chega-aos-ultimos-dias-com-ate-60-de-desconto-em-cruzeiros_234162.html",
+    "description": "Ofertas estão disponíveis para reservas efetuadas até o dia 6 de dezembro",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/99ddb41a372037f37531e52c8659ea94-unnamed10.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-02T14:49:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.633,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/12/anac-autoriza-gol-a-operar-a330s-e-latam-a-operar-e195s-no-brasil_234161.html",
+    "title": "Anac autoriza Gol a operar A330s e Latam a operar E195s no Brasil",
+    "link": "https://www.panrotas.com.br/aviacao/empresas/2026/12/anac-autoriza-gol-a-operar-a330s-e-latam-a-operar-e195s-no-brasil_234161.html",
+    "description": "Autorização veio após a conclusão de rigorosos processos de avaliação técnica conduzidos pela Agência.",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/67032951540ea18ff04fb847a515d1a8-collage.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-02T14:47:00+00:00",
+    "source_category_raw": "Aviação - Empresas",
+    "all_categories": [
+      "Aviação - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.833,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/empresas/2026/12/grupo-kontik-abre-cerca-de-36-vagas-em-diferentes-areas-do-turismo_234160.html",
+    "title": "Grupo Kontik abre cerca de 36 vagas em diferentes áreas do Turismo",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/empresas/2026/12/grupo-kontik-abre-cerca-de-36-vagas-em-diferentes-areas-do-turismo_234160.html",
+    "description": "Oportunidades incluem consultoria em viagens corporativas e posições em áreas administrativas e comerciais",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/42c97eb70010a769885eee546d7c3ff7-kontik.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-02T14:34:00+00:00",
+    "source_category_raw": "Corporativo - Empresas",
+    "all_categories": [
+      "Corporativo - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.632,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/encontros/2026/12/expo-forum-visite-sao-paulo-liderancas-debatem-promocao-turistica-e-captacao-de-eventos_234140.html",
+    "title": "Expo Fórum Visite São Paulo: lideranças debatem promoção turística e captação de eventos",
+    "link": "https://www.panrotas.com.br/mercado/encontros/2026/12/expo-forum-visite-sao-paulo-liderancas-debatem-promocao-turistica-e-captacao-de-eventos_234140.html",
+    "description": "Encontro discutiu como ampliar a permanência dos visitantes e levar benefícios do Turismo a outras regiões",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/01/069eb879acd6500d95c2cd72f97a66ae-oanfitriaowinstonchagasdiretorgeraldocentrodeconvencoesfreicanecatonisandoceodovisitesaopauloepaulooctaviopereiradealmeidadiretorexecutivodaubrafe.creditojeffsouza.jpeg",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-12-02T14:06:00+00:00",
+    "source_category_raw": "Mercado - Encontros",
+    "all_categories": [
+      "Mercado - Encontros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": "Encontros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.631,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/visual-foi-a-empresa-que-mais-cresceu-na-cvc-corp-em-2026-destaca-belan_234158.html",
+    "title": "Visual foi a empresa que mais cresceu na CVC Corp em 2026, destaca Belan",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/visual-foi-a-empresa-que-mais-cresceu-na-cvc-corp-em-2026-destaca-belan_234158.html",
+    "description": "Avanços não se limitaram apenas às vendas, mas também focaram na estrutura tecnológica da empresa",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/03/21/d0eee0be7620d77b7a8e689a6828c8ea-dsc7204.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-02T13:55:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.631,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/agencias-de-viagens/eventos/2026/12/panrotas-latam-msc-orinter-e-mais-empresas-sao-premiadas-no-top-sp-2026-veja-lista_234157.html",
+    "title": "PANROTAS, Latam, MSC, Orinter e mais empresas são premiadas no TOP-SP 2026; veja lista",
+    "link": "https://www.panrotas.com.br/agencias-de-viagens/eventos/2026/12/panrotas-latam-msc-orinter-e-mais-empresas-sao-premiadas-no-top-sp-2026-veja-lista_234157.html",
+    "description": "Premiação reconhece fornecedores em 16 categorias, com votação exclusiva das agências associadas",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/735ebbc631fee95c8bb72de242775033-default.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-02T13:40:00+00:00",
+    "source_category_raw": "Agências de Viagens - Eventos",
+    "all_categories": [
+      "Agências de Viagens - Eventos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.63,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/valepay-muda-nome-para-valeone-e-amplia-atuacao-no-turismo_234155.html",
+    "title": "ValePay muda nome para ValeOne e amplia atuação no Turismo",
+    "link": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/valepay-muda-nome-para-valeone-e-amplia-atuacao-no-turismo_234155.html",
+    "description": "Empresa pretende integrar soluções financeiras, serviços e inteligência artificial em uma plataforma",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/0ec1e9dec1383ac85bfd08807c640792-dsc7145.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-02T13:19:00+00:00",
+    "source_category_raw": "Mercado - Tecnologia",
+    "all_categories": [
+      "Mercado - Tecnologia"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Tecnologia",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.629,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/pib-recua-04-no-3o-trimestre-puxado-por-quedas-em-comercio-e-servicos_234156.html",
+    "title": "PIB recua 0,4% no 3º trimestre puxado por quedas em comércio e serviços",
+    "link": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/pib-recua-04-no-3o-trimestre-puxado-por-quedas-em-comercio-e-servicos_234156.html",
+    "description": "No período, Agropecuária (0,6%) e Indústria (1,0%) cresceram frente ao segundo trimestre",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/06/30/92ac9e06174e3051850eb2a447c27f73-brazil15812331280.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-02T13:16:00+00:00",
+    "source_category_raw": "Mercado - Economia e Política",
+    "all_categories": [
+      "Mercado - Economia e Política"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.321,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.659,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/turismo-brasileiro-alcanca-novo-recorde-de-empregos-formais-para-o-mes-de-outubro_234143.html",
+    "title": "Turismo brasileiro alcança novo recorde de empregos formais para o mês de outubro",
+    "link": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/turismo-brasileiro-alcanca-novo-recorde-de-empregos-formais-para-o-mes-de-outubro_234143.html",
+    "description": "Setor alcançou 2,4 milhões de empregos com carteira assinada, o maior número para o mês desde 2023",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/01/058fe86c00b58c1424ef8959799a3c42-unnamed8.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-02T13:15:00+00:00",
+    "source_category_raw": "Mercado - Economia e Política",
+    "all_categories": [
+      "Mercado - Economia e Política"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.7214,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.55,
+    "destaque_score": 0.759,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/destinos/eventos/2026/12/veja-fotos-do-segundo-dia-do-evento-da-travel-south-usa-em-nashville_234152.html",
     "title": "Veja fotos do segundo dia do evento da Travel South USA em Nashville",
     "link": "https://www.panrotas.com.br/destinos/eventos/2026/12/veja-fotos-do-segundo-dia-do-evento-da-travel-south-usa-em-nashville_234152.html",
@@ -19,7 +732,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.68,
+    "destaque_score": 0.61,
     "layout_tier": "grade"
   },
   {
@@ -42,7 +755,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.673,
+    "destaque_score": 0.607,
     "layout_tier": "grade"
   },
   {
@@ -65,7 +778,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.668,
+    "destaque_score": 0.605,
     "layout_tier": "grade"
   },
   {
@@ -88,7 +801,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.668,
+    "destaque_score": 0.605,
     "layout_tier": "grade"
   },
   {
@@ -111,7 +824,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.867,
+    "destaque_score": 0.804,
     "layout_tier": "manchete"
   },
   {
@@ -134,7 +847,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.657,
+    "destaque_score": 0.6,
     "layout_tier": "grade"
   },
   {
@@ -157,7 +870,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.655,
+    "destaque_score": 0.599,
     "layout_tier": "grade"
   },
   {
@@ -180,7 +893,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.853,
+    "destaque_score": 0.798,
     "layout_tier": "manchete"
   },
   {
@@ -203,7 +916,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.652,
+    "destaque_score": 0.597,
     "layout_tier": "grade"
   },
   {
@@ -226,7 +939,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.652,
+    "destaque_score": 0.597,
     "layout_tier": "grade"
   },
   {
@@ -249,7 +962,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.651,
+    "destaque_score": 0.597,
     "layout_tier": "grade"
   },
   {
@@ -272,7 +985,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.849,
+    "destaque_score": 0.796,
     "layout_tier": "manchete"
   },
   {
@@ -295,7 +1008,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.649,
+    "destaque_score": 0.596,
     "layout_tier": "grade"
   },
   {
@@ -320,6 +1033,27 @@
     "layout_tier": "condensado"
   },
   {
+    "source_id": "valor_economico",
+    "guid": "CBMi5wFBVV95cUxPUE52YnRaallQZTJ5SHA3MXdrcEM3T2Zxd2xUT055MVFWVzFUYW9Bd2o0bi1rWUt3REVBc1hpQkQxUkk2bTllY0lkcllYM0RtWDZ3aHdCaS1WWUxnZUhDNUxFckRUREk3dlVzLVZFT1NUNmJVeEIzMEMta2xTZFU5QkxZc2F4dE5HeWJkcXpfNmZGTjdaQy0tOFRDZUhlTlQzTFAxeVBnZW1Xcld2ZVAxang3NWZaTk9tUVM3clFBZmxrcEprbFljRHNyOXY3ZDhZMEtySkJZbWk1dS1sOHhjOU1aa241UFXSAecBQVVfeXFMT1BOdmJ0WmpZUGUyeUhwNzF3a3BDN09mcXdsVE9OeTFRVlcxVGFvQXdqNG4ta1lLd0RFQXNYaUJEMVJJNm05ZWNJZHJZWDNEbVg2d2h3QmktVllMZ2VIQzVMRXJEVERJN3ZVcy1WRU9TVDZiVXhCMzBDLWtsU2RVOUJMWXNheHROR3liZHF6XzZmRk43WkMtLThUQ2VIZU5UM0xQMXlQZ2VtV3JXdmVQMWp4NzVmWk5PbVFTN3JRQWZsa3BKa2xZY0Rzcjl2N2Q4WTBLckpCWW1pNXUtbDh4YzlNWmtuNVBV",
+    "title": "China prorroga entrada sem visto para brasileiros e cidadãos de outros 48 países até 2028",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUE52YnRaallQZTJ5SHA3MXdrcEM3T2Zxd2xUT055MVFWVzFUYW9Bd2o0bi1rWUt3REVBc1hpQkQxUkk2bTllY0lkcllYM0RtWDZ3aHdCaS1WWUxnZUhDNUxFckRUREk3dlVzLVZFT1NUNmJVeEIzMEMta2xTZFU5QkxZc2F4dE5HeWJkcXpfNmZGTjdaQy0tOFRDZUhlTlQzTFAxeVBnZW1Xcld2ZVAxang3NWZaTk9tUVM3clFBZmxrcEprbFljRHNyOXY3ZDhZMEtySkJZbWk1dS1sOHhjOU1aa241UFXSAecBQVVfeXFMT1BOdmJ0WmpZUGUyeUhwNzF3a3BDN09mcXdsVE9OeTFRVlcxVGFvQXdqNG4ta1lLd0RFQXNYaUJEMVJJNm05ZWNJZHJZWDNEbVg2d2h3QmktVllMZ2VIQzVMRXJEVERJN3ZVcy1WRU9TVDZiVXhCMzBDLWtsU2RVOUJMWXNheHROR3liZHF6XzZmRk43WkMtLThUQ2VIZU5UM0xQMXlQZ2VtV3JXdmVQMWp4NzVmWk5PbVFTN3JRQWZsa3BKa2xZY0Rzcjl2N2Q4WTBLckpCWW1pNXUtbDh4YzlNWmtuNVBV?oc=5",
+    "description": "China prorroga entrada sem visto para brasileiros e cidadãos de outros 48 países até 2028 Valor Econômico",
+    "image_url": null,
+    "author": "",
+    "pub_date": "2026-12-01T17:14:25+00:00",
+    "source_category_raw": null,
+    "all_categories": [],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.3538,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.313,
+    "layout_tier": "condensado"
+  },
+  {
     "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/corazul-tem-nova-viagem-cancelada-e-buenavista-segue-no-porto-de-santos-sp_234131.html",
     "title": "Corazul tem nova viagem cancelada e Buenavista segue no Porto de Santos (SP)",
@@ -339,7 +1073,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.644,
+    "destaque_score": 0.594,
     "layout_tier": "grade"
   },
   {
@@ -362,7 +1096,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.643,
+    "destaque_score": 0.593,
     "layout_tier": "grade"
   },
   {
@@ -385,7 +1119,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.643,
+    "destaque_score": 0.593,
     "layout_tier": "grade"
   },
   {
@@ -408,7 +1142,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.643,
+    "destaque_score": 0.593,
     "layout_tier": "grade"
   },
   {
@@ -431,8 +1165,8 @@
     "category_mapping_confidence": 0.5835,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.739,
-    "layout_tier": "manchete"
+    "destaque_score": 0.689,
+    "layout_tier": "grade"
   },
   {
     "source_id": "panrotas",
@@ -454,7 +1188,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.642,
+    "destaque_score": 0.593,
     "layout_tier": "grade"
   },
   {
@@ -477,7 +1211,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.84,
+    "destaque_score": 0.792,
     "layout_tier": "manchete"
   },
   {
@@ -500,7 +1234,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.64,
+    "destaque_score": 0.592,
     "layout_tier": "grade"
   },
   {
@@ -523,7 +1257,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.637,
+    "destaque_score": 0.59,
     "layout_tier": "grade"
   },
   {
@@ -574,7 +1308,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.635,
+    "destaque_score": 0.59,
     "layout_tier": "grade"
   },
   {
@@ -595,7 +1329,7 @@
     "category_mapping_confidence": 0.4265,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.56,
+    "destaque_score": 0.521,
     "layout_tier": "grade"
   },
   {
@@ -618,7 +1352,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.81,
+    "destaque_score": 0.778,
     "layout_tier": "manchete"
   }
 ]
