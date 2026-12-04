@@ -1,6 +1,702 @@
 [
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/12/governo-anuncia-credito-de-ate-r-3-bilhoes-e-medidas-para-aliviar-custos-de-companhias-aereas_234225.html",
+    "title": "Governo anuncia crédito de até R$ 3 bilhões e medidas para aliviar custos de companhias aéreas",
+    "link": "https://www.panrotas.com.br/aviacao/empresas/2026/12/governo-anuncia-credito-de-ate-r-3-bilhoes-e-medidas-para-aliviar-custos-de-companhias-aereas_234225.html",
+    "description": "MPs mantém em 3% o imposto sobre leasing de aeronaves e motores e prorroga prazos de tarifas de navegação",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/9fbda4d5d323b7a8d9e4a811479397ae-image16005d7bbb3f32b166fbf4f5643e72d3db75.jpeg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-04T00:01:00+00:00",
+    "source_category_raw": "Aviação - Empresas",
+    "all_categories": [
+      "Aviação - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.87,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "agenciabrasil",
+    "guid": "1711238 at https://agenciabrasil.ebc.com.br",
+    "title": "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "description": "O governo federal anunciou nesta quinta-feira (3) medidas econômicas de ajuda ao setor aéreo. O objetivo é reduzir o impacto do preço do querosene de aviação no custo dos voos e, consequentemente, contribuir para a redução no preço das passagens. São três medidas de auxílio ao setor. A primeira é a abertura de uma linha de crédito de até R$ 3 bilhões para capital de giro. Essas linhas serão operadas pelo Banco do Brasil com garantia da União. Notícias relacionadas: CMN regulamenta linha emergencial para auxílio a companhias aéreas. Petrobras reajusta preço médio do querosene de aviação em 0,8%. “A concessão dependerá do cumprimento dos critérios e de declarações das empresas sobre inexistência de impedimentos à contratação (inclusive judiciais e extrajudiciais, nacionais ou internacionais), impactos negativos da alta dos combustíveis, efeitos sobre a capacidade operacional e compatibilidade entre o fluxo de caixa previsto e as obrigações assumidas”, informou o Planalto. A outra medida é a prorrogação de cobranças de tarifa de navegação aérea. Foi postergada para dezembro, com previsão de uma nova postergação para dezembro de 2027. Essa tarifa é cobrada das empresas aéreas pelo uso das instalações e serviços do aeroporto, do ambiente aeroportuário, de navegação aérea ou segurança da aviação, incluindo instalações e serviços correlatos. A terceira medida de auxílio ao setor aéreo diz respeito à alíquota no leasing de aeronaves e motores. A MP mantém, durante 2027, a alíquota de 3% do Imposto de Renda Retido na Fonte (IRRF) sobre pagamentos ao exterior referentes ao arrendamento mercantil (leasing) de aeronaves e motores. A MP evita o aumento para 15%, como estava previsto para janeiro de 2027. O leasing é uma modalidade de arrendamento amplamente utilizada pelas companhias aéreas para compor e renovar suas frotas, atualizar tecnologias e adequar a capacidade de operação. Segundo dados do setor, os contratos de arrendamento de aeronaves e motores representam cerca de 12% a 15% dos custos operacionais das empresas. “O que nós estamos fazendo hoje é mitigando o impacto sob a pressão dos preços das passagens, que cresceram por questões que fogem às definições do nosso governo, que são questões geopolíticas, da guerra, por exemplo, entre os Estados Unidos e o Irã, que fez com que nós tivéssemos o preço do querosene de aviação aumentado”, explicou o ministro de Portos e Aeroportos, Tomé Barros. De acordo com o presidente da Associação Brasileira das Empresas Aéreas (Abear), Juliano Noman, o custo das empresas aéreas com combustível aumentou de 30% para 46%. Por isso, ele agradeceu o governo pelas medidas anunciadas hoje. “O sentimento de confiança está renovado no setor. Confiança que nos faz, com todas as adversidades, continuar investindo”. As ações foram tomadas a partir de uma Medida Provisória (MP) assinada pelo presidente Luiz Inácio Lula da Silva antes de embarcar para Montevidéu , onde participará da 69ª Cúpula do Mercosul. O anúncio foi feito pelo vice-presidente, Geraldo Alckmin, e os ministros da Fazenda, Dario Durigan, e de Portos e Aeroportos, Tomé Barros.",
+    "image_url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "author": "Marcelo Brandão – Repórter da Agência Brasil",
+    "pub_date": "2026-12-03T22:46:00+00:00",
+    "source_category_raw": "Economia",
+    "all_categories": [
+      "Economia",
+      "setor aéreo",
+      "Abear",
+      "Ministério dos Portos e Aeroportos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.7229,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.6,
+    "destaque_score": 0.716,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/encontros/2026/12/wooba-reune-parceiros-do-turismo-para-apresentar-novos-lancamentos-fotos_234216.html",
+    "title": "Wooba reúne parceiros do Turismo para apresentar novos lançamentos; fotos",
+    "link": "https://www.panrotas.com.br/mercado/encontros/2026/12/wooba-reune-parceiros-do-turismo-para-apresentar-novos-lancamentos-fotos_234216.html",
+    "description": "Dentre os destaques dos lançamentos está o Wooall, nova plataforma de vendas integrada",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/7e739eece24a82e14fa45fdc8c258b1c-rem9922.jpg",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-12-03T22:24:00+00:00",
+    "source_category_raw": "Mercado - Encontros",
+    "all_categories": [
+      "Mercado - Encontros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": "Encontros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.664,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/quais-sao-os-aeroportos-mais-movimentados-do-mundo-em-2026-veja-ranking_234175.html",
+    "title": "Quais são os aeroportos mais movimentados do mundo em 2026? Veja ranking",
+    "link": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/quais-sao-os-aeroportos-mais-movimentados-do-mundo-em-2026-veja-ranking_234175.html",
+    "description": "Dos dez aeroportos mais movimentados do mundo, quatro estão na América do Norte",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2017/04/04/19e022908a3a2d462c35c10f0375efc4-hartsfieldjacksonatlantainternationalairport7039221803.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-03T22:00:00+00:00",
+    "source_category_raw": "Aviação - Aeroportos",
+    "all_categories": [
+      "Aviação - Aeroportos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Aeroportos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.863,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/gente/2026/12/lca-viagens-contrata-janaina-ribeiro-ex-copastur-como-nova-gerente-de-marketing_234224.html",
+    "title": "LCA Viagens contrata Janaína Ribeiro, ex-Copastur, como nova gerente de Marketing",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/gente/2026/12/lca-viagens-contrata-janaina-ribeiro-ex-copastur-como-nova-gerente-de-marketing_234224.html",
+    "description": "Executiva chega para somar ao trabalho liderado por Amanda Fernandes e contribuição de Jessica Sanches",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/9ab386acdefdd8630e1922886fbaa79a-whatsappimage20261203at18.01.04.jpeg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-03T21:58:00+00:00",
+    "source_category_raw": "Corporativo - Gente",
+    "all_categories": [
+      "Corporativo - Gente"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Gente",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.663,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/wooba-almeja-crescimento-de-50-em-2027-com-novos-servicos-para-agentes-de-viagens_234222.html",
+    "title": "Wooba almeja crescimento de 50% em 2027 com novos serviços para agentes de viagens",
+    "link": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/wooba-almeja-crescimento-de-50-em-2027-com-novos-servicos-para-agentes-de-viagens_234222.html",
+    "description": "Nova plataforma de vendas e IA própria são os grandes destaques da empresa de tecnologia",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/c149a6f39479fc3676383d6b7a7c7e3f-rem9860.jpg",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-12-03T21:51:00+00:00",
+    "source_category_raw": "Mercado - Tecnologia",
+    "all_categories": [
+      "Mercado - Tecnologia"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Tecnologia",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.662,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/camara-do-rio-adia-votacao-de-taxa-de-r-15-por-dia-para-turistas_234223.html",
+    "title": "Câmara do Rio adia votação de taxa de R$ 15 por dia para turistas",
+    "link": "https://www.panrotas.com.br/mercado/destinos/2026/12/camara-do-rio-adia-votacao-de-taxa-de-r-15-por-dia-para-turistas_234223.html",
+    "description": "Expectativa é que a proposta retorne à pauta na próxima terça-feira (8).",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2024/12/18/77416ff8c56b0911fc15f44fb963a683-unnamed.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-03T21:16:00+00:00",
+    "source_category_raw": "Mercado - Destinos",
+    "all_categories": [
+      "Mercado - Destinos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Destinos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.661,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/wooba-lanca-wooall-nova-plataforma-de-vendas-e-mais-funcionalidades-veja_234213.html",
+    "title": "Wooba lança Wooall, nova plataforma de vendas, e mais funcionalidades; veja",
+    "link": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/wooba-lanca-wooall-nova-plataforma-de-vendas-e-mais-funcionalidades-veja_234213.html",
+    "description": "IA própria, Whatsapp integrado e inteligência de negócios foram algumas novidades lançadas no Wooba Day",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/becdefc3e08a532034b5bf1cdc808948-rem9848.jpg",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-12-03T21:01:00+00:00",
+    "source_category_raw": "Mercado - Tecnologia",
+    "all_categories": [
+      "Mercado - Tecnologia"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Tecnologia",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.66,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/eventos/2026/12/secretario-do-dot-responsabiliza-empresa-por-falha-tecnologica-que-suspendeu-voos-nos-eua_234221.html",
+    "title": "Secretário do DOT responsabiliza empresa por falha tecnológica que suspendeu voos nos EUA",
+    "link": "https://www.panrotas.com.br/aviacao/eventos/2026/12/secretario-do-dot-responsabiliza-empresa-por-falha-tecnologica-que-suspendeu-voos-nos-eua_234221.html",
+    "description": "Duffy responsabilizou a L3Harris pela falha no roteador que provocou a suspensão das operações",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/dfe6c9ca44c912f4019d5c6a752d5cbb-s1portraitfinalcompressed0.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-03T20:55:00+00:00",
+    "source_category_raw": "Aviação - Eventos",
+    "all_categories": [
+      "Aviação - Eventos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.859,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/em-campinas-bestbuy-on-the-road-reune-200-agentes-em-ultima-edicao-do-ano-fotos_234191.html",
+    "title": "Em Campinas, BestBuy on the Road reúne 200 agentes em última edição do ano; fotos",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/em-campinas-bestbuy-on-the-road-reune-200-agentes-em-ultima-edicao-do-ano-fotos_234191.html",
+    "description": "Depois de dez edições em 2026, empresa já planeja levar o evento para mais cidades no próximo ano",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/55ee3480fc818b0a8d69162b4c487237-rem3747.jpg",
+    "author": "Beatriz Contelli",
+    "pub_date": "2026-12-03T20:38:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.659,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/12/jetsmart-inicia-voos-diretos-entre-buenos-aires-e-alagoas_234219.html",
+    "title": "JetSmart inicia voos diretos entre Buenos Aires e Alagoas",
+    "link": "https://www.panrotas.com.br/aviacao/empresas/2026/12/jetsmart-inicia-voos-diretos-entre-buenos-aires-e-alagoas_234219.html",
+    "description": "Operação terá até 7 frequências semanais na alta temporada e previsão de movimentar R$ 136 milhões",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/c4f7940cafcc4ab5b538d87f5c9aaaf9-03122026vooinauguraljetsmartlucasmeneses09.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-03T20:03:00+00:00",
+    "source_category_raw": "Aviação - Empresas",
+    "all_categories": [
+      "Aviação - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.857,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/hyatt-reune-operadores-parceiros-em-almoco-e-apresenta-planos-para-2027-fotos_234212.html",
+    "title": "Hyatt reúne operadores parceiros em almoço e apresenta planos para 2027; fotos",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/hyatt-reune-operadores-parceiros-em-almoco-e-apresenta-planos-para-2027-fotos_234212.html",
+    "description": "Encontro em São Paulo celebrou a parceria com trade e destacou marcas e destinos estratégicos para a rede",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/a5aff1dabe2f64b6fbd2f1001d3ed7ff-dsc9518.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-03T19:48:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.656,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/bestbuy-fatura-r-12-bilhao-em-2026-e-mira-qualificacao-dos-agentes-de-viagens_234211.html",
+    "title": "BestBuy fatura R$ 1,2 bilhão em 2026 e mira qualificação dos agentes de viagens",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/bestbuy-fatura-r-12-bilhao-em-2026-e-mira-qualificacao-dos-agentes-de-viagens_234211.html",
+    "description": "Empresa, que cresceu 32% no ano, pretende aprimorar processos e fortalecer o suporte às agências",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/60b64406b3e204d1abfb0cb352faefc6-rem3788.jpg",
+    "author": "Beatriz Contelli",
+    "pub_date": "2026-12-03T19:19:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.654,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/aviacao/2026/12/gol-premium-categoria-amplia-oferta-para-viajantes-corporativos-diz-ceo_233990.html",
+    "title": "Gol Premium: categoria amplia oferta para viajantes corporativos, diz CEO",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/aviacao/2026/12/gol-premium-categoria-amplia-oferta-para-viajantes-corporativos-diz-ceo_233990.html",
+    "description": "André Fehlauer diz que mudança acompanha estratégia do Grupo Abra e busca elevar padrão da companhia",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/09/24/4c503925a629234ee4a6b49c065e5a5b-creditoericribeirogol.jpg.jpeg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-03T18:55:00+00:00",
+    "source_category_raw": "Corporativo - Aviação",
+    "all_categories": [
+      "Corporativo - Aviação"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Aviação",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.653,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/12/azul-anuncia-mais-de-153-mil-assentos-para-eua-durante-as-ferias-de-verao_234209.html",
+    "title": "Azul anuncia mais de 153 mil assentos para EUA durante as férias de verão",
+    "link": "https://www.panrotas.com.br/aviacao/empresas/2026/12/azul-anuncia-mais-de-153-mil-assentos-para-eua-durante-as-ferias-de-verao_234209.html",
+    "description": "Companhia programou mais de 600 voos para Orlando e Fort Lauderdale, além de operações para Curaçao",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/05/30/ce36e80ee8361156a19668b53a6e2fff-azula330creditoguilhermeeijitsuji6.jpeg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-03T18:24:00+00:00",
+    "source_category_raw": "Aviação - Empresas",
+    "all_categories": [
+      "Aviação - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.852,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/passagem-aerea-e-o-segundo-produto-mais-buscado-no-google-em-2026-veja-top-100_234208.html",
+    "title": "Passagem aérea é o segundo produto mais buscado no Google em 2026; veja top 100",
+    "link": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/passagem-aerea-e-o-segundo-produto-mais-buscado-no-google-em-2026-veja-top-100_234208.html",
+    "description": "Minecraft, PlayStation 5, iPhone 17 e iPhone 16 completam o Top 5 dos produtos mais buscados neste ano",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/03/19/4f88631a0880e836bdf546255f453e3a-unnamed20250319t164217.015.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-03T18:19:00+00:00",
+    "source_category_raw": "Mercado - Pesquisas e Estatísticas",
+    "all_categories": [
+      "Mercado - Pesquisas e Estatísticas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": "Pesquisas e Estatísticas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.851,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/12/disneyland-prepara-ano-de-grandes-estreias-retornos-e-celebracoes-em-2027-saiba-tudo_234205.html",
+    "title": "Disneyland prepara ano de grandes estreias, retornos e celebrações em 2027; saiba tudo",
+    "link": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/12/disneyland-prepara-ano-de-grandes-estreias-retornos-e-celebracoes-em-2027-saiba-tudo_234205.html",
+    "description": "Entre os destaques, estão os espetáculos noturnos e novas experiências com personagens",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/b283176b8e33cb9e8f3a4770a72584bf-disneylandresort2027lookahead.png",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-03T18:06:00+00:00",
+    "source_category_raw": "Destinos - Parques temáticos",
+    "all_categories": [
+      "Destinos - Parques temáticos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Atrativos e Parques",
+    "canonical_category_l2": "Parques temáticos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.651,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/pets-influenciam-viagens-de-quase-80-dos-tutores-aponta-pesquisa-do-mtur_234195.html",
+    "title": "Pets influenciam viagens de quase 80% dos tutores, aponta pesquisa do MTur",
+    "link": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/pets-influenciam-viagens-de-quase-80-dos-tutores-aponta-pesquisa-do-mtur_234195.html",
+    "description": "Levantamento mostra que 93,7% consideram a oferta de hospedagem pet friendly na escolha do destino",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/09/29/4df6517e43efa39f634f1dec5180b7c2-viagemcompetdecolardivulgacao.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-03T17:59:00+00:00",
+    "source_category_raw": "Mercado - Pesquisas e Estatísticas",
+    "all_categories": [
+      "Mercado - Pesquisas e Estatísticas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": "Pesquisas e Estatísticas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.851,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "agenciabrasil",
+    "guid": "1711192 at https://agenciabrasil.ebc.com.br",
+    "title": "População pode opinar sobre plano de aeroportos para próximos 30 anos",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/populacao-pode-opinar-sobre-plano-de-aeroportos-para-proximos-30-anos",
+    "description": "O Ministério de Portos e Aeroportos abriu consulta pública da proposta do Plano Aeroviário Nacional 2026-2056 (PAN 26), documento que servirá de referência para o planejamento da rede aeroportuária brasileira nos próximos 30 anos. A consulta ficará disponível até 13 de dezembro na plataforma Brasil Participativo e é dividida em duas partes. A primeira trata da rede de aeroportos que melhor atenda à sociedade da forma como está distribuída no território. A segunda aborda as iniciativas que devem ser adotadas para a melhoria do transporte aéreo. Notícias relacionadas: Guia orienta passageiros a agirem em casos de racismo em aeroportos. Anvisa atualiza regras de segurança sanitária para aviões e aeroportos. Anac estabelece regras mais restritivas para aviação em Congonhas (SP). Elaborado pela Secretaria Nacional de Aviação Civil (SAC), o plano tem entre os objetivos orientar investimentos públicos e privados no setor e subsidiar a elaboração do próximo Plano Plurianual (PPA) da União, referente ao período de 2028 a 2031. O documento é lançado em um contexto de recordes históricos na movimentação de passageiros no país e busca promover eficiência, segurança e redução das desigualdades regionais. Durante a apresentação do documento, o gerente de Projeto da SAC, Antonio de Oliveira, disse que a contribuição social é de extrema relevância e que é grande a disposição do governo em aperfeiçoar o projeto, a partir do material que a ser apresentado durante o período de consulta pública. “Se você sentir que a sua região não foi atendida, por favor observe se a demanda da sua região está adequada. Pode sugerir uma outra demanda ou um outro aeroporto que a gente não encontrou no portfólio. A gente tem o maior prazer de refazer os estudos para contemplar o máximo possível, mas tudo baseado na metodologia.” Aeródromos A proposta apresentada à consulta pública prevê uma rede formada por 352 aeródromos considerados relevantes para o planejamento nacional. A seleção leva em conta não só a demanda por transporte aéreo, mas também fatores como acessibilidade da população, integração regional, impactos ambientais, adaptação às mudanças climáticas e redução das desigualdades territoriais. A metodologia usada permite que aeroportos sejam considerados prioritários mesmo sem apresentar, isoladamente, o maior potencial econômico. Nesses casos, são avaliados benefícios relacionados à conectividade, ao acesso a serviços e à integração do território nacional. Amazônia e São Paulo Entre os principais destaques do plano está a ampliação da conectividade de localidades isoladas, especialmente na Amazônia. O documento considera a importância da infraestrutura aeroportuária para o atendimento de comunidades remotas e dedica um cenário específico às pistas localizadas em terras indígenas e às necessidades humanitárias associadas a essas regiões. Outro tema tratado como estratégico é a infraestrutura aeroportuária da macrometrópole paulista. O estudo avaliou cenários envolvendo os aeroportos de Guarulhos, Congonhas, Viracopos, Catarina, Guarujá e São José dos Campos. A análise aponta que o crescimento da demanda poderá elevar os custos sociais associados às limitações de capacidade aeroportuária da região. O estudo também considera funções estratégicas exercidas por parte da infraestrutura aeroportuária, como apoio à aviação geral, à formação de pilotos e às atividades de manutenção aeronáutica. Estruturas analisadas Para elaborar a proposta, foram analisados 1.012 aeroportos e aeródromos em todo o país. Essa base incluiu 494 aeroportos públicos, 129 aeroportos estaduais e municipais, 24 bases aéreas, 361 áreas destinadas à implantação futura de aeroportos, quatro aeroportos de fronteira e 125 pistas indígenas administradas pela Fundação Nacional dos Povos Indígenas (Funai). O estudo foi estruturado em diferentes cenários: base, abrangendo 144 aeroportos com operação regular de passageiros; turismo, que selecionou 33 aeroportos; desenvolvimento, que identificou uma rede de 72 aeroportos com benefício social estimado em R$ 58,3 bilhões. estratégico, que reúne 103 aeródromos considerados essenciais por razões operacionais e de interesse público; humanitário, voltado às pistas de pouso situadas em terras indígenas e ao atendimento de necessidades de comunidades isoladas. Metodologia A metodologia adotada foi a Análise Socioeconômica de Custo-Benefício (ACB), que compara diferentes configurações da rede aeroportuária a partir de projeções até 2056. Entre os fatores considerados estão o crescimento populacional, a demanda futura por transporte aéreo, os custos de investimento e operação, o tempo de deslocamento dos passageiros, as emissões e a acessibilidade. *Matéria ampliada às 14h30 para incluir a fala do gerente de Projeto da SAC, Antonio de Oliveira.",
+    "image_url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "author": "Pedro Peduzzi - Repórter da Agência Brasil",
+    "pub_date": "2026-12-03T16:50:00+00:00",
+    "source_category_raw": "Economia",
+    "all_categories": [
+      "Economia",
+      "aeroportos",
+      "Infraestrutura",
+      "brasil"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.7739,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.711,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/muse-agente-ia-da-meta-chega-ao-brasil-e-ja-pode-reservar-viagens-saiba-mais_234197.html",
+    "title": "Muse, agente IA da Meta, chega ao Brasil e já pode reservar viagens; saiba mais",
+    "link": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/muse-agente-ia-da-meta-chega-ao-brasil-e-ja-pode-reservar-viagens-saiba-mais_234197.html",
+    "description": "IA já está disponível para qualquer pessoa com 18 anos ou mais no iOS, no Android e em muse.ai",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/fbf5638514082ed227546385e7298716-image23.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-03T16:35:00+00:00",
+    "source_category_raw": "Mercado - Tecnologia",
+    "all_categories": [
+      "Mercado - Tecnologia"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Tecnologia",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.647,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/12/air-france-klm-muda-de-nome-e-passa-a-se-chamar-aravel-group-veja-video_234206.html",
+    "title": "Grupo Air France-KLM muda de nome e passa a se chamar Aravel Group; veja vídeo",
+    "link": "https://www.panrotas.com.br/aviacao/empresas/2026/12/air-france-klm-muda-de-nome-e-passa-a-se-chamar-aravel-group-veja-video_234206.html",
+    "description": "Grupo europeu que reúne quatro aéreas apresenta nova identidade corporativa 22 anos após sua criação",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/2f9c8257f377d2b2c7c32539f62de137-visuelprgroup.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-03T16:08:00+00:00",
+    "source_category_raw": "Aviação - Empresas",
+    "all_categories": [
+      "Aviação - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.845,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/mapa-do-turismo-brasileiro-ultrapassa-marca-de-3-mil-municipios-cadastrados_234202.html",
+    "title": "Mapa do Turismo Brasileiro ultrapassa marca de 3 mil municípios cadastrados",
+    "link": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/mapa-do-turismo-brasileiro-ultrapassa-marca-de-3-mil-municipios-cadastrados_234202.html",
+    "description": "Plataforma do Ministério do Turismo reúne 3 mil cidades em 363 regiões turísticas; 15 aderiram em novembro",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/cada9a92d9e72f90b5d4d2c295cd5d4f-unnamed20261203t121416.399.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-03T15:48:00+00:00",
+    "source_category_raw": "Mercado - Economia e Política",
+    "all_categories": [
+      "Mercado - Economia e Política"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.5122,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.522,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/eventos/2026/12/sesc-promove-shows-e-atividades-sobre-culturas-afro-brasileiras-e-indigenas-em-paraty-rj_234203.html",
+    "title": "Sesc promove shows e atividades sobre culturas afro-brasileiras e indígenas em Paraty (RJ)",
+    "link": "https://www.panrotas.com.br/destinos/eventos/2026/12/sesc-promove-shows-e-atividades-sobre-culturas-afro-brasileiras-e-indigenas-em-paraty-rj_234203.html",
+    "description": "Evento reúne nomes como Fabiana Cozza, Maciel Salú, Brisa Flow e Djuena Tikuna",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/c911ad18219a297f1885a910e08cf879-img3596.jpg.jpeg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-03T15:41:00+00:00",
+    "source_category_raw": "Destinos - Eventos",
+    "all_categories": [
+      "Destinos - Eventos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.644,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/aeroporto-internacional-de-nova-york-jfk-inaugura-terminal-6-veja-fotos_234201.html",
+    "title": "Aeroporto Internacional de Nova York/JFK inaugura Terminal 6; veja fotos",
+    "link": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/aeroporto-internacional-de-nova-york-jfk-inaugura-terminal-6-veja-fotos_234201.html",
+    "description": "Nova estrutura integra projeto de modernização de US$ 19 bilhões e reúne seis aéreas neste princípio",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/7a56a7fe6431a2752659c5f7bdda5afc-jfkt6checkinhero2x1.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-03T15:21:00+00:00",
+    "source_category_raw": "Aviação - Aeroportos",
+    "all_categories": [
+      "Aviação - Aeroportos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Aeroportos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.843,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/icebergs-focas-renas-e-uma-caverna-azul-mais-um-dia-de-famtour-da-flot-pela-islandia_234196.html",
+    "title": "Icebergs, focas, renas e uma caverna azul: mais um dia de famtour da Flot pela Islândia",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/icebergs-focas-renas-e-uma-caverna-azul-mais-um-dia-de-famtour-da-flot-pela-islandia_234196.html",
+    "description": "Na costa sul da Islândia, grupo de agentes visitou a lagoa Jökulsárlón e caminhou por uma caverna de gelo",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/3b7a80ddedaefc19b711dcb227c1665d-dsc09424.jpg",
+    "author": "Luiza Lorenzetti",
+    "pub_date": "2026-12-03T14:53:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.642,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/dia-das-pessoas-com-deficiencia-direitos-no-aviao-e-no-aeroporto-que-pouca-gente-conhece_234192.html",
+    "title": "Dia das Pessoas com Deficiência: direitos no avião e no aeroporto que pouca gente conhece",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/dia-das-pessoas-com-deficiencia-direitos-no-aviao-e-no-aeroporto-que-pouca-gente-conhece_234192.html",
+    "description": "Acompanhante paga no máximo 20% do bilhete, e o aviso à aérea vai até 72 horas antes do voo",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/e9c52fae5da3114d1014c0eaffd17481-acessibilidadenoaeroporto.png",
+    "author": "T&#225;rik El Zein",
+    "pub_date": "2026-12-03T14:00:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.64,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/rio-pode-cobrar-taxa-de-r-15-por-diaria-de-turistas-e-nao-residentes-entenda_234194.html",
+    "title": "Rio pode cobrar taxa de R$ 15 por diária de turistas e não residentes; entenda",
+    "link": "https://www.panrotas.com.br/mercado/destinos/2026/12/rio-pode-cobrar-taxa-de-r-15-por-diaria-de-turistas-e-nao-residentes-entenda_234194.html",
+    "description": "Projeto será votado nesta hoje (3) e pode incluir brasileiros e moradores de cidades vizinhas",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/12/01/5ad12de888b08f7855f355033acefcad-riodejaneirovisaocristo2fotoricardozerrennerlarge.jpeg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-03T13:53:00+00:00",
+    "source_category_raw": "Mercado - Destinos",
+    "all_categories": [
+      "Mercado - Destinos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Destinos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.639,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/setor-de-eventos-gera-126-mil-empregos-ate-outubro-319-menos-que-em-2025_234182.html",
+    "title": "Setor de eventos gera 12,6 mil empregos até outubro, 31,9% menos que em 2025",
+    "link": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/setor-de-eventos-gera-126-mil-empregos-ate-outubro-319-menos-que-em-2025_234182.html",
+    "description": "Consumo em recreação chega a R$ 128,74 bilhões no ano, recorde da série, segundo Radar Econômico da Abrape",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/1a9a0126c3aa84ce1b8142b4c4cbe068-arduinofoto2511261692.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-03T13:19:00+00:00",
+    "source_category_raw": "Mercado - Economia e Política",
+    "all_categories": [
+      "Mercado - Economia e Política"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.3745,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.481,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/inauguracoes/2026/12/aviva-lanca-incanto-residence-club-com-apartamentos-para-ate-oito-pessoas-veja-fotos_234188.html",
+    "title": "Aviva lança InCanto Residence Club com apartamentos para até oito pessoas; veja fotos",
+    "link": "https://www.panrotas.com.br/hotelaria/inauguracoes/2026/12/aviva-lanca-incanto-residence-club-com-apartamentos-para-ate-oito-pessoas-veja-fotos_234188.html",
+    "description": "Empreendimento de alto padrão na Costa do Sauípe tem Valor Geral de Vendas projetado em R$ 1 bilhão",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/4336d76b499477e8a449afb445cb8e12-1025ext07fachadav1hr.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-03T13:16:00+00:00",
+    "source_category_raw": "Hotelaria - Inaugurações",
+    "all_categories": [
+      "Hotelaria - Inaugurações"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": "Inaugurações",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.638,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/12/governo-prepara-pacote-de-r-3-bi-para-apoiar-companhias-aereas_234190.html",
+    "title": "Governo prepara pacote de R$ 3 bi para apoiar companhias aéreas",
+    "link": "https://www.panrotas.com.br/aviacao/empresas/2026/12/governo-prepara-pacote-de-r-3-bi-para-apoiar-companhias-aereas_234190.html",
+    "description": "Medidas incluem crédito para capital de giro, manutenção de imposto sobre leasing e adiamento de tarifas",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2024/10/22/a1aee8d1d2aae64cf8aac74db335791b-aenacgh00484.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-03T13:07:00+00:00",
+    "source_category_raw": "Aviação - Empresas",
+    "all_categories": [
+      "Aviação - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.837,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/destinos/eventos/2026/12/travel-south-usa-encerra-evento-em-nashville-e-ira-para-virginia-em-2027-veja-fotos_234189.html",
     "title": "Travel South USA encerra evento em Nashville e irá para Virginia em 2027; veja fotos",
     "link": "https://www.panrotas.com.br/destinos/eventos/2026/12/travel-south-usa-encerra-evento-em-nashville-e-ira-para-virginia-em-2027-veja-fotos_234189.html",
@@ -19,7 +715,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.673,
+    "destaque_score": 0.618,
     "layout_tier": "grade"
   },
   {
@@ -42,7 +738,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.668,
+    "destaque_score": 0.615,
     "layout_tier": "grade"
   },
   {
@@ -65,7 +761,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.648,
+    "destaque_score": 0.604,
     "layout_tier": "grade"
   },
   {
@@ -88,7 +784,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.648,
+    "destaque_score": 0.604,
     "layout_tier": "grade"
   },
   {
@@ -111,7 +807,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.647,
+    "destaque_score": 0.604,
     "layout_tier": "grade"
   },
   {
@@ -134,7 +830,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.647,
+    "destaque_score": 0.604,
     "layout_tier": "grade"
   },
   {
@@ -157,7 +853,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.647,
+    "destaque_score": 0.604,
     "layout_tier": "grade"
   },
   {
@@ -180,7 +876,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.646,
+    "destaque_score": 0.603,
     "layout_tier": "grade"
   },
   {
@@ -203,7 +899,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.646,
+    "destaque_score": 0.603,
     "layout_tier": "grade"
   },
   {
@@ -226,7 +922,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.845,
+    "destaque_score": 0.803,
     "layout_tier": "manchete"
   },
   {
@@ -249,7 +945,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.844,
+    "destaque_score": 0.802,
     "layout_tier": "manchete"
   },
   {
@@ -272,7 +968,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.843,
+    "destaque_score": 0.802,
     "layout_tier": "manchete"
   },
   {
@@ -295,7 +991,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.843,
+    "destaque_score": 0.801,
     "layout_tier": "manchete"
   },
   {
@@ -318,7 +1014,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.64,
+    "destaque_score": 0.6,
     "layout_tier": "grade"
   },
   {
@@ -341,7 +1037,7 @@
     "category_mapping_confidence": 0.6222,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.744,
+    "destaque_score": 0.704,
     "layout_tier": "manchete"
   },
   {
@@ -364,7 +1060,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.636,
+    "destaque_score": 0.598,
     "layout_tier": "grade"
   },
   {
@@ -387,7 +1083,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.635,
+    "destaque_score": 0.597,
     "layout_tier": "grade"
   },
   {
@@ -410,7 +1106,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.635,
+    "destaque_score": 0.597,
     "layout_tier": "grade"
   },
   {
@@ -433,7 +1129,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.635,
+    "destaque_score": 0.597,
     "layout_tier": "grade"
   },
   {
@@ -456,7 +1152,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.634,
+    "destaque_score": 0.597,
     "layout_tier": "grade"
   },
   {
@@ -479,7 +1175,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.634,
+    "destaque_score": 0.597,
     "layout_tier": "grade"
   },
   {
@@ -502,7 +1198,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.633,
+    "destaque_score": 0.596,
     "layout_tier": "grade"
   },
   {
@@ -525,7 +1221,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.633,
+    "destaque_score": 0.596,
     "layout_tier": "grade"
   },
   {
@@ -548,7 +1244,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.833,
+    "destaque_score": 0.796,
     "layout_tier": "manchete"
   },
   {
@@ -571,7 +1267,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.632,
+    "destaque_score": 0.596,
     "layout_tier": "grade"
   },
   {
@@ -594,7 +1290,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.631,
+    "destaque_score": 0.595,
     "layout_tier": "grade"
   },
   {
@@ -617,7 +1313,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.631,
+    "destaque_score": 0.595,
     "layout_tier": "grade"
   },
   {
@@ -640,7 +1336,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.63,
+    "destaque_score": 0.594,
     "layout_tier": "grade"
   },
   {
@@ -663,7 +1359,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.629,
+    "destaque_score": 0.594,
     "layout_tier": "grade"
   },
   {
@@ -686,7 +1382,7 @@
     "category_mapping_confidence": 0.321,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.659,
+    "destaque_score": 0.624,
     "layout_tier": "grade"
   },
   {
@@ -709,7 +1405,7 @@
     "category_mapping_confidence": 0.7214,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.55,
-    "destaque_score": 0.759,
+    "destaque_score": 0.724,
     "layout_tier": "manchete"
   },
   {
@@ -732,7 +1428,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.61,
+    "destaque_score": 0.583,
     "layout_tier": "grade"
   },
   {
@@ -755,7 +1451,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.607,
+    "destaque_score": 0.582,
     "layout_tier": "grade"
   },
   {
@@ -778,7 +1474,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.605,
+    "destaque_score": 0.581,
     "layout_tier": "grade"
   },
   {
@@ -801,7 +1497,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.605,
+    "destaque_score": 0.58,
     "layout_tier": "grade"
   },
   {
@@ -824,7 +1520,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.804,
+    "destaque_score": 0.78,
     "layout_tier": "manchete"
   },
   {
@@ -847,7 +1543,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.6,
+    "destaque_score": 0.578,
     "layout_tier": "grade"
   },
   {
@@ -870,7 +1566,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.599,
+    "destaque_score": 0.577,
     "layout_tier": "grade"
   },
   {
@@ -893,7 +1589,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.798,
+    "destaque_score": 0.776,
     "layout_tier": "manchete"
   },
   {
@@ -916,7 +1612,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.597,
+    "destaque_score": 0.576,
     "layout_tier": "grade"
   },
   {
@@ -939,7 +1635,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.597,
+    "destaque_score": 0.576,
     "layout_tier": "grade"
   },
   {
@@ -962,7 +1658,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.597,
+    "destaque_score": 0.576,
     "layout_tier": "grade"
   },
   {
@@ -985,7 +1681,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.796,
+    "destaque_score": 0.776,
     "layout_tier": "manchete"
   },
   {
@@ -1008,7 +1704,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.596,
+    "destaque_score": 0.575,
     "layout_tier": "grade"
   },
   {
@@ -1029,7 +1725,7 @@
     "category_mapping_confidence": 0.3538,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.364,
+    "destaque_score": 0.293,
     "layout_tier": "condensado"
   },
   {
@@ -1073,7 +1769,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.594,
+    "destaque_score": 0.574,
     "layout_tier": "grade"
   },
   {
@@ -1096,7 +1792,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.593,
+    "destaque_score": 0.574,
     "layout_tier": "grade"
   },
   {
@@ -1119,7 +1815,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.593,
+    "destaque_score": 0.574,
     "layout_tier": "grade"
   },
   {
@@ -1142,7 +1838,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.593,
+    "destaque_score": 0.574,
     "layout_tier": "grade"
   },
   {
@@ -1165,7 +1861,7 @@
     "category_mapping_confidence": 0.5835,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.689,
+    "destaque_score": 0.67,
     "layout_tier": "grade"
   },
   {
@@ -1188,7 +1884,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.593,
+    "destaque_score": 0.574,
     "layout_tier": "grade"
   },
   {
@@ -1211,7 +1907,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.792,
+    "destaque_score": 0.773,
     "layout_tier": "manchete"
   },
   {
@@ -1234,7 +1930,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.592,
+    "destaque_score": 0.573,
     "layout_tier": "grade"
   },
   {
@@ -1257,7 +1953,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.59,
+    "destaque_score": 0.572,
     "layout_tier": "grade"
   },
   {
@@ -1308,7 +2004,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.59,
+    "destaque_score": 0.572,
     "layout_tier": "grade"
   },
   {
@@ -1352,7 +2048,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.778,
+    "destaque_score": 0.765,
     "layout_tier": "manchete"
   }
 ]
