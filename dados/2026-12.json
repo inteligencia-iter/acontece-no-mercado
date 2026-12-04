@@ -1,5 +1,199 @@
 [
   {
+    "source_id": "agenciabrasil",
+    "guid": "1711396 at https://agenciabrasil.ebc.com.br",
+    "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+    "description": "O mercado financeiro brasileiro encerrou esta sexta-feira (4) com dólar acima de R$ 5,70 e bolsa em queda pelo quarto pregão consecutivo. A moeda estadunidense avançou cerca de 0,5% no dia e acumulou valorização de 3,5% na semana. O Ibovespa recuou 0,25%, fechando próximo dos 170,3 mil pontos. Notícias relacionadas: Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal. Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas. Mercado eleva projeções de inflação e dólar para 2026. No exterior, dados mais fracos do mercado de trabalho dos Estados Unidos influenciaram os negócios. O petróleo também terminou o dia em baixa, com alívio nas preocupações com o fornecimento global. Números do dia: dólar à vista: R$ 5,7084 (+0,39%); Ibovespa: 170.284,48 pontos (-0,25%); petróleo WTI (janeiro): US$ 83,15 (-1,43%); petróleo Brent (fevereiro): US$ 91,63 (-1,41%); DXY (índice do dólar): 104,904 (-0,13%). Câmbio O dólar comercial fechou em alta de 0,39%, cotado em R$ 5,708, e completou cinco pregões consecutivos de valorização. Na semana, a moeda acumulou avanço de 3,50%. No ano, a alta chegou a aproximadamente 4%. A cautela dos investidores em relação à política fiscal brasileira continuou pressionando o câmbio. O mercado aguarda a apresentação de novas medidas de ajuste das contas públicas pelo governo federal, prevista para a próxima semana. Durante a manhã, as preocupações fiscais levaram a moeda estadunidense à máxima de R$ 5,7140, com alta de 0,62%. Posteriormente, a cotação recuou até a mínima de R$ 5,668, após a divulgação de informações de que a atual equipe econômica discutiria as medidas fiscais com o futuro ministro da Fazenda, Luiz Carlos Trabuco , neste fim de semana. A expectativa é que as propostas sejam apresentadas ao presidente Luiz Inácio Lula da Silva no início da próxima semana. Apesar da reação inicial positiva à notícia, o dólar voltou a ganhar força na reta final dos negócios e encerrou acima de R$ 5,70. No cenário internacional, o relatório de emprego dos Estados Unidos, conhecido como payroll, mostrou o fechamento de 6 mil vagas de trabalho em novembro, resultado abaixo das expectativas do mercado, que projetavam a criação de 90 mil postos. Os dados contribuíram para a queda dos rendimentos dos títulos do Tesouro dos Estados Unidos e para o recuo do dólar diante de moedas fortes. O índice DXY, que mede o desempenho do dólar diante de moedas fortes, terminou o dia em baixa de 0,13%, aos 104,904 pontos. Na comparação com divisas de países emergentes, porém, a moeda estadunidense subiu. Ibovespa tem quarta queda O Ibovespa fechou em baixa de 0,25%, aos 170.284,48 pontos, e registrou a quarta sessão consecutiva de perdas. Durante o pregão, o índice oscilou entre a mínima de 170.157,79 pontos e a máxima de 171.915,71 pontos. Na semana, a Bolsa acumulou queda de 3,56%. No ano, ainda registra valorização de 5,68%. O volume financeiro movimentado nesta sexta-feira foi de R$ 24,74 bilhões. O desempenho do mercado acionário brasileiro foi influenciado principalmente pelas incertezas em relação ao pacote fiscal do governo federal. No cenário externo, o payroll reduziu as apostas em um aumento mais intenso dos juros pelo Federal Reserve (Fed), favorecendo parcialmente os mercados de ações de países emergentes. A agenda econômica da próxima semana também inclui a decisão de política monetária do Banco Central brasileiro. As expectativas do mercado apontam para a manutenção da Taxa Selic (juros básicos da economia) em 13,75% ao ano. Petróleo fecha em baixa Os preços internacionais do petróleo encerraram a sexta-feira em queda, acumulando perdas na semana. As cotações foram pressionadas pela expectativa de aumento da oferta global e pelos dados de estoques dos Estados Unidos, embora as tensões geopolíticas no Oriente Médio tenham limitado o recuo. Referência para as negociações internacionais, o barril do tipo Brent para fevereiro recuou 1,41%, encerrando a sessão cotado a US$ 91,63. O petróleo WTI para janeiro, negociado nos Estados Unidos, caiu 1,43% e fechou a US$ 83,15 por barril. Entre os fatores de pressão sobre os preços estão os dados divulgados pela Administração de Informação de Energia dos Estados Unidos, que apontaram aumento dos estoques de petróleo e maior atividade das refinarias no país. No Oriente Médio, as tensões no Estreito de Ormuz continuaram no radar dos investidores. O governo iraniano afirmou que três petroleiros foram atingidos por explosões e incêndios após contato com minas marítimas na região desde a noite de quinta-feira (3). *com informações da Reuters.",
+    "image_url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "author": "Wellton Máximo – Repórter da Agência Brasil*",
+    "pub_date": "2026-12-04T22:43:00+00:00",
+    "source_category_raw": "Economia",
+    "all_categories": [
+      "Economia",
+      "dólar",
+      "Ibovespa",
+      "petróleo",
+      "EUA"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.6651,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.6,
+    "destaque_score": 0.731,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "agenciabrasil",
+    "guid": "1711360 at https://agenciabrasil.ebc.com.br",
+    "title": "Balança comercial tem segundo maior superávit para meses de novembro",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/balanca-comercial-tem-segundo-maior-superavit-para-meses-de-novembro",
+    "description": "A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro, 33% a mais do que o verificado no mesmo mês de 2025 (US$ 5,76 bilhões). O valor é o segundo melhor para o mês desde o início da série histórica, em 1989. Só perde para novembro de 2023, quando o saldo comercial ficou positivo em US$ 8,79 bilhões. Os preços do petróleo, dos combustíveis, de cereais e do milho contribuíram para o resultado. Além disso, o desempenho foi impulsionado pelo crescimento das exportações, que avançaram 24,4% no período, segundo dados divulgados nesta sexta-feira (4) pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (Mdic) . Notícias relacionadas: Balança comercial tem maior superávit para outubro desde 1989. Balança comercial tem superávit de US$ 7,74 bilhões em setembro. Balança comercial tem superávit de US$ 7,4 bilhões em agosto. Principais números • superávit: US$ 7,66 bilhões (+33% ante novembro de 2025); • exportações: US$ 35,04 bilhões (+24,4%); • importações: US$ 27,37 bilhões (+22,2%); • corrente de comércio: US$ 62,41 bilhões (+23,4%). A corrente de comércio, soma de exportações e importações, alcançou US$ 62,41 bilhões, o maior valor já registrado para meses de novembro na série histórica. Exportações crescem O aumento das vendas externas foi liderado pela indústria extrativa, seguida pela pela indústria de transformação e pela agropecuária. Exportações por setor: • indústria extrativa: US$ 18,11 bilhões (+13,7% ante novembro de 2025); • indústria de transformação: US$ 10,06 bilhões (+55,9%); • agropecuária: US$ 6,68 bilhões (+19,1%). Produtos em destaque: • indústria extrativa: petróleo bruto (+126,9% ante novembro do ano passado), minérios de cobre e concentrados (+32%); • indústria de transformação: combustíveis (+106,4%), farelos de soja (+114,6%); • agropecuária: milho (+52,8%); animais vivos, exceto pescados (+64%); centeio e aveia (de US$ 1,15 milhão para US$ 281,5 milhões, alta de 24 mil por cento). Segundo o Mdic, a disparada nas vendas de centeio e aveia deve-se à abertura do mercado chinês para o sorgo brasileiro. O Brasil e a China assinaram o acordo fitossanitário em novembro de 2024, mas os resultados começam a aparecer mais de um ano depois na balança comercial. No caso do petróleo, o crescimento da produção e o aumento de 68,6% nos preços médios, após o agravamento da guerra no Oriente Médio, elevaram as exportações. Destinos das vendas As exportações cresceram para a maior parte dos principais mercados do Brasil, incluindo os Estados Unidos, apesar das tensões comerciais entre os dois países. No entanto, as vendas para a China desaceleraram e subiram 8,9% em relação a novembro do ano passado, por causa do fim da cota para as vendas de carnes. Exportações por região: • Europa: US$ 7,39 bilhões (+37,3%); • América do Norte: US$ 4,96 bilhões (+29,5%); • América do Sul: US$ 3,88 bilhões (+17,9%); • Ásia: US$ 14,49 bilhões (+18,5%). As vendas para os Estados Unidos avançaram 45,5% em novembro, mesmo em meio à aplicação de novas tarifas sobre produtos brasileiros. Isso porque produtos de aviação e itens como carne e suco de laranja foram excluídos do tarifaço após negociações. Com o resultado de novembro, as exportações para os Estados Unidos registram crescimento acumulado de 3,8% do ano. Para a União Europeia, o crescimento pode ser explicado pelo acordo com o Mercosul, que está impulsionando as vendas, principalmente de alimentos, para o bloco. Importações avançam As compras brasileiras no exterior subiram 22,2%, impulsionada principalmente pela importação de uma plataforma de petróleo de cerca de US$ 3 bilhões. Também influenciaram o resultado o aumento na compra de combustíveis, cujos preços subiram 72,4% em novembro na comparação com o mesmo mês de 2025. Importações por categoria: • bens de capital: US$ 6,6 bilhões (+86,9%); • bens intermediários: US$ 12,9 bilhões (+1,7%); • bens de consumo: US$ 4,2 bilhões (+10,6%); • combustíveis: US$ 3,7 bilhões (+53,3%, impulsionada pela alta de 67,6% no preço). No caso dos bens de capital, não fosse a importação da plataforma de petróleo, o resultado teria ficado praticamente estável. Isso porque a diminuição do ritmo de crescimento da economia provocada pelos juros altos está desacelerando os investimentos da indústria, principal compradora de máquinas. Acumulado de 2026 No acumulado de janeiro a novembro, a balança comercial registrou superávit de US$ 78,47 bilhões. Esse é o segundo melhor resultado da história, só perdendo para 2023 (US$ 89,58 bilhões). No período: • exportações: US$ 356,75 bilhões (+12,3%); • importações: US$ 278,27 bilhões (+7,5%). Projeções Em outubro, o Mdic revisou para baixo sua projeção para 2026. A estimativa de superávit da balança comercial passou de US$ 90 bilhões para US$ 84,4 bilhões. Mesmo com a queda, o resultado seria o segundo melhor para um ano desde o início da série histórica, em 1989. Só perderia para 2023 (US$ 98,8 bilhões). A previsão de exportações foi reduzida de US$ 394,4 bilhões para US$ 382,5 bilhões. A projeção para as importações passou de US$ 304,4 bilhões para US$ 298,1 bilhões. As estimativas estão mais otimistas que a das instituições financeiras. Segundo o boletim Focus, pesquisa semanal com instituições financeiras divulgada pelo Banco Central, os analistas de mercado projetam superávit comercial de US$ 80,5 bilhões para este ano.",
+    "image_url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "author": "Wellton Máximo – Repórter da Agência Brasil",
+    "pub_date": "2026-12-04T20:20:00+00:00",
+    "source_category_raw": "Economia",
+    "all_categories": [
+      "Economia",
+      "balança comercial",
+      "petróleo",
+      "Combustíveis"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.6601,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.72,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "agenciabrasil",
+    "guid": "1711335 at https://agenciabrasil.ebc.com.br",
+    "title": "Fim da escala 6x1: governo publica regras para jornadas especiais",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
+    "description": "Portaria do Ministério do Trabalho e Emprego publicada nesta quinta-feira (3) no Diário Oficial da União estabelece regras para atividades consideradas regimes especiais após a promulgação da emenda à Constituição que acabou com a escala 6x1 e instituiu dois dias de folga semanais remunerados. As categorias abarcadas pelo texto incluem: telefonistas; operadores de teleatendimento ou telemarketing; trabalhadores em minas de subsolo; artistas e técnicos em espetáculos de diversões; radialistas e jornalistas; trabalhadores em serviços auxiliares de transporte aéreo. Notícias relacionadas: Fim da escala 6x1 exige atualização no eSocial até 15 de janeiro. Dino marca audiência de conciliação sobre fim da escala 6x1. Fim da escala 6x1 traz esperança de mais tempo para família e saúde. Para esses profissionais, a publicação define que o modelo de compensação de horários deve garantir o controle dos riscos ocupacionais, preservadas as pausas e os intervalos previstos na regulamentação específica aplicáveis a cada atividade. A duração habitual do trabalho dessas categorias poderá, excepcionalmente, ser compensada mediante convenção ou acordo coletivo de trabalho, desde que a média de duração de trabalho não ultrapasse o limite constitucional de 42 horas, garantindo o repouso semanal de dois dias. A portaria trata também dos repousos semanais de trabalhadores em regime de permanência continuada fora da base contratual ou do domicílio, cuja atividade, em razão das condições técnicas ou operacionais, exija permanência fora da base contratual ou de seu domicílio por período superior a sete dias consecutivos. Para esses casos, a norma define o ciclo de trabalho como o período contínuo compreendido entre a apresentação do trabalhador para o início do deslocamento ou da escala de trabalho e o retorno à base contratual ou ao domicílio, ainda que antes do término previsto. Regime de compensação Em nota, o ministério informou que a convenção ou o acordo coletivo de trabalho poderá estabelecer regime de compensação de horários e de repousos semanais para trabalhadores com permanência fora da base contratual ou do domicílio, admitida a fruição dos repousos em mês-calendário subsequente. O regime aplica-se exclusivamente a: motoristas profissionais empregados no transporte rodoviário de cargas ou de passageiros em viagens de longa distância; petroleiros em unidades marítimas ou locais de difícil acesso; aquaviários embarcados; aeronautas em atividades que impliquem afastamento contínuo da base contratual; trabalhadores da mineração em locais remotos com alojamento fornecido pelo empregador. “A apuração e o diferimento dos repousos semanais serão feitos por ciclo de trabalho, e os repousos diferidos deverão ser usufruídos imediatamente após o retorno do trabalhador à sua base contratual ou ao domicílio, vedada a compensação de saldos entre ciclos de trabalho distintos”, informou a pasta. O registro desses repousos deverá ser mantido à disposição da fiscalização do trabalho. “O diferimento dos repousos não autoriza a supressão dos intervalos, das pausas e dos descansos previstos na legislação específica”, reforçou a nota. Teleatendimento e telemarketing A portaria também estabelece regras de transição para trabalhadores em atividades de teleatendimento e telemarketing. Mediante convenção ou acordo coletivo de trabalho, poderá ser estabelecido regime de compensação com jornadas diárias de até sete horas e 12 minutos, respeitado o limite de 36 horas semanais, no período de 16 de dezembro de 2026 a 15 de dezembro de 2027, e de até 6 horas e 48 minutos, respeitado o limite de 34 horas semanais, no período de 16 de dezembro de 2027 a 15 de dezembro de 2028. Em ambos os períodos, deverão ser assegurados dois dias de repouso semanal. “A adoção desse regime deverá ser acompanhada da revisão das avaliações ergonômicas, conforme aplicável, para adequação das pausas e da organização do trabalho, bem como da incorporação das medidas decorrentes dessa revisão ao Programa de Gerenciamento de Riscos”, informou o ministério. A partir de 16 de dezembro de 2028, o tempo de trabalho em efetiva atividade de teleatendimento e telemarketing será de, no máximo, seis horas diárias e 30 horas semanais, incluídas as pausas, sem prejuízo da remuneração. A eventual prorrogação deverá observar a legislação, preservadas as pausas e respeitado o limite de 30 horas semanais de efetiva atividade.",
+    "image_url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "author": "Paula Laboissière – Repórter da Agência Brasil",
+    "pub_date": "2026-12-04T18:50:00+00:00",
+    "source_category_raw": "Economia",
+    "all_categories": [
+      "Economia",
+      "fim da escala 6x1",
+      "Ministério do Trabalho",
+      "Diário Oficial da União"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.5506,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.687,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/azul-cresce-quase-80-em-faturamento-de-produtos-disney-no-terceiro-trimestre_234249.html",
+    "title": "Azul cresce quase 80% em faturamento de produtos Disney no terceiro trimestre",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/azul-cresce-quase-80-em-faturamento-de-produtos-disney-no-terceiro-trimestre_234249.html",
+    "description": "Número de agências de viagens e lojas com vendas desses produtos aumentou 34,3% no mesmo período",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/11/13/48383fe26f75f573b554b78a0d703777-magickingdom.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-04T18:26:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.678,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/entidades-voltam-a-pedir-suspensao-temporaria-do-ees-as-vesperas-do-natal-e-reveillon_234244.html",
+    "title": "Entidades voltam a pedir suspensão temporária do EES às vésperas do Natal e Réveillon",
+    "link": "https://www.panrotas.com.br/mercado/destinos/2026/12/entidades-voltam-a-pedir-suspensao-temporaria-do-ees-as-vesperas-do-natal-e-reveillon_234244.html",
+    "description": "Pedido acontece às vésperas do início das festividades de Natal e Réveillon em todo o mundo",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/06/10/6a754820048406c3ff70c4cdbb2e8e1d-headerimageees.jpeg",
+    "author": "Not&#237;cia do Publituris",
+    "pub_date": "2026-12-04T17:23:00+00:00",
+    "source_category_raw": "Mercado - Destinos",
+    "all_categories": [
+      "Mercado - Destinos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Destinos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.674,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/velle-passa-a-vender-cruzeiros-fluviais-fretados-da-transcend-cruises-no-brasil_234243.html",
+    "title": "Velle passa a vender cruzeiros fluviais fretados da Transcend Cruises no Brasil",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/velle-passa-a-vender-cruzeiros-fluviais-fretados-da-transcend-cruises-no-brasil_234243.html",
+    "description": "Companhia opera só no modelo de charter, com navios para até 120 hóspedes nos rios Reno e Danúbio",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/04/0045aad9119c1286c18790f766c7f0d1-unnamed19.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-04T17:10:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.674,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/msc-world-asia-e-inaugurado-em-cerimonia-na-franca-primeira-viagem-parte-hoje-4_234240.html",
+    "title": "MSC World Asia é inaugurado em cerimônia na França; primeira viagem parte hoje (4)",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/msc-world-asia-e-inaugurado-em-cerimonia-na-franca-primeira-viagem-parte-hoje-4_234240.html",
+    "description": "Navio promete reunir os melhores elementos da classe World, desenvolvida com base no conceito de distritos",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/04/bcc39389979161a84632627023ae44c0-unnamed1.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-04T17:06:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.673,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/orinter-bate-recorde-em-novembro-e-atende-mais-de-100-mil-passageiros-na-black-friday_234241.html",
+    "title": "Orinter bate recorde em novembro e atende mais de 100 mil passageiros na Black Friday",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/orinter-bate-recorde-em-novembro-e-atende-mais-de-100-mil-passageiros-na-black-friday_234241.html",
+    "description": "Mais de sete mil agências de viagens aproveitaram a campanha da operadora, que durou o mês inteiro",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/04/8a9fddfb5b084e724dc253c42917d1eb-timeoritner2.jpeg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-04T17:03:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.673,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "valor_economico",
     "guid": "CBMiwAFBVV95cUxQR3l3Nmx0U0pTU1B4N2tMdkZXQ3JpbFl2OTVmcllmaTJvckg2eGpyUTVkVmJ3LUNRUTZhSFpSbVhxRTlrUVhYNEIzZkRFVVFabEpUU19Wc2FGSC1XNEdFNzBXeWZ4eFphbGdXeHk4NkNZUHFqT0F3cmFVYkl4dkhRQXpYajdQVVhic2hyQ2NpVVVwb0VsWm1ONVdvdGR2OHM1NFZnblNYbWp5LWM3TEZDSWdIRmM2ZHZlWGo0RjVlU3DSAc8BQVVfeXFMTm0zUFlYcS1LeHJUZHVocWVNZ0kzNmpwcWNBZkdXRnU0QjFEZ3JpcXdGeEFBWHVEbl9jSFFaWEhXc2hlTmRaLWRhWmxPSm9YdzZhOVFVNWlOdjNraXhmMmdaQkVZUllWemZZcmVaMkpKdTd3R2RiQk96el9KWUE0QVV6dEs2Rmk2dnR2ZlctdkRPdW1UNVl0dF9ra0ZnWkZUc2gwWDR1RXJxSktRSXIyR195YVA5NzRicEhGMXBlUjcydGtCMnpmVnN0b21jRDg4",
     "title": "Helinho de Souza capacita assessores de visto americano",
@@ -18,6 +212,27 @@
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
     "destaque_score": 0.429,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "valor_economico",
+    "guid": "CBMizwFBVV95cUxObTNQWVhxLUt4clRkdWhxZU1nSTM2anBxY0FmR1dGdTRCMURncmlxd0Z4QUFYdURuX2NIUVpYSFdzaGVOZFotZGFabE9Kb1h3NmE5UVU1aU52M2tpeGYyZ1pCRVlSWVZ6ZllyZVoySkp1N3dHZGJCT3p6X0pZQTRBVXp0SzZGaTZ2dHZmVy12RE91bVQ1WXR0X2trRmdaRlRzaDBYNHVFcnFKS1FJcjJHX3lhUDk3NGJwSEYxcGVSNzJ0a0IyemZWc3RvbWNEODjSAc8BQVVfeXFMTm0zUFlYcS1LeHJUZHVocWVNZ0kzNmpwcWNBZkdXRnU0QjFEZ3JpcXdGeEFBWHVEbl9jSFFaWEhXc2hlTmRaLWRhWmxPSm9YdzZhOVFVNWlOdjNraXhmMmdaQkVZUllWemZZcmVaMkpKdTd3R2RiQk96el9KWUE0QVV6dEs2Rmk2dnR2ZlctdkRPdW1UNVl0dF9ra0ZnWkZUc2gwWDR1RXJxSktRSXIyR195YVA5NzRicEhGMXBlUjcydGtCMnpmVnN0b21jRDg4",
+    "title": "Helinho de Souza capacita assessores de visto americano",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObTNQWVhxLUt4clRkdWhxZU1nSTM2anBxY0FmR1dGdTRCMURncmlxd0Z4QUFYdURuX2NIUVpYSFdzaGVOZFotZGFabE9Kb1h3NmE5UVU1aU52M2tpeGYyZ1pCRVlSWVZ6ZllyZVoySkp1N3dHZGJCT3p6X0pZQTRBVXp0SzZGaTZ2dHZmVy12RE91bVQ1WXR0X2trRmdaRlRzaDBYNHVFcnFKS1FJcjJHX3lhUDk3NGJwSEYxcGVSNzJ0a0IyemZWc3RvbWNEODjSAc8BQVVfeXFMTm0zUFlYcS1LeHJUZHVocWVNZ0kzNmpwcWNBZkdXRnU0QjFEZ3JpcXdGeEFBWHVEbl9jSFFaWEhXc2hlTmRaLWRhWmxPSm9YdzZhOVFVNWlOdjNraXhmMmdaQkVZUllWemZZcmVaMkpKdTd3R2RiQk96el9KWUE0QVV6dEs2Rmk2dnR2ZlctdkRPdW1UNVl0dF9ra0ZnWkZUc2gwWDR1RXJxSktRSXIyR195YVA5NzRicEhGMXBlUjcydGtCMnpmVnN0b21jRDg4?oc=5",
+    "description": "Helinho de Souza capacita assessores de visto americano Valor Econômico",
+    "image_url": null,
+    "author": "",
+    "pub_date": "2026-12-04T16:11:12+00:00",
+    "source_category_raw": null,
+    "all_categories": [],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.4105,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.403,
     "layout_tier": "grade"
   },
   {
@@ -40,7 +255,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.893,
+    "destaque_score": 0.867,
     "layout_tier": "manchete"
   },
   {
@@ -63,8 +278,123 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.89,
+    "destaque_score": 0.865,
     "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/entretenimento/2026/12/rio-pode-ganhar-megacomplexo-de-r-5-bi-com-hotel-e-torres-de-80-andares_234231.html",
+    "title": "Rio pode ganhar megacomplexo de R$ 5 bi com hotel e torres de 80 andares",
+    "link": "https://www.panrotas.com.br/destinos/entretenimento/2026/12/rio-pode-ganhar-megacomplexo-de-r-5-bi-com-hotel-e-torres-de-80-andares_234231.html",
+    "description": "Mata Maravilha quer restaurar o Moinho Fluminense, na Gamboa, e depende de lei em análise na Câmara do Rio",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/04/552a6d628f77caaea8e985966f595270-5016255037346c2237310o.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-04T14:15:00+00:00",
+    "source_category_raw": "Destinos - Entretenimento",
+    "all_categories": [
+      "Destinos - Entretenimento"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Entretenimento",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.664,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/decolar-passa-a-oferecer-voos-e-hoteis-no-muse-agente-de-ia-da-meta_234234.html",
+    "title": "Decolar passa a oferecer voos e hotéis no Muse, agente de IA da Meta",
+    "link": "https://www.panrotas.com.br/mercado/tecnologia/2026/12/decolar-passa-a-oferecer-voos-e-hoteis-no-muse-agente-de-ia-da-meta_234234.html",
+    "description": "Usuário descreve a viagem que quer fazer em linguagem natural e recebe sugestões do portfólio da Decolar",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/04/36220fbe8675ec39e4eac835e78b3b02-unnamed16.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-04T14:06:00+00:00",
+    "source_category_raw": "Mercado - Tecnologia",
+    "all_categories": [
+      "Mercado - Tecnologia"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Tecnologia",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.663,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/quais-destinos-lideram-a-busca-por-viagens-nas-ferias-de-verao-confira_234233.html",
+    "title": "Quais destinos lideram a busca por viagens nas férias de verão? Confira",
+    "link": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/quais-destinos-lideram-a-busca-por-viagens-nas-ferias-de-verao-confira_234233.html",
+    "description": "No Rxterior, Paris é o destino mais buscado para hospedagem, e Lisboa, para passagens aéreas",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/10/15/968e0f05159bfda7eb44f1b85c4ec156-paris.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-04T13:51:00+00:00",
+    "source_category_raw": "Mercado - Pesquisas e Estatísticas",
+    "all_categories": [
+      "Mercado - Pesquisas e Estatísticas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": "Pesquisas e Estatísticas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.862,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/museu-do-maracana-e-tour-serao-integrados-em-projeto-de-r-45-milhoes_234220.html",
+    "title": "Museu do Maracanã e Tour serão integrados em projeto de R$ 45 milhões",
+    "link": "https://www.panrotas.com.br/mercado/destinos/2026/12/museu-do-maracana-e-tour-serao-integrados-em-projeto-de-r-45-milhoes_234220.html",
+    "description": "Viva Maracanã prevê alcançar 1 milhão de visitantes em 2029; abertura do Museu está prevista para 2027",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/a5ab12362288029a563c1a0ed437d2dc-museumaracaiso003.jpg.jpeg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-04T13:31:00+00:00",
+    "source_category_raw": "Mercado - Destinos",
+    "all_categories": [
+      "Mercado - Destinos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Destinos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.661,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/disney-cruise-line-tera-cruzeiros-tematicos-dos-jonas-brothers-em-2027_234232.html",
+    "title": "Disney Cruise Line terá cruzeiros temáticos dos Jonas Brothers em 2027",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/disney-cruise-line-tera-cruzeiros-tematicos-dos-jonas-brothers-em-2027_234232.html",
+    "description": "Reservas para os dois cruzeiros começam na próxima segunda-feira, dia 7 de dezembro de 2026",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/04/d1fec15712ec0092949699f708333e85-09white1703v2.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-04T13:11:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.66,
+    "layout_tier": "grade"
   },
   {
     "source_id": "panrotas",
@@ -86,7 +416,76 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.683,
+    "destaque_score": 0.659,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/turismo-movimenta-r-77-bilhoes-no-rio-em-agosto-aponta-fecomercio-rj_234229.html",
+    "title": "Turismo movimenta R$ 7,7 bilhões no Rio em agosto, aponta Fecomércio RJ",
+    "link": "https://www.panrotas.com.br/mercado/destinos/2026/12/turismo-movimenta-r-77-bilhoes-no-rio-em-agosto-aponta-fecomercio-rj_234229.html",
+    "description": "Valor é 26,2% maior que em agosto de 2025; 72,9% dos turistas aprovaram a segurança após a visita",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/09/01/fd1fae228d55c1a013ba7909b3ac5c0d-5393879535891186cbd41o.jpg",
+    "author": "Luiz Felipe Sim&#245;es",
+    "pub_date": "2026-12-04T12:46:00+00:00",
+    "source_category_raw": "Mercado - Destinos",
+    "all_categories": [
+      "Mercado - Destinos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Destinos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.659,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/12/cacau-show-revela-personagens-e-storytelling-oficial-do-cacau-park_234228.html",
+    "title": "Cacau Show revela personagens e storytelling oficial do Cacau Park",
+    "link": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/12/cacau-show-revela-personagens-e-storytelling-oficial-do-cacau-park_234228.html",
+    "description": "Cacau Park reunirá mais de 70 atrações em cinco mundos temáticos a partir do fim de 2027",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/04/478ceb53666eb8e998011b7b6e0c0753-collage.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-04T12:38:00+00:00",
+    "source_category_raw": "Destinos - Parques temáticos",
+    "all_categories": [
+      "Destinos - Parques temáticos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Atrativos e Parques",
+    "canonical_category_l2": "Parques temáticos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.658,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/programas-de-fidelidade-entram-em-nova-fase-de-maturidade-no-brasil-diz-abemf_234215.html",
+    "title": "Programas de fidelidade entram em nova fase de maturidade no Brasil, diz Abemf",
+    "link": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/programas-de-fidelidade-entram-em-nova-fase-de-maturidade-no-brasil-diz-abemf_234215.html",
+    "description": "Uso estratégico dos programas e novas expectativas de personalização marcam a evolução do setor",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/a4bd1cdc2034e6fe6e959770b1fa2cf6-unnamed12.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-04T12:33:00+00:00",
+    "source_category_raw": "Mercado - Economia e Política",
+    "all_categories": [
+      "Mercado - Economia e Política"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.3524,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.496,
     "layout_tier": "grade"
   },
   {
@@ -109,7 +508,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.881,
+    "destaque_score": 0.857,
     "layout_tier": "manchete"
   },
   {
@@ -132,7 +531,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.647,
+    "destaque_score": 0.629,
     "layout_tier": "grade"
   },
   {
@@ -155,7 +554,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.842,
+    "destaque_score": 0.825,
     "layout_tier": "manchete"
   },
   {
@@ -181,7 +580,7 @@
     "category_mapping_confidence": 0.7229,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.6,
-    "destaque_score": 0.689,
+    "destaque_score": 0.673,
     "layout_tier": "grade"
   },
   {
@@ -204,7 +603,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.638,
+    "destaque_score": 0.622,
     "layout_tier": "grade"
   },
   {
@@ -227,7 +626,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.837,
+    "destaque_score": 0.821,
     "layout_tier": "manchete"
   },
   {
@@ -250,7 +649,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.637,
+    "destaque_score": 0.621,
     "layout_tier": "grade"
   },
   {
@@ -273,7 +672,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.636,
+    "destaque_score": 0.621,
     "layout_tier": "grade"
   },
   {
@@ -296,7 +695,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.635,
+    "destaque_score": 0.62,
     "layout_tier": "grade"
   },
   {
@@ -319,7 +718,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.634,
+    "destaque_score": 0.619,
     "layout_tier": "grade"
   },
   {
@@ -342,7 +741,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.834,
+    "destaque_score": 0.819,
     "layout_tier": "manchete"
   },
   {
@@ -365,7 +764,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.633,
+    "destaque_score": 0.618,
     "layout_tier": "grade"
   },
   {
@@ -388,7 +787,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.832,
+    "destaque_score": 0.817,
     "layout_tier": "manchete"
   },
   {
@@ -411,7 +810,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.631,
+    "destaque_score": 0.617,
     "layout_tier": "grade"
   },
   {
@@ -419,7 +818,7 @@
     "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/bestbuy-fatura-r-12-bilhao-em-2026-e-mira-qualificacao-dos-agentes-de-viagens_234211.html",
     "title": "BestBuy fatura R$ 1,2 bilhão em 2026 e mira qualificação dos agentes de viagens",
     "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/bestbuy-fatura-r-12-bilhao-em-2026-e-mira-qualificacao-dos-agentes-de-viagens_234211.html",
-    "description": "Empresa, que cresceu 32% no ano, pretende aprimorar processos e fortalecer o suporte às agências",
+    "description": "Empresa, que cresceu 35% no ano, pretende aprimorar processos e fortalecer o suporte às agências",
     "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/03/60b64406b3e204d1abfb0cb352faefc6-rem3788.jpg",
     "author": "Beatriz Contelli",
     "pub_date": "2026-12-03T19:19:00+00:00",
@@ -434,7 +833,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.63,
+    "destaque_score": 0.616,
     "layout_tier": "grade"
   },
   {
@@ -457,7 +856,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.629,
+    "destaque_score": 0.615,
     "layout_tier": "grade"
   },
   {
@@ -480,7 +879,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.828,
+    "destaque_score": 0.814,
     "layout_tier": "manchete"
   },
   {
@@ -503,7 +902,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.828,
+    "destaque_score": 0.814,
     "layout_tier": "manchete"
   },
   {
@@ -526,7 +925,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.628,
+    "destaque_score": 0.613,
     "layout_tier": "grade"
   },
   {
@@ -549,7 +948,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.827,
+    "destaque_score": 0.813,
     "layout_tier": "manchete"
   },
   {
@@ -598,7 +997,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.624,
+    "destaque_score": 0.611,
     "layout_tier": "grade"
   },
   {
@@ -621,7 +1020,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.823,
+    "destaque_score": 0.81,
     "layout_tier": "manchete"
   },
   {
@@ -644,7 +1043,7 @@
     "category_mapping_confidence": 0.5122,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.501,
+    "destaque_score": 0.487,
     "layout_tier": "grade"
   },
   {
@@ -667,7 +1066,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.622,
+    "destaque_score": 0.609,
     "layout_tier": "grade"
   },
   {
@@ -690,7 +1089,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.822,
+    "destaque_score": 0.809,
     "layout_tier": "manchete"
   },
   {
@@ -713,7 +1112,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.621,
+    "destaque_score": 0.608,
     "layout_tier": "grade"
   },
   {
@@ -736,7 +1135,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.619,
+    "destaque_score": 0.606,
     "layout_tier": "grade"
   },
   {
@@ -759,7 +1158,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.619,
+    "destaque_score": 0.606,
     "layout_tier": "grade"
   },
   {
@@ -782,7 +1181,7 @@
     "category_mapping_confidence": 0.3745,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.461,
+    "destaque_score": 0.449,
     "layout_tier": "grade"
   },
   {
@@ -805,7 +1204,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.617,
+    "destaque_score": 0.605,
     "layout_tier": "grade"
   },
   {
@@ -828,7 +1227,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.817,
+    "destaque_score": 0.805,
     "layout_tier": "manchete"
   },
   {
@@ -851,7 +1250,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.602,
+    "destaque_score": 0.593,
     "layout_tier": "grade"
   },
   {
@@ -874,7 +1273,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.6,
+    "destaque_score": 0.591,
     "layout_tier": "grade"
   },
   {
@@ -897,7 +1296,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.592,
+    "destaque_score": 0.584,
     "layout_tier": "grade"
   },
   {
@@ -920,7 +1319,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.592,
+    "destaque_score": 0.584,
     "layout_tier": "grade"
   },
   {
@@ -943,7 +1342,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.592,
+    "destaque_score": 0.584,
     "layout_tier": "grade"
   },
   {
@@ -966,7 +1365,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.591,
+    "destaque_score": 0.584,
     "layout_tier": "grade"
   },
   {
@@ -989,7 +1388,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.591,
+    "destaque_score": 0.584,
     "layout_tier": "grade"
   },
   {
@@ -1012,7 +1411,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.591,
+    "destaque_score": 0.583,
     "layout_tier": "grade"
   },
   {
@@ -1035,7 +1434,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.591,
+    "destaque_score": 0.583,
     "layout_tier": "grade"
   },
   {
@@ -1058,7 +1457,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.79,
+    "destaque_score": 0.783,
     "layout_tier": "manchete"
   },
   {
@@ -1081,7 +1480,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.79,
+    "destaque_score": 0.783,
     "layout_tier": "manchete"
   },
   {
@@ -1104,7 +1503,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.79,
+    "destaque_score": 0.782,
     "layout_tier": "manchete"
   },
   {
@@ -1127,7 +1526,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.789,
+    "destaque_score": 0.782,
     "layout_tier": "manchete"
   },
   {
@@ -1150,7 +1549,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.589,
+    "destaque_score": 0.582,
     "layout_tier": "grade"
   },
   {
@@ -1173,7 +1572,7 @@
     "category_mapping_confidence": 0.6222,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.693,
+    "destaque_score": 0.686,
     "layout_tier": "grade"
   },
   {
@@ -1196,7 +1595,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.587,
+    "destaque_score": 0.58,
     "layout_tier": "grade"
   },
   {
@@ -1219,7 +1618,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.586,
+    "destaque_score": 0.58,
     "layout_tier": "grade"
   },
   {
@@ -1242,7 +1641,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.586,
+    "destaque_score": 0.58,
     "layout_tier": "grade"
   },
   {
@@ -1265,7 +1664,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.586,
+    "destaque_score": 0.58,
     "layout_tier": "grade"
   },
   {
@@ -1288,7 +1687,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.586,
+    "destaque_score": 0.579,
     "layout_tier": "grade"
   },
   {
@@ -1311,7 +1710,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.586,
+    "destaque_score": 0.579,
     "layout_tier": "grade"
   },
   {
@@ -1334,7 +1733,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.586,
+    "destaque_score": 0.579,
     "layout_tier": "grade"
   },
   {
@@ -1357,7 +1756,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.585,
+    "destaque_score": 0.579,
     "layout_tier": "grade"
   },
   {
@@ -1380,7 +1779,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.785,
+    "destaque_score": 0.779,
     "layout_tier": "manchete"
   },
   {
@@ -1403,7 +1802,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.585,
+    "destaque_score": 0.579,
     "layout_tier": "grade"
   },
   {
@@ -1426,7 +1825,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.585,
+    "destaque_score": 0.578,
     "layout_tier": "grade"
   },
   {
@@ -1449,7 +1848,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.584,
+    "destaque_score": 0.578,
     "layout_tier": "grade"
   },
   {
@@ -1472,7 +1871,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.584,
+    "destaque_score": 0.578,
     "layout_tier": "grade"
   },
   {
@@ -1495,7 +1894,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.584,
+    "destaque_score": 0.578,
     "layout_tier": "grade"
   },
   {
@@ -1518,7 +1917,7 @@
     "category_mapping_confidence": 0.321,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.614,
+    "destaque_score": 0.608,
     "layout_tier": "grade"
   },
   {
@@ -1541,7 +1940,7 @@
     "category_mapping_confidence": 0.7214,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.55,
-    "destaque_score": 0.714,
+    "destaque_score": 0.708,
     "layout_tier": "manchete"
   },
   {
@@ -1564,7 +1963,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.576,
+    "destaque_score": 0.571,
     "layout_tier": "grade"
   },
   {
@@ -1587,7 +1986,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.574,
+    "destaque_score": 0.57,
     "layout_tier": "grade"
   },
   {
@@ -1610,7 +2009,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.573,
+    "destaque_score": 0.569,
     "layout_tier": "grade"
   },
   {
@@ -1633,7 +2032,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.573,
+    "destaque_score": 0.569,
     "layout_tier": "grade"
   },
   {
@@ -1656,7 +2055,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.773,
+    "destaque_score": 0.769,
     "layout_tier": "manchete"
   },
   {
@@ -1679,7 +2078,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.571,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -1702,7 +2101,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.571,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -1725,7 +2124,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.77,
+    "destaque_score": 0.767,
     "layout_tier": "manchete"
   },
   {
@@ -1748,7 +2147,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.57,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -1771,7 +2170,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.57,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -1794,7 +2193,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.57,
+    "destaque_score": 0.566,
     "layout_tier": "grade"
   },
   {
@@ -1817,7 +2216,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.77,
+    "destaque_score": 0.766,
     "layout_tier": "manchete"
   },
   {
@@ -1840,7 +2239,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.57,
+    "destaque_score": 0.566,
     "layout_tier": "grade"
   },
   {
@@ -1882,7 +2281,7 @@
     "category_mapping_confidence": 0.3538,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.287,
+    "destaque_score": 0.284,
     "layout_tier": "condensado"
   },
   {
@@ -1905,7 +2304,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.569,
+    "destaque_score": 0.565,
     "layout_tier": "grade"
   },
   {
@@ -1928,7 +2327,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.569,
+    "destaque_score": 0.565,
     "layout_tier": "grade"
   },
   {
@@ -1951,7 +2350,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.568,
+    "destaque_score": 0.565,
     "layout_tier": "grade"
   },
   {
@@ -1974,7 +2373,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.568,
+    "destaque_score": 0.565,
     "layout_tier": "grade"
   },
   {
@@ -1997,7 +2396,7 @@
     "category_mapping_confidence": 0.5835,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.664,
+    "destaque_score": 0.661,
     "layout_tier": "grade"
   },
   {
@@ -2020,7 +2419,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.568,
+    "destaque_score": 0.565,
     "layout_tier": "grade"
   },
   {
@@ -2043,7 +2442,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.768,
+    "destaque_score": 0.765,
     "layout_tier": "manchete"
   },
   {
@@ -2066,7 +2465,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.568,
+    "destaque_score": 0.565,
     "layout_tier": "grade"
   },
   {
@@ -2089,7 +2488,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.567,
+    "destaque_score": 0.564,
     "layout_tier": "grade"
   },
   {
@@ -2140,7 +2539,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.567,
+    "destaque_score": 0.564,
     "layout_tier": "grade"
   },
   {
@@ -2184,7 +2583,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.762,
+    "destaque_score": 0.76,
     "layout_tier": "manchete"
   }
 ]
