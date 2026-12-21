@@ -1,5 +1,79 @@
 [
   {
+    "source_id": "agenciabrasil",
+    "guid": "1713041 at https://agenciabrasil.ebc.com.br",
+    "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+    "description": "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros. As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta segunda-feira (21). O relatório é uma sondagem sobre os principais indicadores econômicos do país, que o Banco Central (BC) faz semanalmente com agentes do mercado financeiro, como bancos, gestoras de recursos e corretoras. Inflação acima do teto da meta Notícias relacionadas: Mercado financeiro eleva previsão da inflação para 5,2% este ano. El Niño e ciclo do gado afetam preços e elevam a inflação de novembro. INPC: inflação que corrige salários acumula 4,89% em 12 meses. De acordo com o Focus, a expectativa mediana do mercado para o Índice Nacional de Preços ao Consumidor Amplo (IPCA) em 2027 passou de 5,32%, na semana passada, para 5,38%. Para 2026, o relatório manteve a projeção de 5,20% O IPCA é o índice de inflação oficial do país. Tanto a projeção de 2026 quanto a de 2027 estão acima da meta do governo, que é de 3% no acumulado de 12 meses, com margem de tolerância de 1,5 ponto percentual (p.p.) para mais ou para menos, isto é, o teto da meta vai a 4,5%. A meta é considerada descumprida se o acumulado de 12 meses ficar seis meses seguidos acima do teto. No último dia 11, o Instituto Brasileiro de Geografia e Estatística (IBGE) mostrou que o IPCA até novembro alcançou 4,82% em 12 meses, configurando o terceiro mês seguido acima do limite. Na próxima quarta-feira (23) o IBGE divulgará o IPCA-15 de dezembro. O índice é considerado a prévia da inflação. De acordo com a previsão do Focus, a inflação brasileira terminará 2028 (4,07%) e 2029 (4%) dentro do intervalo de tolerância. Juros A principal ferramenta do BC para tentar controlar a inflação é a taxa básica de juros da economia, a Selic, estabelecida pelo Comitê de Política Monetária (Copom) do BC a cada 45 dias. Apesar de enxergar aumento na projeção de inflação, o mercado financeiro reduziu a estimativa da Selic para 2027, passando de 13% ao ano para 12,75%. Na última reunião do Copom, em 9 de dezembro, o colegiado decidiu manter a Selic em 13,75% pela segunda vez seguida . O próximo encontro deliberativo será nos dias 26 e 27 de janeiro. O setor produtivo reclama da Selic em patamares altos, uma vez que, quanto maior o juro, mais caro fica o crédito e menor é a propensão ao consumo e aos investimentos, o que tende a esfriar a economia e reduzir as pressões inflacionárias. O Copom sustenta que o cenário internacional, ainda marcado pela guerra no Oriente Médio, a instabilidade no câmbio e o fenômeno climático El Niño, com reflexos na produção agrícola, justificam a manutenção da taxa . O mercado manteve as estimativas para a Selic em 2028 (11%) e 2029 (10,5%). Câmbio Os agentes do mercado financeiro consideram que o dólar terminará 2026 em R$ 5,68, patamar em linha com a cotação no início desta segunda-feira . No Focus da semana passada, a projeção era de R$ 5,60. Para 2027, a estimativa passou de R$ 5,50 para R$ 5,55. PIB O boletim Focus apresenta também estimativa de variação do Produto Interno Bruto, o PIB, que representa o valor total dos bens e serviços finais produzidos no país em determinado período. Para 2026, o mercado acredita em crescimento de 1,69%. Na semana passada, era 1,70%. É a décima semana seguida de recuo na projeção para o ano que vem. Para 2027, a projeção passou de 0,7% para 0,6%, o que significa desaceleração na comparação com este ano. O resultado oficial do PIB de 2026 será divulgado pelo IBGE em 2 de março . A divulgação mais recente do instituto, referente ao terceiro trimestre, mostrou alta de 2% no acumulado de quatro trimestres.",
+    "image_url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "author": "Bruno de Freitas Moura - Repórter da Agência Brasil",
+    "pub_date": "2026-12-21T13:45:00+00:00",
+    "source_category_raw": "Economia",
+    "all_categories": [
+      "Economia",
+      "Boletim Focus",
+      "banco central",
+      "bc",
+      "Inflação",
+      "PIB",
+      "Juros",
+      "Previsão"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.8038,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.756,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-setor-produtivo-comemora_234651.html",
+    "title": "Governo aceita adiar início da Reforma Tributária para março; setor produtivo comemora",
+    "link": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-setor-produtivo-comemora_234651.html",
+    "description": "Proposta prevê mais 60 dias para adaptação das empresas às novas exigências fiscais",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/03/17/b13e931135da33203508816f3a063e4b-scottgraham5fnmwej4taaunsplash.jpg",
+    "author": "Rodrigo Vieira",
+    "pub_date": "2026-12-21T12:59:00+00:00",
+    "source_category_raw": "Mercado - Economia e Política",
+    "all_categories": [
+      "Mercado - Economia e Política"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.321,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.512,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "valor_economico",
+    "guid": "CBMirwFBVV95cUxPSC1BZ2Q2el9QN1JDZmlFdEJoem9keThWOWYydTUwMG1pMVowSzNRT00wU3YtMUVRUnJiY0dlaU9tM3VwYmRYTmpyQ1FleGUxWURkQm9BWmc5QzBSSzNnQWQzQnJUX1FVQlBqSHkxMllCcjRHSFAzR1N6dmVBOFdEWEJmNDlWTk5WWm9mUnVxNExSNnVsTmtmWS1kZDYwU19RQmdzcGlLY0JEY3pGYzdB0gG-AUFVX3lxTE9LMklUaVBBZ2xGOXdSeHZXUURNb09wWERRWG92Ri1ncHc4QnR3MzJIZkZGT28yVjZNdzRMQlFoZ3lTbEY4UVJCdkRsTlpxcVZmcmNlRU5zQnBjQXBCV0dkWHhxUjM5aldMUTljWWpVbWIxaGdzMjE1QmYtYWpDNXFJbnBPOHIxUXkxdERsUF9nMEUtY0lXT2tVcDFBS1VWQ3ljSVlVX0x4VHQwSGZuX0JEY0U1bHFWNmxGZ3JKbEE",
+    "title": "Natal fraco abre difícil temporada no varejo em 2027",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSC1BZ2Q2el9QN1JDZmlFdEJoem9keThWOWYydTUwMG1pMVowSzNRT00wU3YtMUVRUnJiY0dlaU9tM3VwYmRYTmpyQ1FleGUxWURkQm9BWmc5QzBSSzNnQWQzQnJUX1FVQlBqSHkxMllCcjRHSFAzR1N6dmVBOFdEWEJmNDlWTk5WWm9mUnVxNExSNnVsTmtmWS1kZDYwU19RQmdzcGlLY0JEY3pGYzdB0gG-AUFVX3lxTE9LMklUaVBBZ2xGOXdSeHZXUURNb09wWERRWG92Ri1ncHc4QnR3MzJIZkZGT28yVjZNdzRMQlFoZ3lTbEY4UVJCdkRsTlpxcVZmcmNlRU5zQnBjQXBCV0dkWHhxUjM5aldMUTljWWpVbWIxaGdzMjE1QmYtYWpDNXFJbnBPOHIxUXkxdERsUF9nMEUtY0lXT2tVcDFBS1VWQ3ljSVlVX0x4VHQwSGZuX0JEY0U1bHFWNmxGZ3JKbEE?oc=5",
+    "description": "Natal fraco abre difícil temporada no varejo em 2027 Valor Econômico",
+    "image_url": null,
+    "author": "",
+    "pub_date": "2026-12-21T08:00:00+00:00",
+    "source_category_raw": null,
+    "all_categories": [],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.438,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.403,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "valor_economico",
     "guid": "CBMi3gFBVV95cUxORmwzdkJwN1M5dmZCRzRCLXVERkdvTXhJTmR0QUxCUm80bnFNNXZwaFB4VGYxcUNReUtLMFJfemxTVHFUWFFyd0xXdzAzSmNTQllPNVRBbHc0S01UdWU2RDdUWmkzaUlqb2dTaHZJa0FSTGRTVElxcFZzRUx0MFR2d3NvX19VM3QxSm5JQzhWc29uelZQWHRFV0F1RVQ3V0VCdzRFVXVxWlJEMkpiRHQ2QnhOZ2E0TWI4SHBaRXlQTzhzSjdXbk9EdThRWG95dzFiZlBEeVh3WXlrQTdPVGfSAewBQVVfeXFMTno3cVd6OEhoOTZwV0ptazlzUkN6MEVzNkp0bW44dzBIcUpkbEtnVDNUM0xwOWs3ZVVma2lpLWVQRjN2bW01bENIYXZZVEtJbkhuc0NaTEFuX09PT2k5ejEtWk80NW8zN1BfVXJrTGhtREZiRlZSak56cHFOYV9zQl8zM3NTb195MzRSeDJ1SHNEajhwU21idWtKZGM5Y1cwOC1INkpHRXMtcmJpZEZtTFY5VjhoMFY4Z1NiYm9QTEk3R0p5SUVvZjdqT0dETFpiX3p6VDVybzVBRzBGZkltR3M2MS1Nc28wejlFZk8",
     "title": "Hadassa Viagens supera crise no Oriente Médio e projeta avanço em 2027",
@@ -17,7 +91,7 @@
     "category_mapping_confidence": 0.2911,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.302,
+    "destaque_score": 0.289,
     "layout_tier": "condensado"
   },
   {
@@ -45,7 +119,7 @@
     "category_mapping_confidence": 0.7499,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.454,
+    "destaque_score": 0.442,
     "layout_tier": "grade"
   },
   {
@@ -68,7 +142,7 @@
     "category_mapping_confidence": 0.7632,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.418,
+    "destaque_score": 0.406,
     "layout_tier": "grade"
   },
   {
@@ -91,7 +165,7 @@
     "category_mapping_confidence": 0.5508,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.356,
+    "destaque_score": 0.346,
     "layout_tier": "condensado"
   },
   {
@@ -114,7 +188,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.782,
+    "destaque_score": 0.774,
     "layout_tier": "manchete"
   },
   {
@@ -137,7 +211,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.78,
+    "destaque_score": 0.772,
     "layout_tier": "manchete"
   },
   {
@@ -160,7 +234,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.777,
+    "destaque_score": 0.77,
     "layout_tier": "manchete"
   },
   {
@@ -183,7 +257,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.777,
+    "destaque_score": 0.77,
     "layout_tier": "manchete"
   },
   {
@@ -234,7 +308,7 @@
     "category_mapping_confidence": 0.6558,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.69,
+    "destaque_score": 0.683,
     "layout_tier": "grade"
   },
   {
@@ -257,7 +331,7 @@
     "category_mapping_confidence": 0.5597,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.665,
+    "destaque_score": 0.659,
     "layout_tier": "grade"
   },
   {
@@ -280,7 +354,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.575,
+    "destaque_score": 0.569,
     "layout_tier": "grade"
   },
   {
@@ -301,7 +375,7 @@
     "category_mapping_confidence": 0.5798,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.35,
+    "destaque_score": 0.343,
     "layout_tier": "condensado"
   },
   {
@@ -324,7 +398,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.575,
+    "destaque_score": 0.568,
     "layout_tier": "grade"
   },
   {
@@ -347,7 +421,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.774,
+    "destaque_score": 0.768,
     "layout_tier": "manchete"
   },
   {
@@ -370,7 +444,7 @@
     "category_mapping_confidence": 0.4304,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.431,
+    "destaque_score": 0.425,
     "layout_tier": "grade"
   },
   {
@@ -393,7 +467,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.573,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -416,7 +490,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.573,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -439,7 +513,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.773,
+    "destaque_score": 0.767,
     "layout_tier": "manchete"
   },
   {
@@ -462,7 +536,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.573,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -485,7 +559,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.573,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -508,7 +582,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.573,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -531,7 +605,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.773,
+    "destaque_score": 0.767,
     "layout_tier": "manchete"
   },
   {
@@ -554,7 +628,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.773,
+    "destaque_score": 0.767,
     "layout_tier": "manchete"
   },
   {
@@ -577,7 +651,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.573,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -600,7 +674,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.773,
+    "destaque_score": 0.767,
     "layout_tier": "manchete"
   },
   {
@@ -651,7 +725,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.772,
+    "destaque_score": 0.767,
     "layout_tier": "manchete"
   },
   {
@@ -674,7 +748,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.772,
+    "destaque_score": 0.766,
     "layout_tier": "manchete"
   },
   {
@@ -697,7 +771,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.571,
+    "destaque_score": 0.566,
     "layout_tier": "grade"
   },
   {
@@ -720,7 +794,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.765,
+    "destaque_score": 0.761,
     "layout_tier": "manchete"
   },
   {
@@ -777,7 +851,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.564,
+    "destaque_score": 0.56,
     "layout_tier": "grade"
   },
   {
@@ -800,7 +874,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.764,
+    "destaque_score": 0.76,
     "layout_tier": "manchete"
   },
   {
@@ -823,7 +897,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.55,
-    "destaque_score": 0.764,
+    "destaque_score": 0.76,
     "layout_tier": "manchete"
   },
   {
@@ -875,7 +949,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.763,
+    "destaque_score": 0.76,
     "layout_tier": "manchete"
   },
   {
@@ -898,7 +972,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.763,
+    "destaque_score": 0.76,
     "layout_tier": "manchete"
   },
   {
@@ -921,7 +995,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.763,
+    "destaque_score": 0.76,
     "layout_tier": "manchete"
   },
   {
@@ -944,7 +1018,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.763,
+    "destaque_score": 0.76,
     "layout_tier": "manchete"
   },
   {
@@ -967,7 +1041,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.563,
+    "destaque_score": 0.56,
     "layout_tier": "grade"
   },
   {
@@ -990,7 +1064,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.763,
+    "destaque_score": 0.76,
     "layout_tier": "manchete"
   },
   {
@@ -1013,7 +1087,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.763,
+    "destaque_score": 0.759,
     "layout_tier": "manchete"
   },
   {
@@ -1036,7 +1110,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.762,
+    "destaque_score": 0.759,
     "layout_tier": "manchete"
   },
   {
@@ -1059,7 +1133,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.562,
+    "destaque_score": 0.559,
     "layout_tier": "grade"
   },
   {
@@ -1082,7 +1156,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.562,
+    "destaque_score": 0.559,
     "layout_tier": "grade"
   },
   {
@@ -1128,7 +1202,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.762,
+    "destaque_score": 0.759,
     "layout_tier": "manchete"
   },
   {
@@ -1151,7 +1225,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.762,
+    "destaque_score": 0.759,
     "layout_tier": "manchete"
   },
   {
@@ -1174,7 +1248,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.561,
+    "destaque_score": 0.559,
     "layout_tier": "grade"
   },
   {
@@ -1197,7 +1271,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.561,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -1220,7 +1294,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.561,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -1272,7 +1346,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.561,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -1295,7 +1369,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.761,
+    "destaque_score": 0.758,
     "layout_tier": "manchete"
   },
   {
@@ -1318,7 +1392,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.561,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -1341,7 +1415,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.561,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -1364,7 +1438,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.761,
+    "destaque_score": 0.758,
     "layout_tier": "manchete"
   },
   {
@@ -1387,7 +1461,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.761,
+    "destaque_score": 0.758,
     "layout_tier": "manchete"
   },
   {
@@ -1410,7 +1484,7 @@
     "category_mapping_confidence": 0.5739,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.454,
+    "destaque_score": 0.451,
     "layout_tier": "grade"
   },
   {
@@ -1433,7 +1507,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.561,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -1456,7 +1530,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.761,
+    "destaque_score": 0.758,
     "layout_tier": "manchete"
   },
   {
@@ -1479,7 +1553,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.56,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -1502,7 +1576,7 @@
     "category_mapping_confidence": 0.6912,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.361,
+    "destaque_score": 0.359,
     "layout_tier": "condensado"
   },
   {
@@ -1525,7 +1599,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.558,
+    "destaque_score": 0.556,
     "layout_tier": "grade"
   },
   {
@@ -1548,7 +1622,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.757,
+    "destaque_score": 0.756,
     "layout_tier": "manchete"
   },
   {
@@ -1571,7 +1645,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.557,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1594,7 +1668,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.757,
+    "destaque_score": 0.755,
     "layout_tier": "manchete"
   },
   {
@@ -1617,7 +1691,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.557,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1640,7 +1714,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.557,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1663,7 +1737,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.557,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1686,7 +1760,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.557,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1709,7 +1783,7 @@
     "category_mapping_confidence": 0.2557,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.571,
+    "destaque_score": 0.569,
     "layout_tier": "grade"
   },
   {
@@ -1732,7 +1806,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.557,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1755,7 +1829,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.557,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1778,7 +1852,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.757,
+    "destaque_score": 0.755,
     "layout_tier": "manchete"
   },
   {
@@ -1801,7 +1875,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.556,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1824,7 +1898,7 @@
     "category_mapping_confidence": 0.7057,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.483,
+    "destaque_score": 0.481,
     "layout_tier": "grade"
   },
   {
@@ -1847,7 +1921,7 @@
     "category_mapping_confidence": 0.6969,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.68,
+    "destaque_score": 0.679,
     "layout_tier": "grade"
   },
   {
@@ -1870,7 +1944,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.556,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1893,7 +1967,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.756,
+    "destaque_score": 0.755,
     "layout_tier": "manchete"
   },
   {
@@ -1916,7 +1990,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.556,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -1939,7 +2013,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.756,
+    "destaque_score": 0.754,
     "layout_tier": "manchete"
   },
   {
@@ -1962,7 +2036,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.556,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -1985,7 +2059,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.556,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -2008,7 +2082,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.756,
+    "destaque_score": 0.754,
     "layout_tier": "manchete"
   },
   {
@@ -2031,7 +2105,7 @@
     "category_mapping_confidence": 0.842,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.55,
-    "destaque_score": 0.596,
+    "destaque_score": 0.595,
     "layout_tier": "grade"
   },
   {
@@ -2054,7 +2128,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.556,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -2098,7 +2172,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.556,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -2121,7 +2195,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.755,
+    "destaque_score": 0.754,
     "layout_tier": "manchete"
   },
   {
@@ -2144,7 +2218,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.555,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -2167,7 +2241,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.555,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -2190,7 +2264,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.755,
+    "destaque_score": 0.754,
     "layout_tier": "manchete"
   },
   {
@@ -2213,7 +2287,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.755,
+    "destaque_score": 0.754,
     "layout_tier": "manchete"
   },
   {
@@ -2234,7 +2308,7 @@
     "category_mapping_confidence": 0.8349,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.394,
+    "destaque_score": 0.392,
     "layout_tier": "condensado"
   },
   {
@@ -2257,7 +2331,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.754,
+    "destaque_score": 0.753,
     "layout_tier": "manchete"
   },
   {
@@ -2395,7 +2469,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2418,7 +2492,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2441,7 +2515,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2464,7 +2538,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2487,7 +2561,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2510,7 +2584,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2569,7 +2643,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2592,7 +2666,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2615,7 +2689,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2659,7 +2733,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2682,7 +2756,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2705,7 +2779,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2728,7 +2802,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2751,7 +2825,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2774,7 +2848,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2797,7 +2871,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2824,7 +2898,7 @@
     "category_mapping_confidence": 0.8088,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.55,
-    "destaque_score": 0.625,
+    "destaque_score": 0.624,
     "layout_tier": "grade"
   },
   {
@@ -2847,7 +2921,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2870,7 +2944,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2916,7 +2990,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -2939,7 +3013,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -2962,7 +3036,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -2985,7 +3059,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3008,7 +3082,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3031,7 +3105,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3054,7 +3128,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3077,7 +3151,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3100,7 +3174,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3123,7 +3197,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3146,7 +3220,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3169,7 +3243,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3213,7 +3287,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3236,7 +3310,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3259,7 +3333,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3282,7 +3356,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3305,7 +3379,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3328,7 +3402,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3351,7 +3425,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3374,7 +3448,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3397,7 +3471,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3420,7 +3494,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.55,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3443,7 +3517,7 @@
     "category_mapping_confidence": 0.7973,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.501,
+    "destaque_score": 0.5,
     "layout_tier": "grade"
   },
   {
@@ -3466,7 +3540,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3489,7 +3563,7 @@
     "category_mapping_confidence": 0.7894,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.499,
+    "destaque_score": 0.498,
     "layout_tier": "grade"
   },
   {
@@ -3748,7 +3822,7 @@
     "category_mapping_confidence": 0.4366,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.411,
+    "destaque_score": 0.41,
     "layout_tier": "grade"
   },
   {
