@@ -416,7 +416,7 @@
     "category_mapping_method": "modelo_svc_tfidf",
     "category_mapping_confidence": 0.6886,
     "content_domain": "geopolitica_relevante",
-    "content_domain_confidence": 0.6,
+    "content_domain_confidence": 0.75,
     "destaque_score": 0.352,
     "layout_tier": "condensado"
   },
@@ -3001,6 +3001,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/investimentos/2026/07/pullman-redefine-hotelaria-premium-com-foco-em-experiencias-autenticas-saiba-tudo_230612.html",
+    "title": "Pullman redefine hotelaria premium com foco em experiências autênticas; saiba tudo",
+    "link": "https://www.panrotas.com.br/hotelaria/investimentos/2026/07/pullman-redefine-hotelaria-premium-com-foco-em-experiencias-autenticas-saiba-tudo_230612.html",
+    "description": "Benoît Racle, Global Brand President, Premium da Accor, detalha novo conceito que será aplicado no Brasil",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2024/12/02/d5d1db39aeb277eee7a872ff60424ce7-imagem1.jpg",
+    "author": "Rodrigo Vieira",
+    "pub_date": "2026-07-30T12:56:00+00:00",
+    "source_category_raw": "Hotelaria - Investimentos",
+    "all_categories": [
+      "Hotelaria - Investimentos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": "Investimentos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/07/royal-caribbean-supera-expectativas-e-lucra-mais-de-us-1-bilhao-no-2t26_230595.html",
     "title": "Royal Caribbean supera expectativas e lucra mais de US$ 1 bilhão no 2T26",
     "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/07/royal-caribbean-supera-expectativas-e-lucra-mais-de-us-1-bilhao-no-2t26_230595.html",
@@ -4100,7 +4123,7 @@
     "category_mapping_method": "modelo_svc_tfidf",
     "category_mapping_confidence": 0.5717,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.523,
     "layout_tier": "grade"
   },
@@ -4841,6 +4864,29 @@
     "layout_tier": "grade"
   },
   {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/investimentos/2026/07/wyndham-sao-paulo-ibirapuera-inaugura-novo-espaco-fitness-com-investimento-de-r-1-milhao_230560.html",
+    "title": "Wyndham São Paulo Ibirapuera inaugura novo espaço fitness com investimento de R$ 1 milhão",
+    "link": "https://www.panrotas.com.br/hotelaria/investimentos/2026/07/wyndham-sao-paulo-ibirapuera-inaugura-novo-espaco-fitness-com-investimento-de-r-1-milhao_230560.html",
+    "description": "Projeto foi desenvolvido em parceria com a Rentv e a Core Health & Fitness Brasil",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/07/28/1f7924d110c1a99f6e43eb95ce064200-unnamed54.jpg",
+    "author": "Beatriz Contelli",
+    "pub_date": "2026-07-29T11:19:00+00:00",
+    "source_category_raw": "Hotelaria - Investimentos",
+    "all_categories": [
+      "Hotelaria - Investimentos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": "Investimentos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "valor_economico",
     "guid": "CBMi6AFBVV95cUxNWFpJMjh4NllJMTZiN1FhRUxxWlhuRTl2UnpQYUt1Tkh3TDZ2QmVoaWJiT291ZVRTNEtJbG9YcnlkREJkcjNkMUtPam9qY1hjd21FMDNnV0RjbDdLdWQ1TllqT3BPdDdreEVwaU1wUFFrbjBrdDc4TG1xYWNlbXM4aGo2LVI4SE5ZUWRLc1JYUllGUFQ5ZDdSeDc5bnBLNVc5cXlPRDZJRm80b2JQUHVjcEk2LXNibExKa1hCVmNCUmRtVjFPMjBZa3h0LUtpUEs0bjdqcUFQUjJIcjZQNC1Qd0lFa3ZnYnZ60gHoAUFVX3lxTE1YWkkyOHg2WUkxNmI3UWFFTHFaWG5FOXZSelBhS3VOSHdMNnZCZWhpYmJPb3VlVFM0S0lsb1hyeWREQmRyM2QxS09qb2pjWGN3bUUwM2dXRGNsN0t1ZDVOWWpPcE90N2t4RXBpTXBQUWtuMGt0NzhMbXFhY2VtczhoajYtUjhITllRZEtzUlhSWUZQVDlkN1J4NzlucEs1VzlxeU9ENklGbzRvYlBQdWNwSTYtc2JsTEprWEJWY0JSZG1WMU8yMFlreHQtS2lQSzRuN2pxQVBSMkhyNlA0LVB3SUVrdmdidno",
     "title": "Terminais se adaptam para navio de cruzeiro",
@@ -5050,7 +5096,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -10260,6 +10306,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/gente/2026/07/denis-tassitano-anuncia-saida-da-sap-concur-apos-15-anos-de-trajetoria-na-empresa_230447.html",
+    "title": "Denis Tassitano anuncia saída da SAP Concur após 15 anos de trajetória na empresa",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/gente/2026/07/denis-tassitano-anuncia-saida-da-sap-concur-apos-15-anos-de-trajetoria-na-empresa_230447.html",
+    "description": "Executivo conta que partirá para um novo desafio profissional e em breve comunica ao mercado",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2024/09/04/4ebc7755fdc94cec271d2c8b014a5192-rem1315.jpg",
+    "author": "Beatrice Teizen",
+    "pub_date": "2026-07-23T14:12:00+00:00",
+    "source_category_raw": "Corporativo - Gente",
+    "all_categories": [
+      "Corporativo - Gente"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Gente",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/hotelaria/mercado/2026/07/melia-encerra-operacoes-em-cuba-e-amplia-desafios-ao-turismo-da-ilha_230436.html",
     "title": "Meliá encerra operações em Cuba e amplia desafios ao Turismo da ilha",
     "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/07/melia-encerra-operacoes-em-cuba-e-amplia-desafios-ao-turismo-da-ilha_230436.html",
@@ -10440,6 +10509,29 @@
     "in_scope": true,
     "canonical_category_l1": "Destinos",
     "canonical_category_l2": "Destinos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/07/parceria-com-ifood-amplia-alcance-da-decolar-e-traz-novo-perfil-de-consumidor-conta-ceo_230437.html",
+    "title": "Parceria com iFood amplia alcance da Decolar e traz novo perfil de consumidor, conta CEO",
+    "link": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/07/parceria-com-ifood-amplia-alcance-da-decolar-e-traz-novo-perfil-de-consumidor-conta-ceo_230437.html",
+    "description": "Companhia pretende mais do que triplicar seu faturamento no Brasil até 2030, de acordo com Rafaela Rezende",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/07/22/76f9d0b056f90eb3b0de612984cd97cd-whatsappimage20260722at22.41.301.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-07-23T02:16:00+00:00",
+    "source_category_raw": "Agências de Viagens - Mercado",
+    "all_categories": [
+      "Agências de Viagens - Mercado"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Mercado",
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
@@ -16383,7 +16475,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -23677,7 +23769,7 @@
     "category_mapping_method": "modelo_svc_tfidf",
     "category_mapping_confidence": 0.6277,
     "content_domain": "geopolitica_relevante",
-    "content_domain_confidence": 0.6,
+    "content_domain_confidence": 0.75,
     "destaque_score": 0.537,
     "layout_tier": "grade"
   },
@@ -25751,7 +25843,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -28123,7 +28215,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -29292,7 +29384,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -29545,7 +29637,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },

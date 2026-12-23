@@ -1835,7 +1835,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -5153,6 +5153,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/05/grupo-oceanic-anuncia-parque-indoor-durante-a-bnt-mercosul-em-bc_228779.html",
+    "title": "Grupo Oceanic anuncia parque indoor durante a BNT Mercosul em BC",
+    "link": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/05/grupo-oceanic-anuncia-parque-indoor-durante-a-bnt-mercosul-em-bc_228779.html",
+    "description": "Novo empreendimento terá 23 mil metros quadrados e mais de 100 atrações internas",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/05/22/86b2eedf00f871c372c5b7b3ccbd3ce9-whatsappimage20260522at17.54.40.jpeg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-05-22T21:52:00+00:00",
+    "source_category_raw": "Destinos - Parques temáticos",
+    "all_categories": [
+      "Destinos - Parques temáticos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Atrativos e Parques",
+    "canonical_category_l2": "Parques temáticos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/05/bestbuy-registra-alta-de-77-nas-vendas-em-sc-e-aposta-no-corporativo_228776.html",
     "title": "BestBuy registra alta de 77% nas vendas em SC e aposta no corporativo",
     "link": "https://www.panrotas.com.br/mercado/operadoras/2026/05/bestbuy-registra-alta-de-77-nas-vendas-em-sc-e-aposta-no-corporativo_228776.html",
@@ -6708,6 +6731,29 @@
     "in_scope": true,
     "canonical_category_l1": "Distribuição e Trade",
     "canonical_category_l2": "Consolidadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/05/united-parks-constata-forte-crescimento-para-discovery-cove-no-brasil-em-2026_228710.html",
+    "title": "United Parks constata forte crescimento para Discovery Cove no Brasil em 2026",
+    "link": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/05/united-parks-constata-forte-crescimento-para-discovery-cove-no-brasil-em-2026_228710.html",
+    "description": "Conversamos com o novo vice-presidente de Vendas Internacionais da companhia, Jay Uzak, no IPW 2026",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/05/20/d3a4c5ee189b691cd17996eb0e687ef7-img5701.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-05-20T19:09:00+00:00",
+    "source_category_raw": "Destinos - Parques temáticos",
+    "all_categories": [
+      "Destinos - Parques temáticos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Atrativos e Parques",
+    "canonical_category_l2": "Parques temáticos",
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
@@ -8320,6 +8366,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/05/paytrack-realiza-4o-travel-expense-summit-para-debater-novo-papel-das-areas-financeiras_228569.html",
+    "title": "Paytrack realiza 4º Travel & Expense Summit para debater novo papel das áreas financeiras",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/05/paytrack-realiza-4o-travel-expense-summit-para-debater-novo-papel-das-areas-financeiras_228569.html",
+    "description": "Evento voltado para lideranças financeiras e executivos da área será realizado no dia 13 de agosto, em SP",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/09/10/1857da80fb9551ea0d334847d97b993c-rem8384.jpg",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-05-18T11:23:00+00:00",
+    "source_category_raw": "Corporativo - Eventos",
+    "all_categories": [
+      "Corporativo - Eventos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/05/universal-orlando-encerra-famtour-pre-ipw-2026-com-vip-tour-pelo-epic-universe-veja-fotos_228586.html",
     "title": "Universal Orlando encerra famtour pré-IPW 2026 com VIP Tour pelo Epic Universe; veja fotos",
     "link": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/05/universal-orlando-encerra-famtour-pre-ipw-2026-com-vip-tour-pelo-epic-universe-veja-fotos_228586.html",
@@ -9116,6 +9185,29 @@
     "in_scope": true,
     "canonical_category_l1": "Corporativo",
     "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/tmcs/2026/05/entre-ia-e-relacoes-humanas-bcd-coloca-procurement-no-centro-da-estrategia-corporativa_228486.html",
+    "title": "Entre IA e relações humanas, BCD coloca procurement no centro da estratégia corporativa",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/tmcs/2026/05/entre-ia-e-relacoes-humanas-bcd-coloca-procurement-no-centro-da-estrategia-corporativa_228486.html",
+    "description": "Workshop discutiu IA, liderança e o novo papel estratégico das áreas de Compras nas empresas",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/05/13/3ca0b61d3bf4d9b0f1d5c4facbb90c3d-rem5090.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-05-13T20:14:00+00:00",
+    "source_category_raw": "Corporativo - TMCs",
+    "all_categories": [
+      "Corporativo - TMCs"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "TMCs",
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
@@ -11241,6 +11333,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/parcerias/2026/05/grupo-r1-e-fohb-renovam-parceria-e-reforcam-foco-em-governanca-para-2026_228211.html",
+    "title": "Grupo R1 e Fohb renovam parceria e reforçam foco em governança para 2026",
+    "link": "https://www.panrotas.com.br/hotelaria/parcerias/2026/05/grupo-r1-e-fohb-renovam-parceria-e-reforcam-foco-em-governanca-para-2026_228211.html",
+    "description": "Acordo, que se estende por mais um ano, reflete novo momento do setor",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/05/04/1b594d74638ff153212aa2ede0e4b58b-r1efohb.jpg",
+    "author": "Beatriz Contelli",
+    "pub_date": "2026-05-04T21:18:00+00:00",
+    "source_category_raw": "Hotelaria - Parcerias",
+    "all_categories": [
+      "Hotelaria - Parcerias"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": "Parcerias",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/05/befly-travel-inaugura-loja-em-itaquera-na-zona-leste-de-sao-paulo_228203.html",
     "title": "BeFly Travel inaugura loja em Itaquera, na Zona Leste de São Paulo",
     "link": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/05/befly-travel-inaugura-loja-em-itaquera-na-zona-leste-de-sao-paulo_228203.html",
@@ -11652,6 +11767,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.75,
     "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/mercado/2026/04/le-canton-comemora-40-anos-com-lancamento-de-servico-de-open-bar_228069.html",
+    "title": "Le Canton comemora 40 anos com lançamento de serviço de open bar",
+    "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/04/le-canton-comemora-40-anos-com-lancamento-de-servico-de-open-bar_228069.html",
+    "description": "Novo pacote está disponível na Fazenda Suíça, uma das três unidades do complexo",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/10/01/fbae998bacba014378ee3378d4ad9efc-piscinacentral.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-05-04T11:18:00+00:00",
+    "source_category_raw": "Hotelaria - Mercado",
+    "all_categories": [
+      "Hotelaria - Mercado"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": "Mercado",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
   },
   {
     "source_id": "panrotas",

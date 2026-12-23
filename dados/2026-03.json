@@ -941,6 +941,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/agencias-de-viagens/treinamento/2026/03/rogeria-pinheiro-preve-dobrar-lucro-das-agencias-em-5-meses-em-novo-programa-educacional_227121.html",
+    "title": "Rogéria Pinheiro prevê dobrar lucro das agências em 5 meses em novo programa educacional",
+    "link": "https://www.panrotas.com.br/agencias-de-viagens/treinamento/2026/03/rogeria-pinheiro-preve-dobrar-lucro-das-agencias-em-5-meses-em-novo-programa-educacional_227121.html",
+    "description": "Educadora diz ter dados para embasar a meta ambiciosa do D.A.R. Aceleração 2026. Inscrições abertas",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/10/27/a6226428f7e05540300f47752a2172b9-escaladarogeria2.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-03-26T21:50:00+00:00",
+    "source_category_raw": "Agências de Viagens - Treinamento",
+    "all_categories": [
+      "Agências de Viagens - Treinamento"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Treinamento",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/hotelaria/eventos/2026/03/passeio-de-buggy-e-jangada-encerra-celebracao-de-40-anos-do-solar-porto-de-galinhas-fotos_227113.html",
     "title": "Passeio de buggy e jangada encerra celebração de 40 anos do Solar Porto de Galinhas; fotos",
     "link": "https://www.panrotas.com.br/hotelaria/eventos/2026/03/passeio-de-buggy-e-jangada-encerra-celebracao-de-40-anos-do-solar-porto-de-galinhas-fotos_227113.html",
@@ -1116,6 +1139,29 @@
     "in_scope": true,
     "canonical_category_l1": "Atrativos e Parques",
     "canonical_category_l2": "Parques temáticos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/03/valter-onishi-nao-e-mais-o-gerente-comercial-da-book2pay_227087.html",
+    "title": "Valter Onishi não é mais o gerente comercial da Book2Pay",
+    "link": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/03/valter-onishi-nao-e-mais-o-gerente-comercial-da-book2pay_227087.html",
+    "description": "Segundo CEO Fábio Bordin, decisão está ligada ao início de um novo ciclo na trajetória da empresa",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/12/11/c7b39e2e72295808f87c82e939a35d54-whatsappimage20251210at10.03.40pm.jpeg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-03-26T13:24:00+00:00",
+    "source_category_raw": "Agências de Viagens - Mercado",
+    "all_categories": [
+      "Agências de Viagens - Mercado"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Mercado",
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
@@ -1901,7 +1947,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },

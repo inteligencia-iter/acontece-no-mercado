@@ -1030,7 +1030,7 @@
     "category_mapping_method": "modelo_svc_tfidf",
     "category_mapping_confidence": 0.6193,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.335,
     "layout_tier": "condensado"
   },
@@ -1211,6 +1211,29 @@
     "in_scope": true,
     "canonical_category_l1": "Corporativo",
     "canonical_category_l2": "Tecnologia",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/06/skal-internacional-brasil-articula-criacao-de-novo-clube-em-santa-catarina_229787.html",
+    "title": "Skål Internacional Brasil articula criação de novo clube em Santa Catarina",
+    "link": "https://www.panrotas.com.br/agencias-de-viagens/mercado/2026/06/skal-internacional-brasil-articula-criacao-de-novo-clube-em-santa-catarina_229787.html",
+    "description": "Objetivo é integrar representantes do agenciamento, hotelaria, transportes e demais setores do Estado",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/06/26/0b4bcef8cb32fdb8db4f134a10fb70a5-s1.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-06-26T19:29:00+00:00",
+    "source_category_raw": "Agências de Viagens - Mercado",
+    "all_categories": [
+      "Agências de Viagens - Mercado"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Mercado",
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
@@ -1894,7 +1917,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -3960,7 +3983,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -4615,7 +4638,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -5570,7 +5593,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -6540,6 +6563,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/06/dynamic-travel-inaugura-unidade-em-belo-horizonte-e-chega-a-12-escritorios-no-pais_229529.html",
+    "title": "Dynamic Travel inaugura unidade em Belo Horizonte e chega a 12 escritórios no País",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/06/dynamic-travel-inaugura-unidade-em-belo-horizonte-e-chega-a-12-escritorios-no-pais_229529.html",
+    "description": "Empresa abre operação em Minas Gerais e transfere unidade do Rio de Janeiro para um novo endereço",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/06/17/7980ceb70e04eae38ecdd83e6a0c15b5-img3571.jpeg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-06-17T15:54:00+00:00",
+    "source_category_raw": "Corporativo - TMCs",
+    "all_categories": [
+      "Corporativo - TMCs"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "TMCs",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/06/alagev-estreia-no-conturesp-e-defende-debate-sobre-carreira-renda-e-retencao-de-talentos_229518.html",
     "title": "Alagev estreia no Conturesp e defende debate sobre carreira, renda e retenção de talentos",
     "link": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/06/alagev-estreia-no-conturesp-e-defende-debate-sobre-carreira-renda-e-retencao-de-talentos_229518.html",
@@ -6603,7 +6649,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -6837,6 +6883,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/mercado/2026/06/sandals-e-beaches-resorts-anunciam-novo-programa-de-fidelidade_229519.html",
+    "title": "Sandals e Beaches Resorts anunciam novo programa de fidelidade",
+    "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/06/sandals-e-beaches-resorts-anunciam-novo-programa-de-fidelidade_229519.html",
+    "description": "Hóspedes podem se inscrever no programa antes da primeira visita e começar a acumular pontos",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/05/02/965ccc7ecc72fa1d02483db258b3f2ba-capturadetela20250502110238.png",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-06-16T21:59:00+00:00",
+    "source_category_raw": "Hotelaria - Mercado",
+    "all_categories": [
+      "Hotelaria - Mercado"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": "Mercado",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/06/eua-encerram-investigacao-sobre-apagao-operacional-da-delta-apos-falha-da-crowdstrike_229512.html",
     "title": "EUA encerram investigação sobre apagão operacional da Delta após falha da Crowdstrike",
     "link": "https://www.panrotas.com.br/aviacao/empresas/2026/06/eua-encerram-investigacao-sobre-apagao-operacional-da-delta-apos-falha-da-crowdstrike_229512.html",
@@ -6949,6 +7018,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.75,
     "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/06/disney-world-lanca-novo-ingresso-promocional-2-day-2-park-em-orlando_229507.html",
+    "title": "Disney World lança novo ingresso promocional 2-Day 2-Park em Orlando",
+    "link": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/06/disney-world-lanca-novo-ingresso-promocional-2-day-2-park-em-orlando_229507.html",
+    "description": "Oferta tem preços a partir de US$ 199, mais impostos, para visitas ao Epcot e ao Animal Kingdom",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/06/16/9ac22b5f961f445afb3472d33422b2a1-0923zm1009afnr3xak1536x1024.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-06-16T19:09:00+00:00",
+    "source_category_raw": "Destinos - Parques temáticos",
+    "all_categories": [
+      "Destinos - Parques temáticos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Atrativos e Parques",
+    "canonical_category_l2": "Parques temáticos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
   },
   {
     "source_id": "panrotas",
@@ -7501,6 +7593,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.75,
     "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/06/universal-orlando-anuncia-novo-espetaculo-noturno-no-epic-universe_229475.html",
+    "title": "Universal Orlando anuncia novo espetáculo noturno no Epic Universe",
+    "link": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/06/universal-orlando-anuncia-novo-espetaculo-noturno-no-epic-universe_229475.html",
+    "description": "Show diário com fogos de artifício no Celestial Park homenageará personagens do parque",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/06/15/a2fdb87d36e75e347c8b2e5f01c36bbf-celestialgoodnight1220x940mediasite1536x1184.jpg",
+    "author": "Beatriz Contelli",
+    "pub_date": "2026-06-15T17:53:00+00:00",
+    "source_category_raw": "Destinos - Parques temáticos",
+    "all_categories": [
+      "Destinos - Parques temáticos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Atrativos e Parques",
+    "canonical_category_l2": "Parques temáticos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
   },
   {
     "source_id": "panrotas",
@@ -8350,6 +8465,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.75,
     "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/eventos/2026/06/recanto-cataratas-aposta-no-mice-com-novo-centro-de-convencoes_229412.html",
+    "title": "Recanto Cataratas aposta no Mice com novo centro de convenções",
+    "link": "https://www.panrotas.com.br/hotelaria/eventos/2026/06/recanto-cataratas-aposta-no-mice-com-novo-centro-de-convencoes_229412.html",
+    "description": "Centro de Eventos e Convenções Maestra deve ser entregue em agosto de 2026",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/06/12/90127828664df7ffd9e6e66e0dc3152a-img3594.jpg",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-06-12T15:41:00+00:00",
+    "source_category_raw": "Corporativo - Hotelaria",
+    "all_categories": [
+      "Corporativo - Hotelaria"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Hotelaria",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
   },
   {
     "source_id": "panrotas",
@@ -9495,7 +9633,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -10047,7 +10185,7 @@
     "category_mapping_method": "modelo_svc_tfidf",
     "category_mapping_confidence": 0.6198,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.335,
     "layout_tier": "condensado"
   },
@@ -10162,7 +10300,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -12324,7 +12462,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -12505,6 +12643,29 @@
     "in_scope": true,
     "canonical_category_l1": "Eventos e Feiras",
     "canonical_category_l2": "Encontros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/entretenimento/2026/06/mount-titlis-na-suica-inaugura-torre-titlis-e-novo-conceito-the-peak-to-be_229142.html",
+    "title": "Mount Titlis, na Suíça, inaugura Torre Titlis e novo conceito \"The Peak To Be\"",
+    "link": "https://www.panrotas.com.br/destinos/entretenimento/2026/06/mount-titlis-na-suica-inaugura-torre-titlis-e-novo-conceito-the-peak-to-be_229142.html",
+    "description": "Inauguração da torre integra um amplo projeto de modernização da infraestrutura do Mount Titlis",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/06/02/0cdf4f9aafaf9b3a5de8c9884cdfd416-image005.png",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-06-05T11:57:00+00:00",
+    "source_category_raw": "Destinos - Entretenimento",
+    "all_categories": [
+      "Destinos - Entretenimento"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Entretenimento",
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
@@ -13520,7 +13681,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -14276,6 +14437,29 @@
     "in_scope": true,
     "canonical_category_l1": "Atrativos e Parques",
     "canonical_category_l2": "Parques temáticos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/politica/2026/06/economia-ia-e-geopolitica-como-as-empresas-devem-se-preparar-para-o-novo-cenario_229127.html",
+    "title": "Economia, IA e geopolítica: como as empresas devem se preparar para o novo cenário",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/politica/2026/06/economia-ia-e-geopolitica-como-as-empresas-devem-se-preparar-para-o-novo-cenario_229127.html",
+    "description": "Economistas e advogado especialista em tecnologia trazem temas em painel do SAP Concur Fusion Exchange",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/06/02/812ac94ccfb6aa6a2793f5e3b6134e12-dsc2873.jpg",
+    "author": "Beatrice Teizen",
+    "pub_date": "2026-06-02T14:55:00+00:00",
+    "source_category_raw": "Corporativo - Política",
+    "all_categories": [
+      "Corporativo - Política"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Política",
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",

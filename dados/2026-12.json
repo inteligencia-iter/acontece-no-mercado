@@ -1,6 +1,35 @@
 [
   {
     "source_id": "agenciabrasil",
+    "guid": "1713214 at https://agenciabrasil.ebc.com.br",
+    "title": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+    "description": "Considerado o segundo terminal da América Latina em movimentação de passageiros, a Rodoviária do Rio prevê receber mais de 865 mil viajantes até o dia 4 de janeiro de 2027. Estão previstos 433.580 desembarques e 431.882 embarques, o que indica que o Rio segue como um dos destinos preferidos para as festas . Para atender à demanda, estão programados 27.390 ônibus, entre partidas e chegadas, incluindo 7.919 extras. Natal Para o Natal, o maior pico é previsto para esta quarta-feira (23), quando os cariocas viajam para as festas: 35.921 pessoas devem embarcar pela rodoviária nesse dia, e 37.513 devem chegar de ônibus ao Rio. Notícias relacionadas: Réveillon no Rio: passaporte do metrô é vendido exclusivamente online. Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana. Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão. “Os dados apontam um número maior de turistas chegando ao Rio para as festas de fim de ano. Quem chega ao Rio de ônibus, pela rodoviária, encontra, já no desembarque, um terminal seguro, confortável e preparado para receber bem. É assim que queremos que cada visitante comece sua visita à cidade e também que cada carioca embarque com tranquilidade”, diz a diretora-geral do terminal, Roberta Faria. “A expectativa de um volume maior de turistas chegando à cidade reforça a procura do Rio de Janeiro para as festas de fim de ano. Esse fluxo também evidencia a importância da conectividade e da integração entre os diferentes modais de transporte para ampliar o acesso à capital fluminense”, afirma o presidente executivo do Visit Rio, Luiz Strauss, fundação responsável pela promoção turística da cidade. A nove dias do réveillon, a rede hoteleira da cidade registra 79,93% de ocupação, segundo pesquisa do HotéisRIO divulgada nessa terça-feira (22). Os bairros de Ipanema e Leblon, na zona sul, lideram com 83,02%, seguidos pelo centro (81,54%) e Copacabana/Leme (80,49%). Para a noite da virada, a taxa já chega a quase 90%. “No momento, estamos com 88,59% na noite da virada. Mas todos esses números vão crescer bastante até a data da festa. Acredito que teremos casa cheia, como nos anos anteriores”, aposta o presidente do HotéisRIO, Alfredo Lopes. Destinos A Região dos Lagos concentra a maior procura por embarques nesse período. Na Costa do Sol, Búzios (27%), Arraial do Cabo e Cabo Frio (15% cada) são os locais mais buscados, seguidos por Saquarema (10%). Costa Verde (36%), Região Serrana (24%) e Vale do Café (12%) que completam o roteiro. “Os números da Rodoviária do Rio refletem o momento do turismo fluminense. O transporte rodoviário é fundamental para a nossa economia porque funciona em mão dupla: traz milhares de visitantes do Brasil para viver o maior réveillon do mundo na capital e, ao mesmo tempo, distribui esse fluxo para os nossos destinos do interior, nas 12 regiões turísticas”, avaliou o secretário de Turismo, Lucas Alves. Estrangeiros O número de turistas estrangeiros que utiliza a Rodoviária do Rio para viajar aos destinos fluminenses também aumentou 20%, segundo a concessionária . Muitos deles chegam à capital e seguem para as regiões da Costa Verde, da Costa do Sol e Serrana. Segundo a Secretaria de Turismo, o estado superou pela primeira vez a marca de aproximadamente 2,2 milhões de visitantes estrangeiros nos dez primeiros meses de 2026: exatamente 2.185.576 turistas entre janeiro e outubro, alta de 11,6% sobre o mesmo período de 2025. Dicas para uma viagem segura -Faça a revisão do veículo; -Descanse antes da viagem; -Veja as condições da rodovia; -Acompanhe as condições meteorológicas; -Não consuma bebidas alcoólicas antes de dirigir; -Utilize os equipamentos obrigatórios; -Respeite os limites de velocidade; -Não use o celular na direção do veículo; -Só ultrapasse em local permitido.",
+    "image_url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "author": "Douglas Corrêa - Repórter da Agência Brasil",
+    "pub_date": "2026-12-23T10:27:00+00:00",
+    "source_category_raw": "Economia",
+    "all_categories": [
+      "Economia",
+      "fim de ano",
+      "festas",
+      "rodoviária",
+      "Rio de Janeiro",
+      "movimento",
+      "passageiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.6389,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.518,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "agenciabrasil",
     "guid": "1713204 at https://agenciabrasil.ebc.com.br",
     "title": "Anac amplia presença de fiscais em 19 aeroportos do país",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
@@ -22,7 +51,7 @@
     "category_mapping_confidence": 0.7712,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.723,
+    "destaque_score": 0.712,
     "layout_tier": "manchete"
   },
   {
@@ -45,7 +74,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.653,
+    "destaque_score": 0.643,
     "layout_tier": "grade"
   },
   {
@@ -91,7 +120,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.85,
+    "destaque_score": 0.841,
     "layout_tier": "manchete"
   },
   {
@@ -114,7 +143,30 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.65,
+    "destaque_score": 0.641,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/natal-no-rio-programacoes-imperdiveis-para-toda-a-familia",
+    "title": "Natal no Rio: programações imperdíveis para toda a família",
+    "link": "https://www.riotur.rio/noticias/natal-no-rio-programacoes-imperdiveis-para-toda-a-familia",
+    "description": "Até o início de janeiro, cariocas e turistas podem aproveitar uma programação especial",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/abcf2eb9184f49e782f760500e6d04481e43ed16289fb081a6718ab05e3af4ad/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-22T19:57:32+00:00",
+    "source_category_raw": "Cultura",
+    "all_categories": [
+      "Cultura"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.4353,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.42,
     "layout_tier": "grade"
   },
   {
@@ -137,7 +189,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.849,
+    "destaque_score": 0.839,
     "layout_tier": "manchete"
   },
   {
@@ -160,7 +212,30 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.648,
+    "destaque_score": 0.638,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/prefeitura-do-rio-apresenta-planejamento-operacional-para-o-encontro-de-natal",
+    "title": "Prefeitura do Rio apresenta planejamento operacional para o Encontro de Natal e o Rio Réveillon 2027",
+    "link": "https://www.riotur.rio/noticias/prefeitura-do-rio-apresenta-planejamento-operacional-para-o-encontro-de-natal",
+    "description": "Esquema especial vai mobilizar 14 órgãos municipais. Réveillon terá mais de 70 atrações em 13 palcos, e monitoramento em tempo real.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/b9b2754afc9e1b573ba6e74bb1926cda91361bb17bcfb7911a8e29f7f0ba9a80/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-22T18:48:18+00:00",
+    "source_category_raw": "Réveillon",
+    "all_categories": [
+      "Réveillon"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -183,7 +258,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.647,
+    "destaque_score": 0.638,
     "layout_tier": "grade"
   },
   {
@@ -206,7 +281,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.846,
+    "destaque_score": 0.837,
     "layout_tier": "manchete"
   },
   {
@@ -229,7 +304,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.646,
+    "destaque_score": 0.636,
     "layout_tier": "grade"
   },
   {
@@ -252,7 +327,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.643,
+    "destaque_score": 0.634,
     "layout_tier": "grade"
   },
   {
@@ -275,7 +350,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.843,
+    "destaque_score": 0.834,
     "layout_tier": "manchete"
   },
   {
@@ -319,7 +394,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.642,
+    "destaque_score": 0.633,
     "layout_tier": "grade"
   },
   {
@@ -342,7 +417,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.642,
+    "destaque_score": 0.633,
     "layout_tier": "grade"
   },
   {
@@ -365,7 +440,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.841,
+    "destaque_score": 0.832,
     "layout_tier": "manchete"
   },
   {
@@ -388,7 +463,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.841,
+    "destaque_score": 0.832,
     "layout_tier": "manchete"
   },
   {
@@ -411,7 +486,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.84,
+    "destaque_score": 0.831,
     "layout_tier": "manchete"
   },
   {
@@ -434,7 +509,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.839,
+    "destaque_score": 0.831,
     "layout_tier": "manchete"
   },
   {
@@ -457,7 +532,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.639,
+    "destaque_score": 0.631,
     "layout_tier": "grade"
   },
   {
@@ -480,7 +555,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.637,
+    "destaque_score": 0.629,
     "layout_tier": "grade"
   },
   {
@@ -503,7 +578,7 @@
     "category_mapping_confidence": 0.6397,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.546,
+    "destaque_score": 0.538,
     "layout_tier": "grade"
   },
   {
@@ -526,7 +601,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.636,
+    "destaque_score": 0.628,
     "layout_tier": "grade"
   },
   {
@@ -549,7 +624,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.835,
+    "destaque_score": 0.827,
     "layout_tier": "manchete"
   },
   {
@@ -572,7 +647,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.635,
+    "destaque_score": 0.627,
     "layout_tier": "grade"
   },
   {
@@ -595,7 +670,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.633,
+    "destaque_score": 0.625,
     "layout_tier": "grade"
   },
   {
@@ -618,7 +693,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.633,
+    "destaque_score": 0.625,
     "layout_tier": "grade"
   },
   {
@@ -641,7 +716,7 @@
     "category_mapping_confidence": 0.7744,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.575,
+    "destaque_score": 0.567,
     "layout_tier": "grade"
   },
   {
@@ -664,7 +739,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.831,
+    "destaque_score": 0.824,
     "layout_tier": "manchete"
   },
   {
@@ -687,7 +762,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.631,
+    "destaque_score": 0.623,
     "layout_tier": "grade"
   },
   {
@@ -710,7 +785,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.804,
+    "destaque_score": 0.799,
     "layout_tier": "manchete"
   },
   {
@@ -733,7 +808,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.603,
+    "destaque_score": 0.598,
     "layout_tier": "grade"
   },
   {
@@ -756,7 +831,7 @@
     "category_mapping_confidence": 0.3195,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.432,
+    "destaque_score": 0.427,
     "layout_tier": "grade"
   },
   {
@@ -779,7 +854,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.8,
+    "destaque_score": 0.795,
     "layout_tier": "manchete"
   },
   {
@@ -802,7 +877,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.6,
+    "destaque_score": 0.595,
     "layout_tier": "grade"
   },
   {
@@ -825,7 +900,30 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.6,
+    "destaque_score": 0.595,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/riotur-moderniza-site-institucional-com-roteiros-personalizados-e-agenda",
+    "title": "Riotur moderniza site institucional com roteiros personalizados e agenda interativa de eventos",
+    "link": "https://www.riotur.rio/noticias/riotur-moderniza-site-institucional-com-roteiros-personalizados-e-agenda",
+    "description": "Disponível em nove idiomas, plataforma reúne informações turísticas, ferramentas de planejamento de viagens e o Calendário Oficial de Eventos da cidade.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/12fcfbbefbf96b56f03f57c6bf82a365ee67f6b511a360f3858d240cb0c09d27/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-21T19:28:42+00:00",
+    "source_category_raw": "Rio O Ano Inteiro",
+    "all_categories": [
+      "Rio O Ano Inteiro"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.5718,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.408,
     "layout_tier": "grade"
   },
   {
@@ -848,7 +946,7 @@
     "category_mapping_confidence": 0.628,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.386,
+    "destaque_score": 0.382,
     "layout_tier": "condensado"
   },
   {
@@ -871,7 +969,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.599,
+    "destaque_score": 0.594,
     "layout_tier": "grade"
   },
   {
@@ -894,7 +992,7 @@
     "category_mapping_confidence": 0.4241,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.454,
+    "destaque_score": 0.45,
     "layout_tier": "grade"
   },
   {
@@ -917,7 +1015,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.598,
+    "destaque_score": 0.594,
     "layout_tier": "grade"
   },
   {
@@ -940,7 +1038,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.597,
+    "destaque_score": 0.592,
     "layout_tier": "grade"
   },
   {
@@ -963,7 +1061,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.597,
+    "destaque_score": 0.592,
     "layout_tier": "grade"
   },
   {
@@ -986,7 +1084,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.597,
+    "destaque_score": 0.592,
     "layout_tier": "grade"
   },
   {
@@ -1009,7 +1107,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.796,
+    "destaque_score": 0.792,
     "layout_tier": "manchete"
   },
   {
@@ -1032,7 +1130,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.596,
+    "destaque_score": 0.591,
     "layout_tier": "grade"
   },
   {
@@ -1055,7 +1153,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.595,
+    "destaque_score": 0.591,
     "layout_tier": "grade"
   },
   {
@@ -1078,7 +1176,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.795,
+    "destaque_score": 0.791,
     "layout_tier": "manchete"
   },
   {
@@ -1101,7 +1199,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.594,
+    "destaque_score": 0.59,
     "layout_tier": "grade"
   },
   {
@@ -1124,7 +1222,30 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.594,
+    "destaque_score": 0.59,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/prefeitura-do-rio-credenciamento-ambulantes-carnaval-2027",
+    "title": "Prefeitura do Rio abre credenciamento de 16 mil ambulantes para o Carnaval de Rua 2027",
+    "link": "https://www.riotur.rio/noticias/prefeitura-do-rio-credenciamento-ambulantes-carnaval-2027",
+    "description": "Inscrições seguem até 7 de janeiro. Ampliação representa um crescimento de 6,7% no número de autorizações em relação ao último Carnaval",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/30e1b8b19d721af30343b7585a360bc5e1d764b86032418c7b17fd5dd7fb4f5f/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-21T14:35:19+00:00",
+    "source_category_raw": "Carnaval",
+    "all_categories": [
+      "Carnaval"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.509,
     "layout_tier": "grade"
   },
   {
@@ -1147,7 +1268,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.593,
+    "destaque_score": 0.589,
     "layout_tier": "grade"
   },
   {
@@ -1177,7 +1298,7 @@
     "category_mapping_confidence": 0.8038,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.663,
+    "destaque_score": 0.659,
     "layout_tier": "grade"
   },
   {
@@ -1223,7 +1344,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.591,
+    "destaque_score": 0.587,
     "layout_tier": "grade"
   },
   {
@@ -1246,7 +1367,7 @@
     "category_mapping_confidence": 0.321,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.421,
+    "destaque_score": 0.417,
     "layout_tier": "grade"
   },
   {
@@ -1269,7 +1390,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.791,
+    "destaque_score": 0.787,
     "layout_tier": "manchete"
   },
   {
@@ -1313,7 +1434,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.571,
+    "destaque_score": 0.569,
     "layout_tier": "grade"
   },
   {
@@ -1385,8 +1506,54 @@
     "category_mapping_confidence": 0.7632,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.382,
+    "destaque_score": 0.381,
     "layout_tier": "condensado"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/rio-elege-corte-real-do-carnaval-2027-na-cidade-do-samba",
+    "title": "Rio elege Corte Real do Carnaval 2027 na Cidade do Samba",
+    "link": "https://www.riotur.rio/noticias/rio-elege-corte-real-do-carnaval-2027-na-cidade-do-samba",
+    "description": "Kaio Mackenzie e Caroline Xavier foram coroados Rei Momo e Rainha do Carnaval carioca. Ana Luiza Carneiro e Gabriela Carvalho conquistaram os títulos de Primeira e Segunda Princesas, respectivamente, e Danielo Vieira foi eleito vice-rei",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/bc302f3a2c1d54fdc585ddf9245a489e8e2a5c66ffc90c5b4f2bf207351e84aa/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-19T13:04:19+00:00",
+    "source_category_raw": "Carnaval",
+    "all_categories": [
+      "Carnaval"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.479,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/rio-elege-corte-lgbt-do-carnaval-2027-na-cidade-do-samba",
+    "title": "Rio elege Corte LGBT+ do Carnaval 2027 na Cidade do Samba",
+    "link": "https://www.riotur.rio/noticias/rio-elege-corte-lgbt-do-carnaval-2027-na-cidade-do-samba",
+    "description": "Tomaz, Júlia Rocha e Lucas Corassa conquistaram os títulos de Muso, Musa e Pessoa Não Binária do Carnaval carioca, respectivamente",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/840ecc3abc2932f5349009c6365f7876aa72d8166c04c2e4f85335bfeb5a1c1b/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-19T12:45:14+00:00",
+    "source_category_raw": "Carnaval",
+    "all_categories": [
+      "Carnaval"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.479,
+    "layout_tier": "grade"
   },
   {
     "source_id": "g1_turismo",
@@ -1408,7 +1575,7 @@
     "category_mapping_confidence": 0.5508,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.327,
+    "destaque_score": 0.326,
     "layout_tier": "condensado"
   },
   {
@@ -1435,6 +1602,29 @@
     "layout_tier": "manchete"
   },
   {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/galeao-tera-seis-novas-rotas-aereas-durante-a-alta-temporada-de-verao",
+    "title": "Galeão terá seis novas rotas aéreas durante a alta temporada de verão",
+    "link": "https://www.riotur.rio/noticias/galeao-tera-seis-novas-rotas-aereas-durante-a-alta-temporada-de-verao",
+    "description": "A ampliação inclui cinco destinos internacionais e uma nova conexão nacional com Maceió.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/18628c01a2f60945e0841e5bec6eb0a9a4f5080fa2cfba40215a03f030da1f64/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-18T23:53:19+00:00",
+    "source_category_raw": "Turismo",
+    "all_categories": [
+      "Turismo"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.717,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.606,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/12/latam-normaliza-sistema-e-assegura-protecao-de-contas-e-milhas_234646.html",
     "title": "Latam normaliza sistema e assegura proteção de contas e milhas",
@@ -1454,7 +1644,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.757,
+    "destaque_score": 0.756,
     "layout_tier": "manchete"
   },
   {
@@ -1551,7 +1741,7 @@
     "category_mapping_confidence": 0.6558,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.67,
+    "destaque_score": 0.669,
     "layout_tier": "grade"
   },
   {
@@ -1574,7 +1764,7 @@
     "category_mapping_confidence": 0.5597,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.646,
+    "destaque_score": 0.645,
     "layout_tier": "grade"
   },
   {
@@ -1597,8 +1787,31 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.556,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/real-gabinete-portugues-de-leitura-e-eleito-a-melhor-biblioteca-da-america",
+    "title": "Real Gabinete Português de Leitura é eleito a melhor biblioteca da América Latina",
+    "link": "https://www.riotur.rio/noticias/real-gabinete-portugues-de-leitura-e-eleito-a-melhor-biblioteca-da-america",
+    "description": "O Real Gabinete Português de Leitura, localizado no Centro do Rio, conquistou reconhecimento internacional ao ser eleito a melhor biblioteca da América Latina.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/6fa9d490f085487b772d8a04fe46ada55842fa613aad2bf6fca03c32636c338e/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-18T17:13:54+00:00",
+    "source_category_raw": "Cultura",
+    "all_categories": [
+      "Cultura"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.2156,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.279,
+    "layout_tier": "condensado"
   },
   {
     "source_id": "valor_economico",
@@ -1641,7 +1854,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.556,
+    "destaque_score": 0.555,
     "layout_tier": "grade"
   },
   {
@@ -1664,7 +1877,30 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.756,
+    "destaque_score": 0.755,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/congonhas-ganhara-complexo-gastronomico-com-restaurantes-bares-e-cafeterias_234644.html",
+    "title": "Congonhas ganhará complexo gastronômico com restaurantes, bares e cafeterias",
+    "link": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/congonhas-ganhara-complexo-gastronomico-com-restaurantes-bares-e-cafeterias_234644.html",
+    "description": "Novo complexo gastronômico terá opções de culinária italiana, peruana, brasileira, fast food e padarias",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/18/59214d44cfbda4031dd4c5bcbd7fdb69-unnamed.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-18T15:48:00+00:00",
+    "source_category_raw": "Aviação - Aeroportos",
+    "all_categories": [
+      "Aviação - Aeroportos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Aeroportos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.755,
     "layout_tier": "manchete"
   },
   {
@@ -2014,7 +2250,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.555,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -2037,7 +2273,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.754,
+    "destaque_score": 0.753,
     "layout_tier": "manchete"
   },
   {
@@ -2139,7 +2375,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.753,
     "layout_tier": "manchete"
   },
@@ -2399,7 +2635,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2445,7 +2681,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2468,7 +2704,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2491,7 +2727,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2514,7 +2750,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2537,7 +2773,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2589,7 +2825,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2612,7 +2848,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2635,7 +2871,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2658,7 +2894,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2681,7 +2917,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2704,7 +2940,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -2888,7 +3124,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -2911,7 +3147,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -2934,7 +3170,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -2957,7 +3193,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -2980,7 +3216,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3003,7 +3239,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3049,7 +3285,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3072,7 +3308,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3095,7 +3331,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.752,
+    "destaque_score": 0.751,
     "layout_tier": "manchete"
   },
   {
@@ -3118,7 +3354,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -3347,7 +3583,7 @@
     "category_mapping_method": "modelo_svc_tfidf",
     "category_mapping_confidence": 0.842,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.592,
     "layout_tier": "grade"
   },
@@ -3693,6 +3929,29 @@
     "layout_tier": "manchete"
   },
   {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/finais-da-corte-do-carnaval-2027-terao-shows-de-marvvila-e-dilsinho-na-cidade",
+    "title": "Finais da Corte do Carnaval 2027 terão shows de Marvvila e Dilsinho na Cidade do Samba",
+    "link": "https://www.riotur.rio/noticias/finais-da-corte-do-carnaval-2027-terao-shows-de-marvvila-e-dilsinho-na-cidade",
+    "description": "A Riotur realiza, nesta quinta-feira (17/12) e sexta-feira (18/12), as finais do Concurso da Corte do Carnaval 2027, na Cidade do Samba, na Gamboa.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/cf4f2fa61f2d5251ca70b097abbb5a2834d59c03d91c99c0de95d56499154044/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-15T19:31:14+00:00",
+    "source_category_raw": "Carnaval",
+    "all_categories": [
+      "Carnaval"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.471,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/ees-app-para-diminuir-filas-na-europa-so-funciona-em-dois-paises-as-vesperas-do-natal_234526.html",
     "title": "EES: app para diminuir filas na Europa só funciona em dois países às vésperas do Natal",
@@ -3713,6 +3972,29 @@
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
     "destaque_score": 0.551,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/metrorio-inicia-venda-de-passaporte-para-o-rio-reveillon-2027-em-copacabana",
+    "title": "MetrôRio inicia venda de passaporte para o Rio Réveillon 2027 em Copacabana",
+    "link": "https://www.riotur.rio/noticias/metrorio-inicia-venda-de-passaporte-para-o-rio-reveillon-2027-em-copacabana",
+    "description": "A venda do passaporte do MetrôRio para o deslocamento de ida e volta do Rio Réveillon 2027, na Praia de Copacabana, foi iniciada nesta terça-feira, 15 de",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/92a3b7cd7a4d50ce5a3601fcdf66a8057c4e2b7e773c64a4e0012689717912ab/banner_16x9/640x360.webp",
+    "author": "",
+    "pub_date": "2026-12-15T18:45:56+00:00",
+    "source_category_raw": "Réveillon",
+    "all_categories": [
+      "Réveillon"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.471,
     "layout_tier": "grade"
   },
   {
@@ -3793,6 +4075,29 @@
     "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/08/6a3b3d89fad39498601f7531892e8ada-whatsappimage20261208at11.07.46am.jpeg",
     "author": "Laura Enchioglo",
     "pub_date": "2026-12-15T18:04:00+00:00",
+    "source_category_raw": "Hotelaria - Mercado",
+    "all_categories": [
+      "Hotelaria - Mercado"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": "Mercado",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.551,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/grupo-xcaret-detalha-estrategia-comercial-no-brasil-com-fernando-gagliardi_234537.html",
+    "title": "Grupo Xcaret detalha estratégia comercial no Brasil com Fernando Gagliardi",
+    "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/grupo-xcaret-detalha-estrategia-comercial-no-brasil-com-fernando-gagliardi_234537.html",
+    "description": "Novo subdiretor de Vendas terá a missão de ampliar negócios com operadoras, agências e demais parceiros",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/15/841502fe3d2ae352ca79d1150aac5e14-whatsappimage20261215at12.52.50pm.jpeg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-15T17:57:00+00:00",
     "source_category_raw": "Hotelaria - Mercado",
     "all_categories": [
       "Hotelaria - Mercado"
@@ -4191,6 +4496,29 @@
     "layout_tier": "grade"
   },
   {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/alternativo/2026/12/o-melhor-lugar-do-mundo-hoje-novo-guia-apresenta-99-motivos-para-viajar-em-2027-explore_234515.html",
+    "title": "O Melhor Lugar do Mundo Hoje: novo guia apresenta 99 motivos para viajar em 2027; explore",
+    "link": "https://www.panrotas.com.br/destinos/alternativo/2026/12/o-melhor-lugar-do-mundo-hoje-novo-guia-apresenta-99-motivos-para-viajar-em-2027-explore_234515.html",
+    "description": "Diretor na Urbia, Samuel Lloyd lança plataforma independente e gratuita com experiências em 37 países",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/14/734e624d640698124f5b2a7a1e979a10-samuellloyd.jpeg",
+    "author": "Rodrigo Vieira",
+    "pub_date": "2026-12-15T11:00:00+00:00",
+    "source_category_raw": "Destinos - Alternativo",
+    "all_categories": [
+      "Destinos - Alternativo"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Alternativo",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.551,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "g1_turismo",
     "guid": "https://g1.globo.com/mundo/noticia/2026/12/15/cidade-de-o-poderoso-chefao-quer-acabar-com-turismo-macabro-e-selfies-em-tumulos-de-mafiosos.ghtml",
     "title": "Cidade de 'O Poderoso Chefão' quer acabar com turismo macabro e selfies em túmulos de mafiosos",
@@ -4212,6 +4540,29 @@
     "content_domain_confidence": 0.6,
     "destaque_score": 0.368,
     "layout_tier": "condensado"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/pesquisas-e-estatisticas/2026/12/rio-recebe-cerca-de-22-milhoes-de-estrangeiros-em-2026-e-bate-novo-recorde_234514.html",
+    "title": "Rio recebe cerca de 2,2 milhões de estrangeiros em 2026 e bate novo recorde",
+    "link": "https://www.panrotas.com.br/destinos/pesquisas-e-estatisticas/2026/12/rio-recebe-cerca-de-22-milhoes-de-estrangeiros-em-2026-e-bate-novo-recorde_234514.html",
+    "description": "Número representa mais de 212 mil visitantes extras em comparação com o mesmo período de 2025",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/14/1ab66813dd5fcbe3f5569191e46ce795-riodejaneiroatraiucercade22milhoesdeturistasestrangeiroscreditoascomseturrj.jpeg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-14T21:53:00+00:00",
+    "source_category_raw": "Destinos - Pesquisas e Estatísticas",
+    "all_categories": [
+      "Destinos - Pesquisas e Estatísticas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Pesquisas e Estatísticas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
   },
   {
     "source_id": "panrotas",
@@ -4736,7 +5087,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.75,
     "layout_tier": "manchete"
   },
@@ -4761,6 +5112,29 @@
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
     "destaque_score": 0.5,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/parque-bondinho-pao-de-acucar-e-eleito-o-melhor-teleferico-do-mundo-no-world",
+    "title": "Parque Bondinho Pão de Açúcar é eleito o melhor teleférico do mundo no World Travel Awards 2026",
+    "link": "https://www.riotur.rio/noticias/parque-bondinho-pao-de-acucar-e-eleito-o-melhor-teleferico-do-mundo-no-world",
+    "description": "Com a premiação, a atração carioca se tornou a primeira das Américas a conquistar o título de World's Leading Cable Car.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/7d6d80c446cee44b1a5ccc7202676d4beb0ae21137cc1126248e3ec07d92e4b4/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-14T16:28:26+00:00",
+    "source_category_raw": "Natureza",
+    "all_categories": [
+      "Natureza"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Atrativos e Parques",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.47,
     "layout_tier": "grade"
   },
   {
@@ -4828,7 +5202,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -5110,7 +5484,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -5283,6 +5657,52 @@
     "layout_tier": "grade"
   },
   {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/12/termas-dos-laranjais-inaugura-novo-megacomplexo-de-toboaguas-neste-mes_234465.html",
+    "title": "Termas dos Laranjais inaugura novo megacomplexo de toboáguas neste mês",
+    "link": "https://www.panrotas.com.br/destinos/parques-tematicos/2026/12/termas-dos-laranjais-inaugura-novo-megacomplexo-de-toboaguas-neste-mes_234465.html",
+    "description": "Com torre equivalente a um prédio de 11 andares, atração reúne oito experiências, entre elas a Anaconda",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/12/ae97017b63cb0ba785fa95c81e24fdc7-unnamed1.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-12T19:23:00+00:00",
+    "source_category_raw": "Destinos - Parques temáticos",
+    "all_categories": [
+      "Destinos - Parques temáticos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Atrativos e Parques",
+    "canonical_category_l2": "Parques temáticos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/corte-real-do-carnaval-2027-define-finalistas-na-cidade-do-samba",
+    "title": "Corte Real do Carnaval 2027 define finalistas na Cidade do Samba",
+    "link": "https://www.riotur.rio/noticias/corte-real-do-carnaval-2027-define-finalistas-na-cidade-do-samba",
+    "description": "A Riotur realizou, nesta sexta-feira (11/12), na Cidade do Samba, na Gamboa, a eliminatória da Corte Real do Carnaval 2027.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/165698b1655404147c7787dc613e2e04ac242338575e17bf3539425ad6b81e28/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-12T18:10:46+00:00",
+    "source_category_raw": "Carnaval",
+    "all_categories": [
+      "Carnaval"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.47,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "g1_turismo",
     "guid": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/bondinho-do-pao-de-acucar-e-o-1o-das-americas-a-ganhar-premio-de-melhor-teleferico-do-mundo.ghtml",
     "title": "Bondinho do Pão de Açúcar é o 1º das Américas a ganhar prêmio de melhor teleférico do mundo",
@@ -5409,6 +5829,29 @@
     "layout_tier": "grade"
   },
   {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/premio-top-hotel-rj-2026",
+    "title": "Prêmio Top Hotel RJ reconhece projetos de destaque da hotelaria fluminense em 2026",
+    "link": "https://www.riotur.rio/noticias/premio-top-hotel-rj-2026",
+    "description": "Prêmio Top Hotel RJ chega à 21ª edição e reconhece projetos de destaque em ação social, empreendedorismo, sustentabilidade e expansão hoteleira.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/279c39daf68331f23d08da9ec9d94a9a5ebe8f174555c7e512b617d72e10146a/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-11T21:40:01+00:00",
+    "source_category_raw": "Turismo",
+    "all_categories": [
+      "Turismo"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.77,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.413,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/distribuicao/2026/12/stella-barros-sera-representante-oficial-de-pacotes-para-copa-do-mundo-feminina-2027_234462.html",
     "title": "Stella Barros será representante oficial de pacotes para Copa do Mundo Feminina 2027",
@@ -5453,6 +5896,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.75,
     "layout_tier": "manchete"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/reveillon-2027-zona-sudoeste-tradicao-familias-turistas",
+    "title": "Réveillon na Zona Sudoeste do Rio: tradição que reúne famílias e turistas",
+    "link": "https://www.riotur.rio/noticias/reveillon-2027-zona-sudoeste-tradicao-familias-turistas",
+    "description": "Confira hotéis da Zona Sudoeste do Rio com ceias, festas, música ao vivo e queima de fogos para celebrar a chegada de 2027.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/57cb19ef19036b4e0d28a0c2de02626a7b3f2aa18b41987611e934458a5f0295/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-11T21:09:43+00:00",
+    "source_category_raw": "Réveillon",
+    "all_categories": [
+      "Réveillon"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.47,
+    "layout_tier": "grade"
   },
   {
     "source_id": "panrotas",
@@ -5639,6 +6105,29 @@
     "layout_tier": "condensado"
   },
   {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/corte-real-do-carnaval-2027-define-finalistas-nesta-sexta-feira-na-cidade-do",
+    "title": "Corte Real do Carnaval 2027 define finalistas nesta sexta-feira na Cidade do Samba",
+    "link": "https://www.riotur.rio/noticias/corte-real-do-carnaval-2027-define-finalistas-nesta-sexta-feira-na-cidade-do",
+    "description": "Eliminatória começa às 19h e terá apresentações do Grupo SER e do Conexão Rio Samba Show, além de homenagem ao destaque de luxo Nelcimar Pires.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/5aa8d1342d4bb136e41ea97e410e0b75e47c373baa404770790542fb8e85e857/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-11T19:18:01+00:00",
+    "source_category_raw": "Carnaval",
+    "all_categories": [
+      "Carnaval"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.47,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/destinos/pesquisas-e-estatisticas/2026/12/pib-do-turismo-paulista-alcancara-r-370-bilhoes-neste-ano-projeta-setur-sp_234449.html",
     "title": "PIB do Turismo paulista alcançará R$ 370 bilhões neste ano, projeta Setur-SP",
@@ -5775,6 +6264,29 @@
     "layout_tier": "grade"
   },
   {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/eliminatoria-da-corte-lgbt-do-carnaval-2027-define-finalistas-na-cidade-do-samba",
+    "title": "Eliminatória da Corte LGBT+ do Carnaval 2027 define finalistas na Cidade do Samba",
+    "link": "https://www.riotur.rio/noticias/eliminatoria-da-corte-lgbt-do-carnaval-2027-define-finalistas-na-cidade-do-samba",
+    "description": "A Riotur realizou, nesta quinta-feira (10/12), na Cidade do Samba, na Gamboa, a eliminatória da Corte LGBT+ do Carnaval 2027.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/731216a4161f731c235e6e028a66ba876ff5e11788b81d349fd9343863654a17/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-11T16:12:09+00:00",
+    "source_category_raw": "Carnaval",
+    "all_categories": [
+      "Carnaval"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.47,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/sem-disputa-inframerica-deve-permanecer-na-gestao-do-aeroporto-de-brasilia_234443.html",
     "title": "Sem disputa, Inframerica deve permanecer na gestão do Aeroporto de Brasília",
@@ -5796,6 +6308,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.75,
     "layout_tier": "manchete"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/inscricoes-para-o-concurso-carioca-de-decoracao-natalina-sao-prorrogadas",
+    "title": "Inscrições para o Concurso Carioca de Decoração Natalina são prorrogadas",
+    "link": "https://www.riotur.rio/noticias/inscricoes-para-o-concurso-carioca-de-decoracao-natalina-sao-prorrogadas",
+    "description": "A Prefeitura do Rio, por meio da Riotur, prorrogou até 17 de dezembro o prazo de inscrições para o Concurso Carioca de Decoração Natalina – 2026.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/cb74f5292a61b5d8ea9b9837d589a2b63641a9900d7ebe4c38d79d249003b640/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-11T15:15:32+00:00",
+    "source_category_raw": "Turismo",
+    "all_categories": [
+      "Turismo"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.4714,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.338,
+    "layout_tier": "condensado"
   },
   {
     "source_id": "panrotas",
@@ -5865,6 +6400,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/rio-lidera-ranking-de-destinos-que-mais-valem-o-investimento-para-os-viajantes",
+    "title": "Rio lidera ranking de destinos que mais valem o investimento para os viajantes brasileiros",
+    "link": "https://www.riotur.rio/noticias/rio-lidera-ranking-de-destinos-que-mais-valem-o-investimento-para-os-viajantes",
+    "description": "A cidade ocupa o primeiro lugar em um ranking nacional divulgado pela Booking.com, com 18% das menções dos viajantes entrevistados.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/aef7f15f2e4b6d2cbcb2a925cd14964f43d63d0c647f1f8aaa7cb0ae129ef975/banner_16x9/1024x576.webp",
+    "author": "",
+    "pub_date": "2026-12-11T14:48:04+00:00",
+    "source_category_raw": "Cultura",
+    "all_categories": [
+      "Cultura"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.4276,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.327,
+    "layout_tier": "condensado"
   },
   {
     "source_id": "agenciabrasil",
@@ -6581,7 +7139,7 @@
     "category_mapping_method": "modelo_svc_tfidf",
     "category_mapping_confidence": 0.7388,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.685,
     "layout_tier": "grade"
   },
@@ -6653,6 +7211,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/aviacao/empresas/2026/12/contribuir-para-o-crescimento-de-grande-companhia-da-america-latina-diz-novo-vp-da-gol_234402.html",
+    "title": "\"Contribuir para o crescimento de grande companhia da América Latina\", diz novo VP da Gol",
+    "link": "https://www.panrotas.com.br/aviacao/empresas/2026/12/contribuir-para-o-crescimento-de-grande-companhia-da-america-latina-diz-novo-vp-da-gol_234402.html",
+    "description": "Executivo deixou o comando da Avianca Cargo após quase quatro anos e assumiu como Chief Commercial Officer",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/10/1f4bd1ca49f2dab12f1e1f7dad70ca0f-1796832710407.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-10T18:24:00+00:00",
+    "source_category_raw": "Aviação - Empresas",
+    "all_categories": [
+      "Aviação - Empresas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Aviação",
+    "canonical_category_l2": "Empresas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.75,
+    "layout_tier": "manchete"
   },
   {
     "source_id": "panrotas",
@@ -7106,7 +7687,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -7624,6 +8205,29 @@
     "layout_tier": "grade"
   },
   {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/concurso-corte-real-carnaval-2027",
+    "title": "Concurso da Corte Real do Carnaval 2027 terá quatro noites na Cidade do Samba",
+    "link": "https://www.riotur.rio/noticias/concurso-corte-real-carnaval-2027",
+    "description": "Concurso da Corte Real do Carnaval 2027 terá eliminatórias e finais nos dias 10, 11, 17 e 18 de dezembro, na Cidade do Samba.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/8169614dcc16edad37b012f38ba87e7d4cfa59bd9fda627b1e7f977c492f3161/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-09T19:05:25+00:00",
+    "source_category_raw": "Carnaval",
+    "all_categories": [
+      "Carnaval"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.47,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/taxa-de-turismo-do-rio-pode-chegar-a-r-20-entidades-pedem-adiamento-de-votacao_234371.html",
     "title": "Taxa de Turismo do Rio pode chegar a R$ 20; entidades pedem adiamento de votação",
@@ -7688,7 +8292,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -7947,6 +8551,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/grupo-royal-caribbean-celebra-expansao-de-sua-sede-com-novo-predio-em-miami_234351.html",
+    "title": "Grupo Royal Caribbean celebra expansão de sua sede com novo prédio em Miami",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/grupo-royal-caribbean-celebra-expansao-de-sua-sede-com-novo-predio-em-miami_234351.html",
+    "description": "Expectativa é que o empreendimento batizado de Skyline Campus seja inaugurado antes do fim do ano",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/09/a631e36fbb213ac5cb4cdbbcb169427c-royalcaribbeangroupheadquarters.jpg1.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-09T15:01:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/aviacao/novas-rotas/2026/12/delta-tera-voo-direto-entre-seattle-e-cingapura-a-partir-do-quarto-trimestre-de-2027_234345.html",
     "title": "Delta terá voo direto entre Seattle e Cingapura a partir do quarto trimestre de 2027",
     "link": "https://www.panrotas.com.br/aviacao/novas-rotas/2026/12/delta-tera-voo-direto-entre-seattle-e-cingapura-a-partir-do-quarto-trimestre-de-2027_234345.html",
@@ -8102,7 +8729,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -8197,6 +8824,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.261,
     "layout_tier": "condensado"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/msc-cruzeiros-premia-empresas-brasileiras-durante-viagem-inaugural-do-world-asia-fotos_234340.html",
+    "title": "MSC Cruzeiros premia empresas brasileiras durante viagem inaugural do World Asia; fotos",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/msc-cruzeiros-premia-empresas-brasileiras-durante-viagem-inaugural-do-world-asia-fotos_234340.html",
+    "description": "All Stars of the Sea reconheceu redes, operadoras e agências independentes a bordo do novo navio",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/08/5961ba70e4ed5cdde49576cbdf593a66-5dsc1574.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-08T21:40:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
   },
   {
     "source_id": "panrotas",
@@ -8543,6 +9193,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/msc-world-asia-chega-com-atracoes-radicais-e-entretenimento-para-todas-as-idades-veja-fotos_234311.html",
+    "title": "MSC World Asia chega com atrações radicais e entretenimento para todas as idades; veja fotos",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/msc-world-asia-chega-com-atracoes-radicais-e-entretenimento-para-todas-as-idades-veja-fotos_234311.html",
+    "description": "Novo navio da MSC reúne parque ao ar livre, tobogã de 12 decks, atrações aquáticas e mais",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/08/53e29eb708d8de502bf94483ed8c241e-3dsc0440.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-08T16:16:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/paineiras-corcovado-estende-horario-de-funcionamento-para-transporte-ao-cristo-redentor_234319.html",
     "title": "Paineiras Corcovado estende horário de funcionamento para transporte ao Cristo Redentor",
     "link": "https://www.panrotas.com.br/mercado/destinos/2026/12/paineiras-corcovado-estende-horario-de-funcionamento-para-transporte-ao-cristo-redentor_234319.html",
@@ -8675,7 +9348,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -9001,7 +9674,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -9021,6 +9694,29 @@
     "in_scope": true,
     "canonical_category_l1": "Corporativo",
     "canonical_category_l2": "Mercado",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/trade-destaca-tecnologia-e-potencial-de-vendas-do-msc-world-asia-confira_234289.html",
+    "title": "Trade destaca tecnologia e potencial de vendas do MSC World Asia; confira",
+    "link": "https://www.panrotas.com.br/mercado/cruzeiros/2026/12/trade-destaca-tecnologia-e-potencial-de-vendas-do-msc-world-asia-confira_234289.html",
+    "description": "A bordo do novo navio da MSC, profissionais apontam estrutura, entretenimento e evolução do consumidor",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/06/efe99c67c7fb05d41ceb411d4369f943-19dsc0390.jpg",
+    "author": "Filip Calixto",
+    "pub_date": "2026-12-07T21:03:00+00:00",
+    "source_category_raw": "Mercado - Cruzeiros",
+    "all_categories": [
+      "Mercado - Cruzeiros"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Cruzeiros",
+    "canonical_category_l2": "Cruzeiros",
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
@@ -9213,6 +9909,29 @@
     "layout_tier": "grade"
   },
   {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/natal-do-rio-abertura-arvore-botafogo",
+    "title": "Natal do Rio reúne 180 mil pessoas na abertura da Árvore de Natal da Enseada de Botafogo",
+    "link": "https://www.riotur.rio/noticias/natal-do-rio-abertura-arvore-botafogo",
+    "description": "Natal do Rio reúne 180 mil pessoas na abertura da árvore de Botafogo, com show de Gilsons e Família, Gilberto Gil e queima de fogos.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/8b4918b366fdb04c287a6a559ff0e6841f0fb7cb3ce99bc543413c6cbf5c7da9/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-07T19:32:56+00:00",
+    "source_category_raw": "Réveillon",
+    "all_categories": [
+      "Réveillon"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": null,
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.47,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/busca-por-voos-para-o-brasil-cresce-25-na-america-latina-e-pais-lidera-na-regiao_234278.html",
     "title": "Busca por voos para o Brasil cresce 25% na América Latina e País lidera na região",
@@ -9323,7 +10042,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -9606,7 +10325,7 @@
     "category_mapping_method": "lookup_nativo",
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
   },
@@ -9892,6 +10611,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/museu-do-maracana-sera-inaugurado-em-junho-de-2027-e-promete-experiencia",
+    "title": "Museu do Maracanã será inaugurado em junho de 2027 e promete experiência imersiva sobre a história do estádio",
+    "link": "https://www.riotur.rio/noticias/museu-do-maracana-sera-inaugurado-em-junho-de-2027-e-promete-experiencia",
+    "description": "O Maracanã ganhará um novo espaço dedicado à memória do futebol e aos grandes acontecimentos que marcaram sua história. Com inauguração prevista para",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/4e240bab3867de404451a268c17ac7b7bdfcf0ce5713649ad06ef2bd9eb8ea35/banner_16x9/1024x576.webp",
+    "author": "",
+    "pub_date": "2026-12-04T19:19:35+00:00",
+    "source_category_raw": "Cultura",
+    "all_categories": [
+      "Cultura"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.2833,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.291,
+    "layout_tier": "condensado"
   },
   {
     "source_id": "panrotas",
@@ -11004,6 +11746,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/economia-politica/2026/12/reforma-tributaria-novo-decreto-ajusta-regras-sobre-pagamentos-antecipados-e-nfs_234204.html",
+    "title": "Reforma tributária: novo decreto ajusta regras sobre pagamentos antecipados e NFs",
+    "link": "https://www.panrotas.com.br/mercado/economia-politica/2026/12/reforma-tributaria-novo-decreto-ajusta-regras-sobre-pagamentos-antecipados-e-nfs_234204.html",
+    "description": "Mudanças fazem parte da regulamentação e tratam também de programas de fidelidade e meios de pagamento",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/01/06/04e54b67a17b38ce99e9e38c9f8a1cfe-pexelsartempodrez5716001.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-03T15:38:00+00:00",
+    "source_category_raw": "Mercado - Economia e Política",
+    "all_categories": [
+      "Mercado - Economia e Política"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.5193,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.43,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/aeroporto-internacional-de-nova-york-jfk-inaugura-terminal-6-veja-fotos_234201.html",
     "title": "Aeroporto Internacional de Nova York/JFK inaugura Terminal 6; veja fotos",
     "link": "https://www.panrotas.com.br/aviacao/aeroportos/2026/12/aeroporto-internacional-de-nova-york-jfk-inaugura-terminal-6-veja-fotos_234201.html",
@@ -11533,6 +12298,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/pullman-xchange-reforca-novo-posicionamento-global-da-bandeira-premium-da-accor_234168.html",
+    "title": "Pullman xChange reforça novo posicionamento global da bandeira premium da Accor",
+    "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/pullman-xchange-reforca-novo-posicionamento-global-da-bandeira-premium-da-accor_234168.html",
+    "description": "Em Lima, primeira edição do evento na América do Sul conecta hospitalidade e criatividade nesta semana",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/02/76fcfb65976459b0cd8db6947bc3b2b4-foto1.jpeg",
+    "author": "Carla Lencastre",
+    "pub_date": "2026-12-02T16:08:00+00:00",
+    "source_category_raw": "Hotelaria - Mercado",
+    "all_categories": [
+      "Hotelaria - Mercado"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Hotelaria",
+    "canonical_category_l2": "Mercado",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/hoteis-dos-estados-unidos-devem-registrar-demanda-recorde-em-2026_234037.html",
     "title": "Hotéis dos Estados Unidos devem registrar demanda recorde em 2026",
     "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/hoteis-dos-estados-unidos-devem-registrar-demanda-recorde-em-2026_234037.html",
@@ -11740,6 +12528,29 @@
   },
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/consolidadoras/2026/12/sakura-tem-todos-os-motivos-para-comemorar-2026-e-ja-define-metas-para-2027_234132.html",
+    "title": "Sakura tem todos os motivos para comemorar 2026 e já define metas para 2027",
+    "link": "https://www.panrotas.com.br/mercado/consolidadoras/2026/12/sakura-tem-todos-os-motivos-para-comemorar-2026-e-ja-define-metas-para-2027_234132.html",
+    "description": "Empresa fecha 2026 com novo sócio e CEO, com o dobro de tamanho e com trabalho de expansão nacional",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/01/dbd4d154eb5944446fe077c31532bc40-rem2759.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2026-12-02T14:25:00+00:00",
+    "source_category_raw": "Mercado - Consolidadoras",
+    "all_categories": [
+      "Mercado - Consolidadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Consolidadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.55,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/encontros/2026/12/expo-forum-visite-sao-paulo-liderancas-debatem-promocao-turistica-e-captacao-de-eventos_234140.html",
     "title": "Expo Fórum Visite São Paulo: lideranças debatem promoção turística e captação de eventos",
     "link": "https://www.panrotas.com.br/mercado/encontros/2026/12/expo-forum-visite-sao-paulo-liderancas-debatem-promocao-turistica-e-captacao-de-eventos_234140.html",
@@ -11872,7 +12683,7 @@
     "category_mapping_method": "modelo_svc_tfidf",
     "category_mapping_confidence": 0.7214,
     "content_domain": "turismo_direto",
-    "content_domain_confidence": 0.55,
+    "content_domain_confidence": 0.9,
     "destaque_score": 0.68,
     "layout_tier": "grade"
   },
@@ -12036,6 +12847,29 @@
     "content_domain_confidence": 0.9,
     "destaque_score": 0.55,
     "layout_tier": "grade"
+  },
+  {
+    "source_id": "riotur",
+    "guid": "https://www.riotur.rio/noticias/estilo-carioca-de-ser-patrimonio-cultural-imaterial-do-rio",
+    "title": "Estilo Carioca de Ser é reconhecido como patrimônio cultural imaterial do Rio",
+    "link": "https://www.riotur.rio/noticias/estilo-carioca-de-ser-patrimonio-cultural-imaterial-do-rio",
+    "description": "Estilo Carioca de Ser é reconhecido como patrimônio cultural imaterial do Rio, valorizando hábitos como a ginga, o humor e a convivência.",
+    "image_url": "https://media.riotur.rio/riotur-media-public/renditions/bc72b3a8e2516e2b700fb2abe92c81d559620c4060b3f986d1dc37ec22e8539b/social_1200x630/1200x630.webp",
+    "author": "",
+    "pub_date": "2026-12-01T20:04:10+00:00",
+    "source_category_raw": "Cultura",
+    "all_categories": [
+      "Cultura"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.3904,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.318,
+    "layout_tier": "condensado"
   },
   {
     "source_id": "panrotas",
