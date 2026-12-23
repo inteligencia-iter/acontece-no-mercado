@@ -142,6 +142,19 @@ ME_CROSSWALK: dict[str, Optional[str]] = {
     "Destinos":                 "Destinos",
 }
 
+# ── Crosswalk Riotur ──────────────────────────────────────────────────────────
+# O feed da Riotur traz UMA categoria nativa por item, e nem todas são confiáveis
+# (ex.: "Cultura" inclui ranking de destinos; "Réveillon" inclui impacto econômico).
+# Mapeamos só as que são consistentes — Carnaval + Réveillon respondem por ~54% do feed
+# e o classificador (treinado em notícias de trade) vai mal nesse conteúdo local.
+# Categorias fora deste dict (Turismo, Cultura, Rio O Ano Inteiro, Gastronomia,
+# Esportes, Todo Mundo no Rio) seguem DE PROPÓSITO para o classificador.
+RIOTUR_CROSSWALK: dict[str, Optional[str]] = {
+    "Carnaval":  "Eventos e Feiras",
+    "Réveillon": "Eventos e Feiras",
+    "Natureza":  "Atrativos e Parques",
+}
+
 # ── Configuração das fontes ───────────────────────────────────────────────────
 @dataclass
 class SourceConfig:
@@ -162,6 +175,7 @@ class SourceConfig:
     title_cleanup_regex: Optional[str] = None   # remover sufixo/prefixo do título (ex: "- Fonte")
     scrape_og_image: bool = False               # buscar og:image na página do artigo se RSS não trouxer imagem
     keyword_filter: list[str] = field(default_factory=list)  # se preenchido, item só passa se título ou descrição contiver ao menos uma dessas palavras
+    exempt_partisan_filter: bool = False        # True = fonte institucional: citar agentes públicos (prefeito, governador…) não torna o conteúdo partidário; o item nunca é descartado por politica_partidaria_excluir
 
 
 SOURCES: dict[str, SourceConfig] = {
@@ -272,6 +286,22 @@ SOURCES: dict[str, SourceConfig] = {
             "turismo", "turista", "turistas",
             "turístico", "turísticos", "turística", "turísticas",
         ],
+    ),
+
+    "riotur": SourceConfig(
+        source_id="riotur",
+        source_type="institucional_municipal",
+        native_taxonomy_trusted=False,   # parcial: só as categorias de RIOTUR_CROSSWALK são mapeadas
+        needs_full_text_scrape=False,    # o resumo do RSS já é o lide da matéria
+        rss_status="confirmado",
+        category_field="category",
+        crosswalk=RIOTUR_CROSSWALK,
+        scrape_og_image=True,            # RSS não inclui imagem; og:image presente em todas as páginas
+        exempt_partisan_filter=True,     # órgão municipal de turismo: todas as notícias entram
+        # min_classify_confidence fica em 0.0 (padrão) DE PROPÓSITO: o feed é 100% in_scope
+        # e o classificador tem confiança baixa nesse conteúdo — descartar por confiança
+        # eliminaria a maior parte das notícias.
+        feed_urls=["https://www.riotur.rio/noticias/feed"],
     ),
 
     # ── Fontes com fallback de scraping (stubs — implementar em fase 2) ────────

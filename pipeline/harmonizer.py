@@ -12,11 +12,12 @@ Carrega o modelo (TF-IDF + SVC) uma única vez na importação do módulo.
 import re
 import pickle
 import logging
+import unicodedata
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Optional
 
-from .config import SourceConfig, SOURCES, PANROTAS_CROSSWALK, ME_CROSSWALK
+from .config import SourceConfig, SOURCES, PANROTAS_CROSSWALK, ME_CROSSWALK, RIOTUR_CROSSWALK
 
 logger = logging.getLogger(__name__)
 
@@ -44,7 +45,7 @@ def _load_models() -> None:
 # ── 1. Filtro in_scope ────────────────────────────────────────────────────────
 #
 # Palavras-chave que sinalizam relevância turística.
-# Fontes especializadas (Panrotas, M&E, Embratur) são in_scope por default.
+# Fontes especializadas/institucionais (Panrotas, M&E, Embratur, Riotur) são in_scope por default.
 # Fontes generalistas (G1, Agência Brasil) passam pelo filtro de keywords.
 
 _TOURISM_KEYWORDS = re.compile(
@@ -56,7 +57,7 @@ _TOURISM_KEYWORDS = re.compile(
     re.IGNORECASE | re.UNICODE,
 )
 
-_SPECIALIZED_SOURCES = {"panrotas", "mercadoeeventos", "embratur"}
+_SPECIALIZED_SOURCES = {"panrotas", "mercadoeeventos", "embratur", "riotur"}
 
 
 def check_in_scope(item: dict, cfg: SourceConfig) -> bool:
@@ -98,6 +99,22 @@ def _lookup_me(cat_raw: Optional[str]) -> tuple[Optional[str], Optional[str], st
     return l1, None, "lookup_nativo", 1.0
 
 
+def _lookup_riotur(cat_raw: Optional[str]) -> tuple[Optional[str], Optional[str], str, float]:
+    """
+    Aplica crosswalk da Riotur. Categorias ausentes do crosswalk retornam
+    'sem_mapeamento' e seguem para o classificador (comportamento intencional).
+    A chave é normalizada (NFC + strip) para que 'Réveillon' casse mesmo que o
+    feed envie o acento decomposto.
+    """
+    if not cat_raw:
+        return None, None, "sem_mapeamento", 0.0
+    key = unicodedata.normalize("NFC", cat_raw).strip()
+    l1 = RIOTUR_CROSSWALK.get(key)
+    if l1 is None:
+        return None, None, "sem_mapeamento", 0.0
+    return l1, None, "lookup_nativo", 1.0
+
+
 def _classify(text: str) -> tuple[Optional[str], str, float]:
     """Classifica via TF-IDF + SVC calibrado. Retorna (l1, method, confidence)."""
     _load_models()
@@ -134,6 +151,12 @@ def harmonize_category(item: dict, cfg: SourceConfig) -> dict:
             l1, method, conf = _classify(text)
             l2 = None
 
+    elif cfg.source_id == "riotur":
+        l1, l2, method, conf = _lookup_riotur(cat_raw)
+        if method in ("sem_mapeamento", "requires_disambiguation"):
+            l1, method, conf = _classify(text)
+            l2 = None
+
     else:
         # Fontes sem taxonomia nativa confiável: classificador direto
         l1, method, conf = _classify(text)
@@ -161,7 +184,12 @@ def harmonize_category(item: dict, cfg: SourceConfig) -> dict:
 _PARTISAN_PATTERN = re.compile(
     r"\b(eleição|eleições|candidato|candidatura|partido|partidos|campanha eleitoral|"
     r"senado|senador|deputado|vereador|governador|prefeito|presidente da república|"
-    r"lula|bolsonaro|pt\b|pp\b|mdb\b|pl\b|psol\b|novo\b|união brasil|"
+    # O partido Novo só é reconhecido em contexto ("do Novo", "pelo Novo", com N maiúsculo
+    # e sem outro nome próprio logo depois, para não pegar "Novo Hamburgo"). O antigo
+    # 'novo\b' solto casava a palavra comum "novo" ("Ano Novo", "novo museu") e descartava
+    # notícias legítimas.
+    r"(?:do|pelo)\s+(?-i:Novo\b)(?!\s+(?-i:[A-ZÀ-Ú]))|"
+    r"lula|bolsonaro|pt\b|pp\b|mdb\b|pl\b|psol\b|união brasil|"
     r"escândalo|corrupção|impeachment|cpi\b|improbidade)\b",
     re.IGNORECASE | re.UNICODE,
 )
@@ -260,6 +288,17 @@ def process_item(item: dict, cfg: SourceConfig) -> Optional[dict]:
     # Estágio 3: content_domain
     classify_content_domain(item)
     if item["content_domain"] == "politica_partidaria_excluir":
-        return None   # descarta
+        if not cfg.exempt_partisan_filter:
+            return None   # descarta
+        # Fonte institucional (ex.: Riotur): citar prefeito/governador não torna a
+        # notícia partidária. Mantém o item e reavalia o domínio ignorando o termo partidário:
+        # geopolitica_relevante se houver sinal geopolítico, senão turismo_direto.
+        text = (item.get("title") or "") + " " + (item.get("description") or "")
+        if _GEOPOLITICS_PATTERN.search(text):
+            item["content_domain"]            = "geopolitica_relevante"
+            item["content_domain_confidence"] = 0.6
+        else:
+            item["content_domain"]            = "turismo_direto"
+            item["content_domain_confidence"] = 0.5
 
     return item

@@ -24,7 +24,7 @@ from .config import HIGH_IMPACT_CATEGORIES
 
 # Fontes por nível de autoridade editorial
 _SPECIALIZED_SOURCES = {"panrotas", "mercadoeeventos"}
-_INSTITUTIONAL_SOURCES = {"embratur", "agenciabrasil", "mtur_govbr"}
+_INSTITUTIONAL_SOURCES = {"embratur", "agenciabrasil", "mtur_govbr", "riotur"}
 # g1_turismo e diariodoturismo ficam no nível base
 
 
