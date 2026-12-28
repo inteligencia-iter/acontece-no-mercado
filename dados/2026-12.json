@@ -1,5 +1,34 @@
 [
   {
+    "source_id": "agenciabrasil",
+    "guid": "1713589 at https://agenciabrasil.ebc.com.br",
+    "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+    "description": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026. Segundo o boletim Focus, divulgado nesta segunda-feira (28) pelo Banco Central (BC), a projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, passou de 5,20% para 5,21%. Há quatro semanas, a expectativa era de inflação de 5,17%. Já a previsão de crescimento do Produto Interno Bruto (PIB), a soma de todos os bens e serviços produzidos no país, caiu de 1,69% para 1,67%. Há quatro semanas, o mercado projetava expansão de 1,70%. Notícias relacionadas: Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%. O relatório é o último de 2026 e reúne as expectativas de instituições financeiras para os principais indicadores econômicos do país. Com a proximidade do encerramento do ano, as projeções tendem a se aproximar dos resultados efetivos, uma vez que grande parte das informações econômicas do período já é conhecida. Dólar e Selic Para o dólar, a estimativa apresentada no Focus permaneceu em R$ 5,68 ao final de 2026, mesmo valor da semana anterior – e acima dos R$ 5,60 projetados há quatro semanas. O relatório não apresenta, nesta edição, projeção para a taxa básica de juros (Selic) de 2026. Isso ocorre porque o Comitê de Política Monetária (Copom) já fez sua última reunião do ano, em 9 de dezembro, quando decidiu manter a taxa em 13,75% ao ano . Dessa forma, não há mais decisões sobre os juros básicos previstas para 2026. Projeções para os próximos anos Para 2027, as expectativas do mercado para os quatro índices (IPCA, PIB, câmbio e Selic) permaneceram estáveis em relação à semana anterior. A previsão de inflação ficou em 5,38%, enquanto a estimativa de crescimento do PIB permaneceu em 0,60%. Para a Selic, a projeção continuou em 12,75% ao ano, e a cotação esperada para o dólar ficou em R$ 5,55. Apesar da estabilidade semanal, as expectativas para 2027 mudaram em relação às divulgadas há quatro semanas. Naquele período, o mercado projetava inflação de 5,19% e crescimento econômico de 0,90%. Para 2028, três dos quatro indicadores permaneceram estáveis. A exceção foi o IPCA, cuja projeção subiu de 4,07% para 4,10%. As expectativas para o PIB, a Selic e o câmbio continuaram em 1,60%, 11% ao ano e R$ 5,60, respectivamente. Inflação e juros As projeções de inflação para 2026 e 2027 permanecem acima do teto da meta estabelecida pelo Conselho Monetário Nacional (CMN). A meta é de 3%, com intervalo de tolerância de 1,5 ponto percentual para mais ou para menos. Isso significa que a inflação pode variar entre 1,5% e 4,5% sem ultrapassar os limites estabelecidos. Desde 2025, o sistema de metas é contínuo, considerando a inflação acumulada em 12 meses. A meta é considerada descumprida quando o índice permanece fora do intervalo de tolerância por seis meses consecutivos. Para controlar a inflação, o Banco Central utiliza como principal instrumento a taxa Selic, definida pelo Copom. Quando a Selic aumenta, os juros cobrados em empréstimos e financiamentos tendem a subir, encarecendo o crédito e desestimulando o consumo e os investimentos. Com a redução da demanda, a tendência é de menor pressão sobre os preços. Por outro lado, juros elevados também podem dificultar o crescimento da economia, ao reduzir o consumo e os investimentos. Quando a Selic diminui, o crédito tende a ficar mais barato, estimulando a produção e o consumo. Esse movimento favorece a atividade econômica, mas pode aumentar a pressão sobre a inflação. A Selic está atualmente em 13,75% ao ano, após a decisão do Copom de manter a taxa na última reunião de 2026.",
+    "image_url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+    "author": "Pedro Peduzzi - Repórter da Agência Brasil",
+    "pub_date": "2026-12-28T18:13:00+00:00",
+    "source_category_raw": "Economia",
+    "all_categories": [
+      "Economia",
+      "boletim Focus",
+      "banco central",
+      "mercado financeiro",
+      "inflação",
+      "PIB",
+      "crescimento da economia"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.787,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.759,
+    "layout_tier": "manchete"
+  },
+  {
     "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/mercado/transporte/2026/12/metro-de-sp-tera-operacao-especial-no-reveillon-com-funcionamento-durante-a-madrugada_234758.html",
     "title": "Metrô de SP terá operação especial no Réveillon com funcionamento durante a madrugada",
@@ -65,7 +94,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.69,
+    "destaque_score": 0.675,
     "layout_tier": "grade"
   },
   {
@@ -88,7 +117,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.687,
+    "destaque_score": 0.674,
     "layout_tier": "grade"
   },
   {
@@ -111,7 +140,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.685,
+    "destaque_score": 0.671,
     "layout_tier": "grade"
   },
   {
@@ -134,7 +163,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.685,
+    "destaque_score": 0.671,
     "layout_tier": "grade"
   },
   {
@@ -157,7 +186,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.684,
+    "destaque_score": 0.67,
     "layout_tier": "grade"
   },
   {
@@ -180,7 +209,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.683,
+    "destaque_score": 0.67,
     "layout_tier": "grade"
   },
   {
@@ -227,7 +256,7 @@
     "category_mapping_confidence": 0.4586,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.412,
+    "destaque_score": 0.4,
     "layout_tier": "grade"
   },
   {
@@ -248,7 +277,7 @@
     "category_mapping_confidence": 0.6132,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.408,
+    "destaque_score": 0.401,
     "layout_tier": "grade"
   },
   {
@@ -271,7 +300,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.541,
+    "destaque_score": 0.534,
     "layout_tier": "grade"
   },
   {
@@ -310,7 +339,7 @@
     "category_mapping_confidence": 0.6599,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.383,
+    "destaque_score": 0.379,
     "layout_tier": "condensado"
   },
   {
@@ -344,7 +373,7 @@
     "category_mapping_confidence": 0.5797,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.36,
+    "destaque_score": 0.356,
     "layout_tier": "condensado"
   },
   {
@@ -393,7 +422,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.568,
+    "destaque_score": 0.566,
     "layout_tier": "grade"
   },
   {
@@ -462,7 +491,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.76,
+    "destaque_score": 0.759,
     "layout_tier": "manchete"
   },
   {
@@ -506,7 +535,7 @@
     "category_mapping_confidence": 0.589,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.457,
+    "destaque_score": 0.456,
     "layout_tier": "grade"
   },
   {
@@ -527,7 +556,7 @@
     "category_mapping_confidence": 0.4077,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.492,
+    "destaque_score": 0.491,
     "layout_tier": "grade"
   },
   {
@@ -550,7 +579,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.56,
+    "destaque_score": 0.559,
     "layout_tier": "grade"
   },
   {
@@ -573,7 +602,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.76,
+    "destaque_score": 0.759,
     "layout_tier": "manchete"
   },
   {
@@ -596,7 +625,7 @@
     "category_mapping_confidence": 0.6544,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.673,
+    "destaque_score": 0.672,
     "layout_tier": "grade"
   },
   {
@@ -619,7 +648,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.559,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -642,7 +671,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.559,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -665,7 +694,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.559,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -688,7 +717,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.559,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -711,7 +740,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.559,
+    "destaque_score": 0.558,
     "layout_tier": "grade"
   },
   {
@@ -734,7 +763,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.558,
+    "destaque_score": 0.557,
     "layout_tier": "grade"
   },
   {
@@ -941,7 +970,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.555,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -964,7 +993,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.555,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -987,7 +1016,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.555,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -1052,7 +1081,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.755,
+    "destaque_score": 0.754,
     "layout_tier": "manchete"
   },
   {
@@ -1075,7 +1104,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.555,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -1098,7 +1127,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.555,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -1121,7 +1150,7 @@
     "category_mapping_confidence": 0.3217,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.385,
+    "destaque_score": 0.384,
     "layout_tier": "condensado"
   },
   {
@@ -1344,7 +1373,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -1390,7 +1419,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -1413,7 +1442,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -1459,7 +1488,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -1482,7 +1511,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -1528,7 +1557,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.473,
+    "destaque_score": 0.472,
     "layout_tier": "grade"
   },
   {
@@ -1551,7 +1580,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -2009,7 +2038,7 @@
     "category_mapping_confidence": 0.7744,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.496,
+    "destaque_score": 0.495,
     "layout_tier": "grade"
   },
   {
@@ -2727,7 +2756,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.551,
+    "destaque_score": 0.55,
     "layout_tier": "grade"
   },
   {
