@@ -1,6 +1,144 @@
 [
   {
     "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/cativa-operadora-encerra-2026-com-alta-superior-a-40-no-faturamento_234804.html",
+    "title": "Cativa Operadora encerra 2026 com alta superior a 40% no faturamento",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/cativa-operadora-encerra-2026-com-alta-superior-a-40-no-faturamento_234804.html",
+    "description": "Para 2027, a operadora pretende ampliar sua atuação em segmentos como ecoturismo e viagens temáticas",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/30/10d39570ad40976995b26f48b68eef90-marceloadamsceocativa2.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-30T16:22:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.687,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/fecomerciorj-cobra-solucao-urgente-para-falta-de-energia-no-rio-de-janeiro_234813.html",
+    "title": "FecomercioRJ cobra solução urgente para falta de energia no Rio de Janeiro",
+    "link": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/fecomerciorj-cobra-solucao-urgente-para-falta-de-energia-no-rio-de-janeiro_234813.html",
+    "description": "Federação alerta para os prejuízos no comércio, impactos no Turismo e riscos à população",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2021/01/29/9a19236ae71452f49aa2428132f3e554-antonioflorenciodequeirozjunior2.jpeg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-30T15:48:00+00:00",
+    "source_category_raw": "Mercado - Economia e Política",
+    "all_categories": [
+      "Mercado - Economia e Política"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf_low_confidence",
+    "category_mapping_confidence": 0.2374,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.494,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/operadoras/2026/12/hoteldo-registra-alta-de-60-em-faturamento-no-brasil-e-amplia-investimentos-em-tecnologia_234806.html",
+    "title": "HotelDO registra alta de 60% em faturamento no Brasil e amplia investimentos em tecnologia",
+    "link": "https://www.panrotas.com.br/mercado/operadoras/2026/12/hoteldo-registra-alta-de-60-em-faturamento-no-brasil-e-amplia-investimentos-em-tecnologia_234806.html",
+    "description": "Operadora da Decolar encerra o ano com mais de 11 mil agências cadastradas no País",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/10/01/a5611813452f59d33d438eafe06fecf2-dsc8077.jpg",
+    "author": "Karina Cede&#241;o",
+    "pub_date": "2026-12-30T14:54:00+00:00",
+    "source_category_raw": "Mercado - Operadoras",
+    "all_categories": [
+      "Mercado - Operadoras"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": "Operadoras",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.682,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/destinos/2026/12/acidente-com-lancha-em-buzios-rj-deixa-quatro-mortos-incluindo-goleiro-do-santos_234805.html",
+    "title": "Acidente com lancha em Búzios (RJ) deixa quatro mortos, incluindo goleiro do Santos",
+    "link": "https://www.panrotas.com.br/mercado/destinos/2026/12/acidente-com-lancha-em-buzios-rj-deixa-quatro-mortos-incluindo-goleiro-do-santos_234805.html",
+    "description": "Diógenes Vinicius da Silva, seu filho de 11 meses, sua mãe e a babá da criança não resistiram ao ocorrido",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/30/ab77ca7ca0c021233870e3ddb2e414a0-whatsappimage20261230at10.42.14.jpeg",
+    "author": "Beatrice Teizen",
+    "pub_date": "2026-12-30T13:44:00+00:00",
+    "source_category_raw": "Mercado - Destinos",
+    "all_categories": [
+      "Mercado - Destinos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Destinos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.677,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/72-dos-turistas-internacionais-que-visitaram-o-brasil-planejam-voltar-ao-pais_234800.html",
+    "title": "72% dos turistas internacionais que visitaram o Brasil planejam voltar ao País",
+    "link": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/12/72-dos-turistas-internacionais-que-visitaram-o-brasil-planejam-voltar-ao-pais_234800.html",
+    "description": "Pesquisa da Embratur/Ipsos aponta natureza, hospitalidade, cultura e gastronomia como bem avaliados",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2025/04/22/930f31af62fd75b066b4a46974f10484-536565986914a2ff64320o.jpg",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-12-30T13:11:00+00:00",
+    "source_category_raw": "Mercado - Pesquisas e Estatísticas",
+    "all_categories": [
+      "Mercado - Pesquisas e Estatísticas"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Câmbio e Economia do Turismo",
+    "canonical_category_l2": "Pesquisas e Estatísticas",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.875,
+    "layout_tier": "manchete"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/12/ubrafe-encerra-2026-com-avancos-em-inteligencia-de-mercado-e-articulacao-internacional_234777.html",
+    "title": "Ubrafe encerra 2026 com avanços em inteligência de mercado e articulação internacional",
+    "link": "https://www.panrotas.com.br/viagens-corporativas/eventos/2026/12/ubrafe-encerra-2026-com-avancos-em-inteligencia-de-mercado-e-articulacao-internacional_234777.html",
+    "description": "Neste ano, entidade do setor de feiras e eventos de negócios completou quatro décadas de atuação",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/12/29/b30db8ed511116215a6d02490d71c005-experienceexpo2026227creditosamazonascomunicacaoricardobabachinas.jpg",
+    "author": "Laura Enchioglo",
+    "pub_date": "2026-12-30T12:04:00+00:00",
+    "source_category_raw": "Corporativo - Eventos",
+    "all_categories": [
+      "Corporativo - Eventos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Corporativo",
+    "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.671,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
     "guid": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/vila-gale-collection-opera-sao-luis-estreia-no-reveillon-com-100-de-ocupacao_234794.html",
     "title": "Vila Galé Collection Ópera São Luís estreia no Réveillon com 100% de ocupação",
     "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/12/vila-gale-collection-opera-sao-luis-estreia-no-reveillon-com-100-de-ocupacao_234794.html",
@@ -19,7 +157,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.697,
+    "destaque_score": 0.668,
     "layout_tier": "grade"
   },
   {
@@ -42,7 +180,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.654,
+    "destaque_score": 0.633,
     "layout_tier": "grade"
   },
   {
@@ -65,7 +203,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.853,
+    "destaque_score": 0.833,
     "layout_tier": "manchete"
   },
   {
@@ -88,7 +226,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.846,
+    "destaque_score": 0.827,
     "layout_tier": "manchete"
   },
   {
@@ -111,7 +249,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.646,
+    "destaque_score": 0.627,
     "layout_tier": "grade"
   },
   {
@@ -134,7 +272,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.844,
+    "destaque_score": 0.825,
     "layout_tier": "manchete"
   },
   {
@@ -142,7 +280,7 @@
     "guid": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/aeroporto-do-galeao-bate-recorde-historico-e-chega-a-19-milhoes-de-passageiros-em-2026.ghtml",
     "title": "Galeão bate recorde histórico e chega a 19 milhões de passageiros em 2026",
     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/aeroporto-do-galeao-bate-recorde-historico-e-chega-a-19-milhoes-de-passageiros-em-2026.ghtml",
-    "description": "Aeroporto do Galeão atinge recorde histórico de 19 milhões de passageiros em 2026 Divulgação O Aeroporto Internacional Tom Jobim (Galeão), na Ilha do Governador, Zona Norte do Rio, atingiu a marca de 19 milhões de passageiros em 2026, o maior movimento anual de sua história. O número representa um crescimento de 7,7% em relação ao mesmo período do ano passado, segundo dados divulgados nesta terça-feira (29) pela concessionária Aena. O resultado foi impulsionado, principalmente, pelo aumento das viagens internacionais. O número de passageiros em voos para o exterior cresceu 9,8% na comparação com 2025. O aeroporto também registrou uma expansão das conexões aéreas: 33,8% nas domésticas e 116,3% nas internacionais, de acordo com a concessionária. Veja abaixo reportagem sobre a nova concessão do Galeão: A empresa espanhola Aena, que assumiu a administração do Galeão, disse que vai investir mais de um bilhão de reais no aeroporto nos próximos três anos. O recorde ocorre em meio a uma mudança na administração do terminal . Desde outubro, o Galeão é operado pela espanhola Aena, que assumiu a gestão com a proposta de ampliar a oferta de voos e fortalecer o aeroporto como ponto de conexão entre o Rio, outras cidades brasileiras e destinos internacionais. Leia também: Réveillon 2027 em Copacabana terá 3,5 mil PMs, 78 torres de observação e 17 pontos de revista; veja o que é proibido na festa Verão terá novas rotas e mais voos Aeroporto do Galeão atinge recorde histórico de 19 milhões de passageiros em 2026 Divulgação Para a temporada de verão, o Galeão terá uma oferta de mais de 6,6 milhões de assentos, sendo 2,5 milhões em voos internacionais. Entre as novidades estão duas novas rotas regulares para o exterior, com destino a Lima, no Peru, e Salta, na Argentina. O aeroporto também terá a retomada de voos sazonais para sete destinos internacionais: Toronto e Montreal, no Canadá; Dallas e Nova York, nos Estados Unidos; Assunção, no Paraguai; Mendoza e Rosário, na Argentina. No mercado doméstico, a Latam vai inaugurar uma rota sazonal entre o Rio e Maceió, em Alagoas, além de retomar os voos para Florianópolis, em Santa Catarina, durante o verão. A programação prevê ainda o aumento da frequência de voos para destinos que já fazem parte da malha aérea do Galeão. No exterior, a ampliação inclui cidades como Atlanta, Paris, Lisboa, Buenos Aires e Santiago. No Brasil, haverá reforço nas ligações com João Pessoa, Manaus, São Luís, Porto Alegre, Fortaleza e Recife. ✅Clique aqui para seguir o canal do g1 RJ no WhatsApp A queda e a recuperação do Galeão O Galeão passou por um período de forte queda na movimentação depois dos grandes investimentos realizados para a Copa do Mundo de 2014 e os Jogos Olímpicos de 2016. O aeroporto chegou a registrar quase 17 milhões de passageiros, mas o movimento caiu nos anos seguintes. A pandemia de Covid-19 agravou o cenário e, em 2021, menos de 4 milhões de passageiros passaram pelo terminal. A movimentação voltou a crescer nos últimos anos, após a limitação de voos no Santos Dumont, que passou a valer no início de 2024, após um acordo entre a Prefeitura do Rio, o governo federal e o Tribunal de Contas da União (TCU) para equilibrar o fluxo de passageiros entre os dois aeroportos. No ano passado, o Galeão registrou quase 18 milhões de embarques e desembarques, alta de 23,4% em relação a 2024. Atualmente, o aeroporto tem cerca de 340 voos domésticos e 110 internacionais por dia, entre pousos e decolagens. A média é de aproximadamente 49 mil passageiros por dia. Nova gestão aposta na expansão A concessionária afirma que pretende aproveitar o crescimento do movimento para ampliar a conectividade do Rio de Janeiro e atrair novos voos. Para Filipe Reis, diretor de Relações Institucionais, Comunicação e ESG da Aena Brasil, o recorde mostra o potencial do aeroporto, mas também traz desafios para a nova administração. \"Há muito a comemorar com esse recorde histórico e também um grande trabalho pela frente. O Rio de Janeiro tem uma capacidade extraordinária de atrair pessoas, investimentos e negócios\", afirmou.",
+    "description": "Aeroporto do Galeão atinge recorde histórico de 19 milhões de passageiros em 2026 Divulgação O Aeroporto Internacional Tom Jobim (Galeão), na Ilha do Governador, Zona Norte do Rio, atingiu a marca de 19 milhões de passageiros em 2026, o maior movimento anual de sua história. O número representa um crescimento de 7,7% em relação ao mesmo período do ano passado, segundo dados divulgados nesta terça-feira (29) pela concessionária Aena. O resultado foi impulsionado, principalmente, pelo aumento das viagens internacionais. O número de passageiros em voos para o exterior cresceu 9,8% na comparação com 2025. O aeroporto também registrou uma expansão das conexões aéreas: 33,8% nas domésticas e 116,3% nas internacionais, de acordo com a concessionária. Veja abaixo reportagem sobre a nova concessão do Galeão: A empresa espanhola Aena, que assumiu a administração do Galeão, disse que vai investir mais de um bilhão de reais no aeroporto nos próximos três anos. O recorde ocorre em meio a uma mudança na administração do terminal . Desde outubro, o Galeão é operado pela espanhola Aena, que assumiu a gestão com a proposta de ampliar a oferta de voos e fortalecer o aeroporto como ponto de conexão entre o Rio, outras cidades brasileiras e destinos internacionais. Leia também: Réveillon 2027 em Copacabana terá 3,5 mil PMs, 78 torres de observação e 17 pontos de revista; veja o que é proibido na festa Verão terá novas rotas e mais voos Aeroporto do Galeão atinge recorde histórico de 19 milhões de passageiros em 2026 Divulgação Para a temporada de verão, o Galeão terá uma oferta de mais de 6,6 milhões de assentos, sendo 2,5 milhões em voos internacionais. Entre as novidades estão duas novas rotas regulares para o exterior, com destino a Lima, no Peru, e Salta, na Argentina. O aeroporto também terá a retomada de voos sazonais para sete destinos internacionais: Toronto e Montreal, no Canadá; Dallas e Nova York, nos Estados Unidos; Assunção, no Paraguai; Mendoza e Rosário, na Argentina. No mercado doméstico, a Latam vai inaugurar uma rota sazonal entre o Rio e Maceió, em Alagoas, além de retomar os voos para Florianópolis, em Santa Catarina, durante o verão. A programação prevê ainda o aumento da frequência de voos para destinos que já fazem parte da malha aérea do Galeão. No exterior, a ampliação inclui cidades como Atlanta, Paris, Lisboa, Buenos Aires e Santiago. No Brasil, haverá reforço nas ligações com João Pessoa, Manaus, São Luís, Porto Alegre, Fortaleza e Recife. ✅Clique aqui para seguir o canal do g1 RJ no WhatsApp A queda e a recuperação do Galeão O Galeão passou por um período de forte queda na movimentação depois dos grandes investimentos realizados para a Copa do Mundo de 2014 e os Jogos Olímpicos de 2016. O aeroporto chegou a registrar quase 17 milhões de passageiros, mas o movimento caiu nos anos seguintes. A pandemia de Covid-19 agravou o cenário e, em 2021, menos de 4 milhões de passageiros passaram pelo terminal. A movimentação voltou a crescer nos últimos anos, após a limitação de voos no Santos Dumont, que passou a valer no início de 2024, após um acordo entre a Prefeitura do Rio, o governo federal e o Tribunal de Contas da União (TCU) para equilibrar o fluxo de passageiros entre os dois aeroportos. No ano passado, o Galeão registrou quase 18 milhões de embarques e desembarques, alta de 23,4% em relação a 2024. Atualmente, o aeroporto tem cerca de 340 voos domésticos e 110 internacionais por dia, entre pousos e decolagens. A média é de aproximadamente 49 mil passageiros por dia. Nova gestão aposta na expansão A concessionária afirma que pretende aproveitar o crescimento do movimento para ampliar a conectividade do Rio de Janeiro e atrair novos voos. Para Filipe Reis, diretor de Relações Institucionais, Comunicação e ESG da Aena Brasil, o recorde mostra o potencial do aeroporto, mas também traz desafios para a nova administração. \"Há muito a comemorar com esse recorde histórico e também um grande trabalho pela frente. O Rio de Janeiro tem uma capacidade extraordinária de atrair pessoas, investimentos e negócios\", afirmou. Recorde de movimentação de cargas O Aeroporto Internacional do Galeão, na Zona Norte do Rio, registrou em dezembro o maior volume mensal de cargas recebidas desde 2014. Divulgação O Galeão também registrou em dezembro o maior volume mensal de cargas recebidas desde 2014, segundo a concessionária Aena. O resultado foi impulsionado pelos setores de petróleo e gás e da indústria naval (33%), além das compras internacionais pela internet (20%). Até terça-feira (29), o aeroporto havia recebido 23 voos cargueiros, o maior número mensal de 2026, com previsão de chegar a 25 até o réveillon. O volume de cargas transportadas nesses voos cresceu 80% em relação ao mesmo período do ano passado. Somente na última semana, três voos fretados trouxeram 162 toneladas de cargas ao Galeão. Entre eles, um Boeing 747-400F da Silk Way West Airlines, do Azerbaijão, que pousou na véspera de Natal com 100 toneladas de mercadorias, sendo 87 destinadas à indústria de óleo e gás e 13 de encomendas internacionais.",
     "image_url": "https://s2-g1.glbimg.com/t9LHgZVPHioKM2yRgokw--2ygTQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/b/h91rAPTZudyjUoXvpgdQ/lcs5042galeao-g20-osllo-1-.jpg",
     "author": "",
     "pub_date": "2026-12-29T19:35:25+00:00",
@@ -154,10 +292,10 @@
     "canonical_category_l1": "Aviação",
     "canonical_category_l2": null,
     "category_mapping_method": "modelo_svc_tfidf",
-    "category_mapping_confidence": 0.6023,
+    "category_mapping_confidence": 0.6106,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.55,
-    "destaque_score": 0.625,
+    "destaque_score": 0.608,
     "layout_tier": "grade"
   },
   {
@@ -180,7 +318,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.843,
+    "destaque_score": 0.824,
     "layout_tier": "manchete"
   },
   {
@@ -203,7 +341,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.642,
+    "destaque_score": 0.624,
     "layout_tier": "grade"
   },
   {
@@ -224,7 +362,7 @@
     "category_mapping_confidence": 0.7908,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.469,
+    "destaque_score": 0.451,
     "layout_tier": "grade"
   },
   {
@@ -247,7 +385,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.841,
+    "destaque_score": 0.823,
     "layout_tier": "manchete"
   },
   {
@@ -270,7 +408,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.641,
+    "destaque_score": 0.623,
     "layout_tier": "grade"
   },
   {
@@ -293,7 +431,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.64,
+    "destaque_score": 0.623,
     "layout_tier": "grade"
   },
   {
@@ -316,7 +454,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.638,
+    "destaque_score": 0.621,
     "layout_tier": "grade"
   },
   {
@@ -339,7 +477,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.638,
+    "destaque_score": 0.621,
     "layout_tier": "grade"
   },
   {
@@ -362,7 +500,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.637,
+    "destaque_score": 0.619,
     "layout_tier": "grade"
   },
   {
@@ -385,7 +523,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.835,
+    "destaque_score": 0.818,
     "layout_tier": "manchete"
   },
   {
@@ -408,7 +546,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.633,
+    "destaque_score": 0.616,
     "layout_tier": "grade"
   },
   {
@@ -431,7 +569,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.833,
+    "destaque_score": 0.816,
     "layout_tier": "manchete"
   },
   {
@@ -454,7 +592,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.832,
+    "destaque_score": 0.816,
     "layout_tier": "manchete"
   },
   {
@@ -477,7 +615,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.831,
+    "destaque_score": 0.815,
     "layout_tier": "manchete"
   },
   {
@@ -500,7 +638,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.63,
+    "destaque_score": 0.614,
     "layout_tier": "grade"
   },
   {
@@ -523,7 +661,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.63,
+    "destaque_score": 0.614,
     "layout_tier": "grade"
   },
   {
@@ -546,7 +684,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.829,
+    "destaque_score": 0.813,
     "layout_tier": "manchete"
   },
   {
@@ -569,7 +707,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.627,
+    "destaque_score": 0.612,
     "layout_tier": "grade"
   },
   {
@@ -592,7 +730,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.827,
+    "destaque_score": 0.811,
     "layout_tier": "manchete"
   },
   {
@@ -615,7 +753,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.626,
+    "destaque_score": 0.611,
     "layout_tier": "grade"
   },
   {
@@ -638,7 +776,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.625,
+    "destaque_score": 0.61,
     "layout_tier": "grade"
   },
   {
@@ -661,7 +799,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.624,
+    "destaque_score": 0.609,
     "layout_tier": "grade"
   },
   {
@@ -684,7 +822,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.8,
+    "destaque_score": 0.79,
     "layout_tier": "manchete"
   },
   {
@@ -734,7 +872,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.799,
+    "destaque_score": 0.789,
     "layout_tier": "manchete"
   },
   {
@@ -757,7 +895,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.598,
+    "destaque_score": 0.589,
     "layout_tier": "grade"
   },
   {
@@ -780,7 +918,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.597,
+    "destaque_score": 0.588,
     "layout_tier": "grade"
   },
   {
@@ -803,7 +941,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.797,
+    "destaque_score": 0.787,
     "layout_tier": "manchete"
   },
   {
@@ -826,7 +964,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.596,
+    "destaque_score": 0.587,
     "layout_tier": "grade"
   },
   {
@@ -849,7 +987,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.516,
+    "destaque_score": 0.507,
     "layout_tier": "grade"
   },
   {
@@ -872,7 +1010,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.796,
+    "destaque_score": 0.787,
     "layout_tier": "manchete"
   },
   {
@@ -895,7 +1033,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.596,
+    "destaque_score": 0.586,
     "layout_tier": "grade"
   },
   {
@@ -947,7 +1085,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.595,
+    "destaque_score": 0.586,
     "layout_tier": "grade"
   },
   {
@@ -970,7 +1108,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.795,
+    "destaque_score": 0.786,
     "layout_tier": "manchete"
   },
   {
@@ -993,7 +1131,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.595,
+    "destaque_score": 0.586,
     "layout_tier": "grade"
   },
   {
@@ -1016,7 +1154,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.594,
+    "destaque_score": 0.585,
     "layout_tier": "grade"
   },
   {
@@ -1039,7 +1177,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.593,
+    "destaque_score": 0.584,
     "layout_tier": "grade"
   },
   {
@@ -1062,7 +1200,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.592,
+    "destaque_score": 0.584,
     "layout_tier": "grade"
   },
   {
@@ -1085,7 +1223,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.592,
+    "destaque_score": 0.583,
     "layout_tier": "grade"
   },
   {
@@ -1108,7 +1246,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.591,
+    "destaque_score": 0.583,
     "layout_tier": "grade"
   },
   {
@@ -1131,7 +1269,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.791,
+    "destaque_score": 0.783,
     "layout_tier": "manchete"
   },
   {
@@ -1154,7 +1292,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.591,
+    "destaque_score": 0.583,
     "layout_tier": "grade"
   },
   {
@@ -1177,7 +1315,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.591,
+    "destaque_score": 0.583,
     "layout_tier": "grade"
   },
   {
@@ -1200,7 +1338,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.791,
+    "destaque_score": 0.783,
     "layout_tier": "manchete"
   },
   {
@@ -1223,7 +1361,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.791,
+    "destaque_score": 0.783,
     "layout_tier": "manchete"
   },
   {
@@ -1246,7 +1384,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.59,
+    "destaque_score": 0.582,
     "layout_tier": "grade"
   },
   {
@@ -1269,7 +1407,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.59,
+    "destaque_score": 0.582,
     "layout_tier": "grade"
   },
   {
@@ -1292,7 +1430,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.589,
+    "destaque_score": 0.581,
     "layout_tier": "grade"
   },
   {
@@ -1315,7 +1453,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.789,
+    "destaque_score": 0.781,
     "layout_tier": "manchete"
   },
   {
@@ -1338,7 +1476,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.589,
+    "destaque_score": 0.581,
     "layout_tier": "grade"
   },
   {
@@ -1361,7 +1499,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.589,
+    "destaque_score": 0.581,
     "layout_tier": "grade"
   },
   {
@@ -1384,7 +1522,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.588,
+    "destaque_score": 0.581,
     "layout_tier": "grade"
   },
   {
@@ -1407,7 +1545,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.788,
+    "destaque_score": 0.78,
     "layout_tier": "manchete"
   },
   {
@@ -1454,7 +1592,7 @@
     "category_mapping_confidence": 0.4586,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.328,
+    "destaque_score": 0.322,
     "layout_tier": "condensado"
   },
   {
@@ -1498,7 +1636,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.49,
+    "destaque_score": 0.486,
     "layout_tier": "grade"
   },
   {
@@ -1620,7 +1758,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.555,
+    "destaque_score": 0.554,
     "layout_tier": "grade"
   },
   {
@@ -1689,7 +1827,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -1754,7 +1892,7 @@
     "category_mapping_confidence": 0.4077,
     "content_domain": "geopolitica_relevante",
     "content_domain_confidence": 0.75,
-    "destaque_score": 0.485,
+    "destaque_score": 0.484,
     "layout_tier": "grade"
   },
   {
@@ -1777,7 +1915,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -1800,7 +1938,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.753,
+    "destaque_score": 0.752,
     "layout_tier": "manchete"
   },
   {
@@ -1846,7 +1984,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -1869,7 +2007,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -1892,7 +2030,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.553,
+    "destaque_score": 0.552,
     "layout_tier": "grade"
   },
   {
@@ -1984,7 +2122,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -2030,7 +2168,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.552,
+    "destaque_score": 0.551,
     "layout_tier": "grade"
   },
   {
@@ -2348,7 +2486,7 @@
     "category_mapping_confidence": 0.3217,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.382,
+    "destaque_score": 0.381,
     "layout_tier": "condensado"
   },
   {
@@ -2663,7 +2801,7 @@
     "category_mapping_confidence": 0.4353,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.33,
+    "destaque_score": 0.329,
     "layout_tier": "condensado"
   },
   {
@@ -3098,7 +3236,7 @@
     "category_mapping_confidence": 0.6397,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.461,
+    "destaque_score": 0.46,
     "layout_tier": "grade"
   },
   {
@@ -3190,7 +3328,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.551,
+    "destaque_score": 0.55,
     "layout_tier": "grade"
   },
   {
@@ -3213,7 +3351,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.551,
+    "destaque_score": 0.55,
     "layout_tier": "grade"
   },
   {
@@ -3259,7 +3397,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.751,
+    "destaque_score": 0.75,
     "layout_tier": "manchete"
   },
   {
@@ -3282,7 +3420,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.551,
+    "destaque_score": 0.55,
     "layout_tier": "grade"
   },
   {
@@ -3887,7 +4025,7 @@
     "category_mapping_confidence": 0.321,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.381,
+    "destaque_score": 0.38,
     "layout_tier": "condensado"
   },
   {
