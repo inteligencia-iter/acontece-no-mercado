@@ -1,5 +1,51 @@
 [
   {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/destinos/2027/01/eua-elevam-alerta-e-recomendam-que-americanos-nao-viajem-aos-emirados-arabes_234830.html",
+    "title": "EUA elevam alerta e recomendam que americanos não viajem aos Emirados Árabes",
+    "link": "https://www.panrotas.com.br/mercado/destinos/2027/01/eua-elevam-alerta-e-recomendam-que-americanos-nao-viajem-aos-emirados-arabes_234830.html",
+    "description": "Governo pede aos americanos no Oriente Médio que mantenham atenção redobrada neste sábado (2)",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2017/06/19/f6c6cbace3548e383cc01403804aae77-imagemrelease970121.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2027-01-02T14:52:00+00:00",
+    "source_category_raw": "Mercado - Destinos",
+    "all_categories": [
+      "Mercado - Destinos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Destinos",
+    "canonical_category_l2": "Destinos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.694,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/mercado/opiniao/2027/01/ano-comeca-com-volta-da-guerra-no-oriente-medio-e-ameacas-hackers-as-agencias-de-viagens_234829.html",
+    "title": "Ano começa com volta da guerra no Oriente Médio e ameaças hackers às agências de viagens",
+    "link": "https://www.panrotas.com.br/mercado/opiniao/2027/01/ano-comeca-com-volta-da-guerra-no-oriente-medio-e-ameacas-hackers-as-agencias-de-viagens_234829.html",
+    "description": "Guerra, ataques hackers e problemas de infraestrutura já marcam o início de 2027 para o Turismo",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2026/03/23/fb2182711c69def495e462d0879450da-maciejruminkiewiczl2iolm9iouyunsplash.jpg",
+    "author": "Artur Luiz Andrade",
+    "pub_date": "2027-01-02T12:58:00+00:00",
+    "source_category_raw": "Mercado - Opinião",
+    "all_categories": [
+      "Mercado - Opinião"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Distribuição e Trade",
+    "canonical_category_l2": null,
+    "category_mapping_method": "modelo_svc_tfidf",
+    "category_mapping_confidence": 0.6169,
+    "content_domain": "geopolitica_relevante",
+    "content_domain_confidence": 0.75,
+    "destaque_score": 0.591,
+    "layout_tier": "grade"
+  },
+  {
     "source_id": "agenciabrasil",
     "guid": "1714058 at https://agenciabrasil.ebc.com.br",
     "title": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
@@ -22,7 +68,7 @@
     "category_mapping_confidence": 0.5763,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.469,
+    "destaque_score": 0.449,
     "layout_tier": "grade"
   },
   {
@@ -43,7 +89,7 @@
     "category_mapping_confidence": 0.7301,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.67,
+    "destaque_score": 0.634,
     "layout_tier": "grade"
   },
   {
@@ -66,7 +112,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.634,
+    "destaque_score": 0.618,
     "layout_tier": "grade"
   },
   {
@@ -114,7 +160,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.535,
+    "destaque_score": 0.523,
     "layout_tier": "grade"
   }
 ]
