@@ -22,7 +22,7 @@
     "category_mapping_confidence": 0.5763,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.513,
+    "destaque_score": 0.493,
     "layout_tier": "grade"
   },
   {
@@ -43,7 +43,30 @@
     "category_mapping_confidence": 0.7301,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.687,
+    "destaque_score": 0.67,
+    "layout_tier": "grade"
+  },
+  {
+    "source_id": "panrotas",
+    "guid": "https://www.panrotas.com.br/destinos/eventos/2027/01/reveillon-reune-5-milhoes-de-pessoas-no-rio-de-janeiro_234826.html",
+    "title": "Réveillon reúne 5 milhões de pessoas no Rio de Janeiro",
+    "link": "https://www.panrotas.com.br/destinos/eventos/2027/01/reveillon-reune-5-milhoes-de-pessoas-no-rio-de-janeiro_234826.html",
+    "description": "Foram 13 palcos montados em diferentes bairros do Rio de Janeiro, com mais de 70 atrações musicais",
+    "image_url": "https://admin.panrotas.com.br/media/thumb/cropper/permalink/fix/1200,675/?source=media-files-original/2027/01/01/baaa94aab6b38b4f0a5c7d6966b634f4-55738071255da95aa1461k.jpg",
+    "author": "Pedro Menezes",
+    "pub_date": "2027-01-01T12:50:00+00:00",
+    "source_category_raw": "Destinos - Eventos",
+    "all_categories": [
+      "Destinos - Eventos"
+    ],
+    "in_scope": true,
+    "canonical_category_l1": "Eventos e Feiras",
+    "canonical_category_l2": "Eventos",
+    "category_mapping_method": "lookup_nativo",
+    "category_mapping_confidence": 1.0,
+    "content_domain": "turismo_direto",
+    "content_domain_confidence": 0.9,
+    "destaque_score": 0.653,
     "layout_tier": "grade"
   },
   {
@@ -91,7 +114,7 @@
     "category_mapping_confidence": 1.0,
     "content_domain": "turismo_direto",
     "content_domain_confidence": 0.9,
-    "destaque_score": 0.562,
+    "destaque_score": 0.549,
     "layout_tier": "grade"
   }
 ]
